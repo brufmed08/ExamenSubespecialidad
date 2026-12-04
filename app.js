@@ -33,7 +33,7 @@ function call(action, params, quiet) {
 function fail(e) { toast((e && e.error) || 'Ocurrió un error.', true); }
 
 function show(id) { $$('.view').forEach(function (v) { v.classList.remove('on'); }); $('#v-' + id).classList.add('on'); $$('#tabs button').forEach(function (b) { b.classList.toggle('on', b.dataset.v === id); }); window.scrollTo(0, 0); }
-var TAB_FULL = [['results', 'Resultados'], ['students', 'Sustentantes'], ['review', 'Reactivos'], ['staff', 'Usuarios'], ['config', 'Especialidades'], ['notifs', 'Bitácora']];
+var TAB_FULL = [['results', 'Resultados'], ['students', 'Sustentantes'], ['review', 'Reactivos'], ['residentes', 'Residentes'], ['staff', 'Usuarios'], ['config', 'Especialidades'], ['notifs', 'Bitácora']];
 var TAB_ACAD = [['results', 'Resultados'], ['students', 'Sustentantes'], ['review', 'Reactivos']];
 var TABS = { admin: TAB_FULL, ensenanza: TAB_FULL, calificador: TAB_FULL, jefe: TAB_ACAD, titular: TAB_ACAD };
 var ROLES = { admin: 'Coordinador', ensenanza: 'Jefe de enseñanza', calificador: 'Jefe de enseñanza', jefe: 'Jefe de servicio', titular: 'Titular', alumno: 'Sustentante' };
@@ -126,12 +126,14 @@ function enter(u) {
   $('#who-n').textContent = (u.nombre + ' ' + (u.apellidos || '')).trim();
   $('#who-r').textContent = u.cargo || ROLES[u.rol] || u.rol;
   applyRole();
-  $('#tabs').innerHTML = (TABS[u.rol] || []).map(function (t) { return '<button data-v="' + t[0] + '">' + t[1] + '</button>'; }).join('');
+  var tabs = (TABS[u.rol] || []).slice();
+  if ((u.rol === 'jefe' || u.rol === 'titular') && u.especialidad === 'neonatologia') tabs.push(['residentes', 'Residentes']);
+  $('#tabs').innerHTML = tabs.map(function (t) { return '<button data-v="' + t[0] + '">' + t[1] + '</button>'; }).join('');
   if (!STATUS) call('status', {}, true).then(function (s) { STATUS = s; }).catch(function () {});
   if (u.rol === 'alumno') studentHome(); else openTab(u.rol === 'admin' ? 'results' : 'results');
 }
 $('#tabs').addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) openTab(b.dataset.v); });
-function openTab(v) { show(v); if (v === 'results') loadResults(); if (v === 'students') loadStudents(); if (v === 'review') loadReview(); if (v === 'staff') loadStaff(); if (v === 'config') { loadConfig(); loadFolios(); loadDiag(); } if (v === 'notifs') { loadNotifs(); loadConstancias(); loadAudit(); } }
+function openTab(v) { if (v === 'residentes') { location.href = '/residentes/#admin'; return; } show(v); if (v === 'results') loadResults(); if (v === 'students') loadStudents(); if (v === 'review') loadReview(); if (v === 'staff') loadStaff(); if (v === 'config') { loadConfig(); loadFolios(); loadDiag(); } if (v === 'notifs') { loadNotifs(); loadConstancias(); loadAudit(); } }
 
 $$('[data-eye]').forEach(function (b) { b.onclick = function () { var i = $('#' + b.dataset.eye); i.type = i.type === 'password' ? 'text' : 'password'; b.textContent = i.type === 'password' ? 'Ver' : 'Ocultar'; }; });
 $('#f-login').addEventListener('submit', function (e) {
@@ -865,7 +867,7 @@ $('#u-tb').onclick = function (e) {
 var AU_LBL = { ajuste_respuesta: 'Cambio de dictamen', reactivo_marcado: 'Reactivo marcado', revision_atendida: 'Revisión atendida', revision_borrada: 'Revisión eliminada',
   alta_sustentante: 'Alta de sustentante', alta_masiva: 'Alta masiva', alta_personal: 'Alta de personal', usuario_modificado: 'Usuario modificado', usuario_eliminado: 'Usuario eliminado',
   configuracion: 'Configuración', acta_emitida: 'Acta emitida', acta_reimpresa: 'Acta reimpresa', recalificacion: 'Recalificación', constancia_emitida: 'Constancia emitida',
-  reinicio_folios: 'Reinicio de folios', acceso_google: 'Acceso con Google', password_restablecida: 'Contraseña restablecida', reset_link_generado: 'Código de restablecimiento', dominios_google: 'Dominios de Google' };
+  reinicio_folios: 'Reinicio de folios', acceso_google: 'Acceso con Google', password_restablecida: 'Contraseña restablecida', reset_link_generado: 'Código de restablecimiento', residente_alta: 'Residente: acceso otorgado', residente_codigo: 'Residente: código nuevo', residente_reintento: 'Residente: reintento anticipado', residente_suspendido: 'Residente: acceso suspendido', residente_actualizado: 'Residente: acceso actualizado', residente_borrado: 'Residente borrado', residente_examen: 'Residente: examen calificado', dominios_google: 'Dominios de Google' };
 function loadAudit() {
   call('listAudit', {}, true).then(function (d) {
     $('#au-tb').innerHTML = d.rows.length ? d.rows.map(function (a) {
