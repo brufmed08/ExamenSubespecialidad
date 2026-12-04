@@ -53,7 +53,7 @@ export function createResidentes(ctx) {
   }
 
   /* ---------- utilidades ---------- */
-  const pubRes = r => ({ id: r.id, nombre: r.nombre, grado: r.grado || '', activo: r.activo !== false, creado: r.creado, ultimoAcceso: r.ultimoAcceso || null, permitirAntes: r.permitirAntes || {} });
+  const pubRes = r => ({ id: r.id, nombre: r.nombre, grado: r.grado || '', soloBajo: !!r.soloBajo, activo: r.activo !== false, creado: r.creado, ultimoAcceso: r.ultimoAcceso || null, permitirAntes: r.permitirAntes || {} });
   async function attemptsOf(rid) { return (await S.list('res_attempts')).filter(a => a.residentId === rid).sort((x, y) => x.inicio - y.inicio); }
   function catalog() { return Object.values(BANK).map(e => ({ id: e.id, nombre: e.nombre, descripcion: e.descripcion, reactivos: e.items.length, minimo: e.minimo, diasReintento: e.diasReintento })); }
   function summary(a) { return { id: a.id, examId: a.examId, examen: exam(a.examId).nombre, num: a.num, estado: a.estado, inicio: a.inicio, emitido: a.emitido || null, calificacion: a.estado === 'emitido' ? a.reporte.calificacion : null, estatus: a.estado === 'emitido' ? a.reporte.estatus : null, siguiente: a.siguiente || null }; }
@@ -72,9 +72,10 @@ export function createResidentes(ctx) {
     const r = () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ t >>> 15, t | 1); t ^= t + Math.imul(t ^ t >>> 7, t | 61); return ((t ^ t >>> 14) >>> 0) / 4294967296; };
     const idx = [0, 1, 2, 3]; for (let j = 3; j > 0; j--) { const k = Math.floor(r() * (j + 1)); [idx[j], idx[k]] = [idx[k], idx[j]]; } return idx;
   }
+  const itemsOf = a => { const e = exam(a.examId); return a.items ? e.items.filter(q => a.items.includes(q.n)) : e.items; };
+  const nBajo = e => e.items.filter(q => q.l === 1).length;
   function questionsFor(a) {
-    const e = exam(a.examId);
-    return e.items.map(q => ({ n: q.n, l: q.l, t: q.tt, c: q.c ? 1 : 0, en: q.en ? 1 : 0, f: q.f || null, s: q.s, o: a.orden[q.n].map(i => q.o[i]) }));
+    return itemsOf(a).map(q => ({ n: q.n, l: q.l, t: q.tt, c: q.c ? 1 : 0, en: q.en ? 1 : 0, f: q.f || null, s: q.s, o: a.orden[q.n].map(i => q.o[i]) }));
   }
   function cleanAns(a, ans) {
     const o = {}; if (!ans || typeof ans !== 'object') return o;
@@ -86,10 +87,10 @@ export function createResidentes(ctx) {
   const LV = ['', 'Bajo', 'Medio', 'Alto', 'Muy alto'];
   function pctOf(o) { return o.total ? Math.round(o.ok / o.total * 100) : 0; }
   function grade(a) {
-    const e = exam(a.examId), resp = a.respuestas || {};
+    const e = exam(a.examId), resp = a.respuestas || {}, items = itemsOf(a);
     const tem = {}, niv = {}, est = { ok: 0, total: 0 }, eng = { ok: 0, total: 0 };
     let ok = 0, blancos = 0;
-    e.items.forEach(q => {
+    items.forEach(q => {
       const d = resp[q.n], bien = d != null && a.orden[q.n][d] === 0;
       if (d == null) blancos++;
       if (bien) ok++;
@@ -98,7 +99,7 @@ export function createResidentes(ctx) {
       if (q.f) { est.total++; if (bien) est.ok++; }
       if (q.en) { eng.total++; if (bien) eng.ok++; }
     });
-    const total = e.items.length, cal = Math.round(ok / total * 100);
+    const total = items.length, cal = Math.round(ok / total * 100);
     const estatus = cal >= 80 ? 'Aprobado con dominio' : cal >= e.minimo ? 'Aprobado' : 'No aprobado';
     const porTema = Object.keys(tem).map(t => ({ tema: t, ok: tem[t].ok, total: tem[t].total, pct: pctOf(tem[t]) })).sort((x, y) => y.pct - x.pct);
     const porNivel = Object.keys(niv).sort().map(l => ({ nivel: LV[l], ok: niv[l].ok, total: niv[l].total, pct: pctOf(niv[l]) }));
@@ -113,20 +114,22 @@ export function createResidentes(ctx) {
     const obs = [];
     const bajos = (niv[1] || { ok: 0, total: 0 }), medios = (niv[2] || { ok: 0, total: 0 }), altos = (niv[3] || { ok: 0, total: 0 }), mAltos = (niv[4] || { ok: 0, total: 0 });
     const basico = pctOf({ ok: bajos.ok + medios.ok, total: bajos.total + medios.total }), complejo = pctOf({ ok: altos.ok + mAltos.ok, total: altos.total + mAltos.total });
-    if (basico - complejo >= 20) obs.push('Domina los conceptos básicos (' + basico + '% en niveles bajo y medio), pero el rendimiento baja en los reactivos de mayor complejidad (' + complejo + '%). Conviene practicar razonamiento clínico con casos integrados.');
+    const hayB = bajos.total + medios.total > 0, hayC = altos.total + mAltos.total > 0;
+    if (!hayC) obs.push('Versión de complejidad baja: evalúa conceptos fundamentales de cardiología neonatal.');
+    else if (hayB && basico - complejo >= 20) obs.push('Domina los conceptos básicos (' + basico + '% en niveles bajo y medio), pero el rendimiento baja en los reactivos de mayor complejidad (' + complejo + '%). Conviene practicar razonamiento clínico con casos integrados.');
     else if (complejo >= 70 && basico >= 70) obs.push('Rendimiento homogéneo en todos los niveles de complejidad (' + basico + '% básicos, ' + complejo + '% complejos): buen razonamiento clínico integrado.');
     else if (complejo - basico >= 15) obs.push('Resuelve mejor los casos complejos (' + complejo + '%) que los conceptos básicos (' + basico + '%): repase definiciones, valores normales y dosis.');
     const pe = pctOf(est);
-    if (est.total && pe <= cal - 15) obs.push('La interpretación de estudios (ECG, radiografía, ecocardiograma y Doppler) quedó por debajo de su promedio (' + pe + '%). Practique lectura sistemática de trazos e imágenes.');
-    else if (est.total && pe >= cal + 10) obs.push('Buena interpretación de estudios de imagen y ECG (' + pe + '%), por encima de su promedio.');
-    if (eng.total && pctOf(eng) <= cal - 20) obs.push('Los casos clínicos en inglés tuvieron menor rendimiento (' + pctOf(eng) + '%); conviene leer bibliografía en inglés con regularidad.');
+    if (est.total >= 4 && pe <= cal - 15) obs.push('La interpretación de estudios (ECG, radiografía, ecocardiograma y Doppler) quedó por debajo de su promedio (' + pe + '%). Practique lectura sistemática de trazos e imágenes.');
+    else if (est.total >= 4 && pe >= cal + 10) obs.push('Buena interpretación de estudios de imagen y ECG (' + pe + '%), por encima de su promedio.');
+    if (eng.total >= 4 && pctOf(eng) <= cal - 20) obs.push('Los casos clínicos en inglés tuvieron menor rendimiento (' + pctOf(eng) + '%); conviene leer bibliografía en inglés con regularidad.');
     if (blancos) obs.push(blancos + ' reactivo(s) quedaron sin responder y se contaron como incorrectos.');
 
     const base = oportunidades.length ? oportunidades : consolidar.length ? consolidar : porTema.slice(-2).reverse();
     const lecturas = base.map(x => ({ tema: x.tema, pct: x.pct, lecturas: (e.temas[x.tema] || {}).lecturas || [] }));
     const siguiente = now() + e.diasReintento * DIA;
 
-    return { examen: e.nombre, calificacion: cal, aciertos: ok, total, minimo: e.minimo, estatus, blancos,
+    return { examen: e.nombre, version: a.items ? 'Complejidad baja' : 'Completo', calificacion: cal, aciertos: ok, total, minimo: e.minimo, estatus, blancos,
       porTema, porNivel, estudios: est.total ? { ok: est.ok, total: est.total, pct: pe } : null, ingles: eng.total ? { ok: eng.ok, total: eng.total, pct: pctOf(eng) } : null,
       fortalezas, oportunidades, consolidar, observaciones: obs, lecturas, siguiente, diasReintento: e.diasReintento };
   }
@@ -159,7 +162,7 @@ export function createResidentes(ctx) {
 
   A.me = async (p, t) => {
     const r = await resident(t), ats = await attemptsOf(r.id);
-    return { residente: pubRes(r), examenes: catalog().map(e => Object.assign(e, { estado: statusFor(r, ats, e.id) })),
+    return { residente: pubRes(r), examenes: catalog().map(e => Object.assign(e, { estado: statusFor(r, ats, e.id) }, r.soloBajo ? { reactivos: nBajo(exam(e.id)), version: 'Complejidad baja' } : {})),
       historial: ats.filter(a => a.estado === 'emitido').sort((x, y) => y.emitido - x.emitido).map(summary) };
   };
 
@@ -169,12 +172,13 @@ export function createResidentes(ctx) {
     let a = st.enCurso ? await S.get('res_attempts', st.enCurso.id) : null;
     if (!a) {
       if (!st.puedeIniciar) throw uerr('Podrá presentar de nuevo el examen a partir del ' + new Date(st.disponibleDesde).toLocaleDateString('es-MX', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'America/Mazatlan' }) + '.');
-      const orden = {}; e.items.forEach(q => { orden[q.n] = shuffled(ctx.rand(4)); });
-      a = { id: 'ra_' + ctx.rand(8), residentId: r.id, examId, num: ats.filter(x => x.examId === examId).length + 1, estado: 'en_curso', inicio: now(), orden, respuestas: {} };
+      const sel = r.soloBajo ? e.items.filter(q => q.l === 1) : e.items;
+      const orden = {}; sel.forEach(q => { orden[q.n] = shuffled(ctx.rand(4)); });
+      a = { id: 'ra_' + ctx.rand(8), residentId: r.id, examId, items: r.soloBajo ? sel.map(q => q.n) : undefined, num: ats.filter(x => x.examId === examId).length + 1, estado: 'en_curso', inicio: now(), orden, respuestas: {} };
       await S.put('res_attempts', a);
       if ((r.permitirAntes || {})[examId]) { delete r.permitirAntes[examId]; await S.put('res_residents', r); }
     }
-    return { intento: { id: a.id, num: a.num, inicio: a.inicio, examen: e.nombre, minimo: e.minimo }, preguntas: questionsFor(a), respuestas: a.respuestas };
+    return { intento: { id: a.id, num: a.num, inicio: a.inicio, examen: e.nombre, minimo: e.minimo, version: a.items ? 'Complejidad baja' : 'Completo' }, preguntas: questionsFor(a), respuestas: a.respuestas };
   };
 
   async function ownOpen(r, id) {
@@ -212,14 +216,14 @@ export function createResidentes(ctx) {
       const mine = ats.filter(a => a.residentId === r.id);
       return Object.assign(pubRes(r), { estados: catalog().map(e => statusFor(r, mine, e.id)), intentos: mine.filter(a => a.estado === 'emitido').sort((x, y) => y.emitido - x.emitido).map(a => Object.assign(summary(a), { duracionMin: a.duracionMin || null })) });
     });
-    return { residentes: rows, examenes: catalog(), puedeBorrar: u.rol === 'admin', yo: { nombre: (u.nombre + ' ' + (u.apellidos || '')).trim(), rol: u.rol } };
+    return { residentes: rows, examenes: catalog(), reactivosBajo: nBajo(BANK.cardio), puedeBorrar: u.rol === 'admin', yo: { nombre: (u.nombre + ' ' + (u.apellidos || '')).trim(), rol: u.rol } };
   };
   A['adm.create'] = async (p, t) => {
     const u = await staff(t), nombre = N(p.nombre).replace(/\s+/g, ' '), nn = normName(nombre);
     if (nn.split(' ').length < 2) throw uerr('Escriba nombre y apellidos del residente.');
     if ((await S.list('res_residents')).some(x => x.nombreNorm === nn)) throw uerr('Ya existe un residente con ese nombre.');
     const code = newCode(), salt = ctx.rand(12);
-    const r = { id: 'rr_' + ctx.rand(8), nombre, nombreNorm: nn, grado: N(p.grado).slice(0, 30), activo: true, creado: now(), salt, hash: hashCode(code, salt), fallos: 0, permitirAntes: {}, alta: u.usuario };
+    const r = { id: 'rr_' + ctx.rand(8), nombre, nombreNorm: nn, grado: N(p.grado).slice(0, 30), soloBajo: !!p.soloBajo, activo: true, creado: now(), salt, hash: hashCode(code, salt), fallos: 0, permitirAntes: {}, alta: u.usuario };
     await S.put('res_residents', r);
     await audit({ tipo: 'residente_alta', residente: nombre, usuario: u.usuario });
     return { residente: pubRes(r), codigo: code };
@@ -240,9 +244,10 @@ export function createResidentes(ctx) {
       if (!r.activo) for (const s of await S.list('res_sessions')) if (s.residentId === r.id) await S.remove('res_sessions', s.id);
     }
     if (p.grado != null) r.grado = N(p.grado).slice(0, 30);
+    if (p.soloBajo != null) r.soloBajo = !!p.soloBajo;
     if (p.permitirAntes) { exam(p.permitirAntes); r.permitirAntes = Object.assign(r.permitirAntes || {}, { [p.permitirAntes]: now() }); }
     await S.put('res_residents', r);
-    await audit({ tipo: p.permitirAntes ? 'residente_reintento' : p.activo === false ? 'residente_suspendido' : 'residente_actualizado', residente: r.nombre, usuario: u.usuario });
+    await audit({ tipo: p.soloBajo != null ? 'residente_actualizado' : p.permitirAntes ? 'residente_reintento' : p.activo === false ? 'residente_suspendido' : 'residente_actualizado', residente: r.nombre, usuario: u.usuario });
     return { residente: pubRes(r) };
   };
   A['adm.delete'] = async (p, t) => {
