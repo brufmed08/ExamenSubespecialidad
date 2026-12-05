@@ -93,6 +93,21 @@ export function createResidentes(ctx) {
     });
   }
 
+  /* ---------- boleta: la mejor calificación de cada examen ---------- */
+  function boletaOf(r, ats) {
+    const em = ats.filter(a => a.estado === 'emitido');
+    const examenes = catalog().map(e => {
+      const mine = em.filter(a => a.examId === e.id).sort((x, y) => x.emitido - y.emitido);
+      const mejor = mine.reduce((b, a) => (!b || a.reporte.calificacion > b.reporte.calificacion ? a : b), null);
+      return { id: e.id, nombre: e.nombre, minimo: e.minimo,
+        intentos: mine.map(a => ({ id: a.id, num: a.num, fecha: a.emitido, calificacion: a.reporte.calificacion, estatus: a.reporte.estatus, version: a.reporte.version, mejor: a === mejor })),
+        mejor: mejor ? { id: mejor.id, num: mejor.num, fecha: mejor.emitido, calificacion: mejor.reporte.calificacion, estatus: mejor.reporte.estatus, version: mejor.reporte.version, aciertos: mejor.reporte.aciertos, total: mejor.reporte.total } : null };
+    });
+    const con = examenes.filter(x => x.mejor);
+    const promedio = con.length ? Math.round(con.reduce((t, x) => t + x.mejor.calificacion, 0) / con.length * 10) / 10 : null;
+    return { residente: pubRes(r), examenes, promedio, presentados: con.length, aprobados: con.filter(x => x.mejor.calificacion >= x.minimo).length, total: examenes.length, emitida: now() };
+  }
+
   /* ---------- calificación y retroalimentación ---------- */
   const LV = ['', 'Bajo', 'Medio', 'Alto', 'Muy alto'];
   function pctOf(o) { return o.total ? Math.round(o.ok / o.total * 100) : 0; }
@@ -225,6 +240,8 @@ export function createResidentes(ctx) {
     return { intento: summary(a), reporte: a.reporte, reactivos: reviewOf(a) };
   };
 
+  A.boleta = async (p, t) => { const r = await resident(t); return { boleta: boletaOf(r, await attemptsOf(r.id)) }; };
+
   /* ----- personal ----- */
   A['adm.list'] = async (p, t) => {
     const u = await staff(t);
@@ -277,6 +294,7 @@ export function createResidentes(ctx) {
     await audit({ tipo: 'residente_borrado', residente: r.nombre, usuario: u.usuario });
     return { ok: true };
   };
+  A['adm.boleta'] = async (p, t) => { await staff(t); const r = await getRes(p.id); return { boleta: boletaOf(r, await attemptsOf(r.id)) }; };
   A['adm.review'] = async (p, t) => {
     await staff(t);
     const a = await S.get('res_attempts', N(p.attemptId));
