@@ -56,7 +56,7 @@ export function createResidentes(ctx) {
   const pubRes = r => ({ id: r.id, nombre: r.nombre, grado: r.grado || '', soloBajo: !!r.soloBajo, activo: r.activo !== false, creado: r.creado, ultimoAcceso: r.ultimoAcceso || null, permitirAntes: r.permitirAntes || {} });
   async function attemptsOf(rid) { return (await S.list('res_attempts')).filter(a => a.residentId === rid).sort((x, y) => x.inicio - y.inicio); }
   function catalog() { return Object.values(BANK).map(e => ({ id: e.id, nombre: e.nombre, descripcion: e.descripcion, reactivos: e.items.length, minimo: e.minimo, diasReintento: e.diasReintento })); }
-  function summary(a) { return { id: a.id, examId: a.examId, examen: exam(a.examId).nombre, num: a.num, estado: a.estado, inicio: a.inicio, emitido: a.emitido || null, calificacion: a.estado === 'emitido' ? a.reporte.calificacion : null, estatus: a.estado === 'emitido' ? a.reporte.estatus : null, siguiente: a.siguiente || null }; }
+  function summary(a) { return { id: a.id, examId: a.examId, examen: exam(a.examId).nombre, num: a.num, estado: a.estado, inicio: a.inicio, emitido: a.emitido || null, calificacion: a.estado === 'emitido' ? a.reporte.calificacion : null, estatus: a.estado === 'emitido' ? a.reporte.estatus : null, siguiente: a.siguiente || null, revision: !!a.revision }; }
   function statusFor(r, ats, examId) {
     const e = exam(examId), mine = ats.filter(a => a.examId === examId);
     const curso = mine.find(a => a.estado === 'en_curso');
@@ -81,6 +81,16 @@ export function createResidentes(ctx) {
     const o = {}; if (!ans || typeof ans !== 'object') return o;
     for (const k in ans) { const v = +ans[k]; if (a.orden[k] && v >= 0 && v <= 3 && Number.isInteger(v)) o[k] = v; }
     return o;
+  }
+
+  /* ---------- revisión reactivo por reactivo (respuesta elegida, correcta y explicación) ---------- */
+  function reviewOf(a) {
+    const resp = a.respuestas || {};
+    return itemsOf(a).map(q => {
+      const ord = a.orden[q.n], d = resp[q.n], ops = ord.map(i => q.o[i]), clave = ord.indexOf(0);
+      const elegida = d == null ? null : d, bien = elegida != null && ord[elegida] === 0;
+      return { n: q.n, l: q.l, t: q.tt, c: q.c ? 1 : 0, en: q.en ? 1 : 0, f: q.f || null, s: q.s, o: ops, elegida, correcta: clave, bien, explicacion: q.e || '' };
+    });
   }
 
   /* ---------- calificación y retroalimentación ---------- */
@@ -208,6 +218,13 @@ export function createResidentes(ctx) {
     return { reporte: a.reporte, intento: summary(a), residente: pubRes(r) };
   };
 
+  A.review = async (p, t) => {
+    const r = await resident(t), a = await ownOpen(r, p.attemptId);
+    if (a.estado !== 'emitido') throw uerr('El examen aún no se ha calificado.');
+    if (!a.revision) throw uerr('La revisión de este examen aún no ha sido autorizada por el coordinador.', 'FORBIDDEN');
+    return { intento: summary(a), reporte: a.reporte, reactivos: reviewOf(a) };
+  };
+
   /* ----- personal ----- */
   A['adm.list'] = async (p, t) => {
     const u = await staff(t);
@@ -259,6 +276,24 @@ export function createResidentes(ctx) {
     await S.remove('res_residents', r.id);
     await audit({ tipo: 'residente_borrado', residente: r.nombre, usuario: u.usuario });
     return { ok: true };
+  };
+  A['adm.review'] = async (p, t) => {
+    await staff(t);
+    const a = await S.get('res_attempts', N(p.attemptId));
+    if (!a || a.estado !== 'emitido') throw uerr('Resultado no encontrado.');
+    const r = await S.get('res_residents', a.residentId);
+    return { intento: summary(a), reporte: a.reporte, residente: r ? pubRes(r) : null, reactivos: reviewOf(a) };
+  };
+  A['adm.revision'] = async (p, t) => {
+    const u = await staff(t);
+    const a = await S.get('res_attempts', N(p.attemptId));
+    if (!a || a.estado !== 'emitido') throw uerr('Resultado no encontrado.');
+    a.revision = !!p.autorizar;
+    if (a.revision) { a.revisionFecha = now(); a.revisionPor = u.usuario; } else { delete a.revisionFecha; delete a.revisionPor; }
+    await S.put('res_attempts', a);
+    const r = await S.get('res_residents', a.residentId);
+    await audit({ tipo: a.revision ? 'residente_revision_autorizada' : 'residente_revision_retirada', residente: r ? r.nombre : a.residentId, intento: a.id, usuario: u.usuario });
+    return { intento: summary(a) };
   };
   A['adm.report'] = async (p, t) => {
     await staff(t);
