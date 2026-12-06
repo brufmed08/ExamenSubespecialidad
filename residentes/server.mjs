@@ -55,8 +55,8 @@ export function createResidentes(ctx) {
   /* ---------- utilidades ---------- */
   const pubRes = r => ({ id: r.id, nombre: r.nombre, grado: r.grado || '', soloBajo: !!r.soloBajo, activo: r.activo !== false, creado: r.creado, ultimoAcceso: r.ultimoAcceso || null, permitirAntes: r.permitirAntes || {} });
   async function attemptsOf(rid) { return (await S.list('res_attempts')).filter(a => a.residentId === rid).sort((x, y) => x.inicio - y.inicio); }
-  function catalog() { return Object.values(BANK).map(e => ({ id: e.id, nombre: e.nombre, descripcion: e.descripcion, reactivos: e.items.length, minimo: e.minimo, diasReintento: e.diasReintento })); }
-  function summary(a) { return { id: a.id, examId: a.examId, examen: exam(a.examId).nombre, num: a.num, estado: a.estado, inicio: a.inicio, emitido: a.emitido || null, calificacion: a.estado === 'emitido' ? a.reporte.calificacion : null, estatus: a.estado === 'emitido' ? a.reporte.estatus : null, siguiente: a.siguiente || null, revision: !!a.revision }; }
+  function catalog() { return Object.values(BANK).map(e => ({ id: e.id, nombre: e.nombre, corto: e.corto || e.nombre, descripcion: e.descripcion, reactivos: e.items.length, minimo: e.minimo, diasReintento: e.diasReintento })); }
+  function summary(a) { return { id: a.id, examId: a.examId, examen: exam(a.examId).nombre, corto: exam(a.examId).corto || exam(a.examId).nombre, num: a.num, estado: a.estado, inicio: a.inicio, emitido: a.emitido || null, calificacion: a.estado === 'emitido' ? a.reporte.calificacion : null, estatus: a.estado === 'emitido' ? a.reporte.estatus : null, siguiente: a.siguiente || null, revision: !!a.revision }; }
   function statusFor(r, ats, examId) {
     const e = exam(examId), mine = ats.filter(a => a.examId === examId);
     const curso = mine.find(a => a.estado === 'en_curso');
@@ -130,8 +130,8 @@ export function createResidentes(ctx) {
     else if (complejo >= 70 && basico >= 70) obs.push('Rendimiento homogéneo en todos los niveles de complejidad (' + basico + '% básicos, ' + complejo + '% complejos): buen razonamiento clínico integrado.');
     else if (complejo - basico >= 15) obs.push('Resuelve mejor los casos complejos (' + complejo + '%) que los conceptos básicos (' + basico + '%): repase definiciones, valores normales y dosis.');
     const pe = pctOf(est);
-    if (est.total >= 4 && pe <= cal - 15) obs.push('La interpretación de estudios (ECG, radiografía, ecocardiograma y Doppler) quedó por debajo de su promedio (' + pe + '%). Practique lectura sistemática de trazos e imágenes.');
-    else if (est.total >= 4 && pe >= cal + 10) obs.push('Buena interpretación de estudios de imagen y ECG (' + pe + '%), por encima de su promedio.');
+    if (est.total >= 4 && pe <= cal - 15) obs.push('La interpretación de estudios (' + (e.estudiosObs || 'imagen y trazos') + ') quedó por debajo de su promedio (' + pe + '%). Practique lectura sistemática de trazos e imágenes.');
+    else if (est.total >= 4 && pe >= cal + 10) obs.push('Buena interpretación de estudios (' + (e.estudiosObs || 'imagen y trazos') + ') (' + pe + '%), por encima de su promedio.');
     if (eng.total >= 4 && pctOf(eng) <= cal - 20) obs.push('Los casos clínicos en inglés tuvieron menor rendimiento (' + pctOf(eng) + '%); conviene leer bibliografía en inglés con regularidad.');
     if (blancos) obs.push(blancos + ' reactivo(s) quedaron sin responder y se contaron como incorrectos.');
 
@@ -140,7 +140,7 @@ export function createResidentes(ctx) {
     const siguiente = now() + e.diasReintento * DIA;
 
     return { examen: e.nombre, version: a.items ? 'Complejidad baja' : 'Completo', calificacion: cal, aciertos: ok, total, minimo: e.minimo, estatus, blancos,
-      porTema, porNivel, estudios: est.total ? { ok: est.ok, total: est.total, pct: pe } : null, ingles: eng.total ? { ok: eng.ok, total: eng.total, pct: pctOf(eng) } : null,
+      porTema, porNivel, estudios: est.total ? { ok: est.ok, total: est.total, pct: pe } : null, estudiosLabel: e.estudios || 'Interpretación de estudios', ingles: eng.total ? { ok: eng.ok, total: eng.total, pct: pctOf(eng) } : null,
       fortalezas, oportunidades, consolidar, observaciones: obs, lecturas, siguiente, diasReintento: e.diasReintento };
   }
 
@@ -233,7 +233,7 @@ export function createResidentes(ctx) {
       const mine = ats.filter(a => a.residentId === r.id);
       return Object.assign(pubRes(r), { estados: catalog().map(e => statusFor(r, mine, e.id)), intentos: mine.filter(a => a.estado === 'emitido').sort((x, y) => y.emitido - x.emitido).map(a => Object.assign(summary(a), { duracionMin: a.duracionMin || null })) });
     });
-    return { residentes: rows, examenes: catalog(), reactivosBajo: nBajo(BANK.cardio), puedeBorrar: u.rol === 'admin', yo: { nombre: (u.nombre + ' ' + (u.apellidos || '')).trim(), rol: u.rol } };
+    return { residentes: rows, examenes: catalog(), reactivosBajo: Object.fromEntries(Object.values(BANK).map(e => [e.id, nBajo(e)])), puedeBorrar: u.rol === 'admin', yo: { nombre: (u.nombre + ' ' + (u.apellidos || '')).trim(), rol: u.rol } };
   };
   A['adm.create'] = async (p, t) => {
     const u = await staff(t), nombre = N(p.nombre).replace(/\s+/g, ' '), nn = normName(nombre);

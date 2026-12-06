@@ -2,3 +2,4 @@ node_modules/
 public/
 .netlify/*
 !.netlify/results.md
+__pycache__/

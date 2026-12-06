@@ -198,6 +198,9 @@ figure .ctl{position:absolute;right:8px;bottom:8px;min-height:36px;padding:0 12p
 /*__FIGS__*/
 </script>
 <script>
+/*__FIGS_RESP__*/
+</script>
+<script>
 (function(){
 var $=function(s){return document.querySelector(s)},$$=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
 var esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
@@ -257,10 +260,10 @@ function startExam(id){
     d.preguntas.forEach(function(q){
       var sec=q.en?'Clinical cases in English':q.t;
       if(sec!==last){html+='<h2 class="sec">'+esc(sec)+'</h2>';last=sec}
-      var vid=isVideo(q.f),light=q.f&&(q.f.k==='ecg'||q.f.k==='sat');
+      var vid=isVideo(q.f),light=figLight(q.f);
       html+='<article class="q" id="q'+q.n+'"><div class="qh"><span class="qn">'+q.n+'</span><span class="lv l'+q.l+'">'+LV[q.l]+'</span><span>'+esc(q.t)+'</span>'+(q.c?'<span class="tag">'+(q.en?'Clinical case':'Caso clínico')+'</span>':'')+(q.f?'<span class="tag '+(vid?'v':'i')+'">'+(vid?'Video':'Imagen')+'</span>':'')+(q.en?'<span class="tag en">English</span>':'')+'</div>'+
         '<p class="stem">'+esc(q.s)+'</p>'+
-        (q.f?'<figure class="'+(light?'light ':'')+(q.f.k==='ecg'||q.f.k==='mon'?'':'sm')+'">'+renderFig(q.f)+(vid||q.f.k==='dop'?'<button class="ctl" data-play>Pausa</button>':'')+'</figure>':'')+
+        (q.f?'<figure class="'+(light?'light ':'')+(figWide(q.f)?'':'sm')+'">'+renderFig(q.f)+(vid||q.f.k==='dop'?'<button class="ctl" data-play>Pausa</button>':'')+'</figure>':'')+
         '<div class="ops" role="radiogroup" aria-label="Opciones del reactivo '+q.n+'">'+q.o.map(function(o,p){return '<label class="op" data-p="'+p+'"><input type="radio" name="r'+q.n+'" value="'+p+'"><span class="k">'+L[p]+'</span><span>'+esc(o)+'</span></label>'}).join('')+'</div></article>';
     });
     $('#ex-list').innerHTML=html;
@@ -297,7 +300,7 @@ function report(d,admin){
     '<section class="card"><h2 class="h2">Áreas de oportunidad</h2>'+(r.oportunidades.length?'<div class="fb op">'+r.oportunidades.map(function(f){return '<div><b>'+esc(f.tema)+' · '+f.pct+'% · prioridad '+f.prioridad.toLowerCase()+'</b>'+esc(f.texto)+'</div>'}).join('')+'</div>':'<p class="muted" style="margin:0">Ningún tema por debajo de 70 %.</p>')+
     (r.consolidar.length?'<h3 style="font-size:15px;margin:16px 0 8px">Para consolidar (70–79 %)</h3><div class="fb cons">'+r.consolidar.map(function(f){return '<div><b>'+esc(f.tema)+' · '+f.pct+'%</b>'+esc(f.texto)+'</div>'}).join('')+'</div>':'')+'</section></div>';
   h+='<section class="blk card"><h2 class="h2">Desempeño por tema</h2>'+bars(r.porTema,'tema')+'<h2 class="h2" style="margin-top:22px">Por nivel de complejidad</h2>'+bars(r.porNivel,'nivel')+
-    (r.estudios||r.ingles?'<h2 class="h2" style="margin-top:22px">Habilidades específicas</h2>'+bars([r.estudios&&Object.assign({k:'Interpretación de estudios (ECG, Rx, eco, Doppler)'},r.estudios),r.ingles&&Object.assign({k:'Casos clínicos en inglés'},r.ingles)].filter(Boolean),'k'):'')+'</section>';
+    (r.estudios||r.ingles?'<h2 class="h2" style="margin-top:22px">Habilidades específicas</h2>'+bars([r.estudios&&Object.assign({k:r.estudiosLabel||'Interpretación de estudios (ECG, Rx, eco, Doppler)'},r.estudios),r.ingles&&Object.assign({k:'Casos clínicos en inglés'},r.ingles)].filter(Boolean),'k'):'')+'</section>';
   h+='<section class="blk card"><h2 class="h2">Lista de lectura para su próximo intento</h2><p class="muted" style="margin:-4px 0 14px;font-size:14.5px">Ordenada de mayor a menor prioridad según sus resultados'+(r.oportunidades.length?'':' (temas a consolidar)')+'.</p><div class="reads">'+r.lecturas.map(function(x,i){return '<div><h3>'+(i+1)+'. '+esc(x.tema)+' <span class="muted" style="font-weight:500">· '+x.pct+'%</span></h3><ol>'+x.lecturas.map(function(l){return '<li>'+esc(l)+'</li>'}).join('')+'</ol></div>'}).join('')+'</div></section>';
   h+='<section class="blk next"><div style="font-size:30px" aria-hidden="true">📅</div><div><div style="font-size:13px;color:#9fc6c3;text-transform:uppercase;letter-spacing:.06em">Próximo intento</div><b>'+fd(r.siguiente)+'</b><div style="font-size:14px;color:#cfe2e6">Podrá presentar de nuevo el examen '+r.diasReintento+' días después de este resultado. Use la lista de lectura para prepararse.</div></div></section>';
   if(admin)h+='<section class="blk card noprint"><h2 class="h2">Respuestas y revisión</h2><p class="muted" style="margin:-4px 0 14px;font-size:14.5px">Usted puede ver las respuestas de este intento en cualquier momento. El residente solo podrá revisar su examen (respuesta correcta y explicación de cada reactivo) cuando usted lo autorice.</p>'+
@@ -324,10 +327,10 @@ function renderReview(){
     if(RV.solo&&q.bien)return;
     var sec=q.en?'Clinical cases in English':q.t;
     if(sec!==last){h+='<h2 class="sec">'+esc(sec)+'</h2>';last=sec}
-    var vid=isVideo(q.f),light=q.f&&(q.f.k==='ecg'||q.f.k==='sat');
+    var vid=isVideo(q.f),light=figLight(q.f);
     h+='<article class="q '+(q.bien?'ok-q':'no-q')+'"><div class="qh"><span class="qn">'+q.n+'</span><span class="lv l'+q.l+'">'+LV[q.l]+'</span><span>'+esc(q.t)+'</span>'+(q.bien?'<span class="pill ok">Correcta</span>':q.elegida==null?'<span class="pill warn">Sin responder</span>':'<span class="pill bad">Incorrecta</span>')+'</div>'+
       '<p class="stem">'+esc(q.s)+'</p>'+
-      (q.f?'<figure class="'+(light?'light ':'')+(q.f.k==='ecg'||q.f.k==='mon'?'':'sm')+'">'+renderFig(q.f)+(vid||q.f.k==='dop'?'<button class="ctl" data-play>Pausa</button>':'')+'</figure>':'')+
+      (q.f?'<figure class="'+(light?'light ':'')+(figWide(q.f)?'':'sm')+'">'+renderFig(q.f)+(vid||q.f.k==='dop'?'<button class="ctl" data-play>Pausa</button>':'')+'</figure>':'')+
       '<div class="ops">'+q.o.map(function(o,p){var c=p===q.correcta?'good':p===q.elegida?'bad':'',mk=p===q.correcta?(p===q.elegida?(admin?'✓ Respondió · correcta':'✓ Su respuesta · correcta'):'✓ Respuesta correcta'):p===q.elegida?'✗ '+(admin?'Respondió':'Su respuesta'):'';
         return '<div class="op '+c+'"><span class="k">'+L[p]+'</span><span>'+esc(o)+'</span>'+(mk?'<span class="mk">'+mk+'</span>':'')+'</div>'}).join('')+'</div>'+
       '<div class="why'+(q.bien?'':' no')+'"><b>'+(q.bien?'¿Por qué es correcta?':q.elegida==null?'No respondió':'¿Por qué se equivocó?')+'</b>'+
@@ -361,13 +364,13 @@ function admin(){
     $('#ad-count').textContent=d.residentes.length+' residente(s)';
     var A=window.__ADM=d;
     $('#ad-list').innerHTML=d.residentes.length?'<table class="tbl"><thead><tr><th>Residente</th><th>Acceso</th><th>Resultados</th><th>Próximo intento</th><th>Acciones</th></tr></thead><tbody>'+d.residentes.map(function(r){
-      var st=r.estados[0]||{},nx=st.enCurso?'<span class="pill warn">Examen en curso</span>':st.puedeIniciar?'<span class="pill ok">Disponible</span>':'<span class="pill">'+fd(st.disponibleDesde)+'</span>';
-      return '<tr><td><b>'+esc(r.nombre)+'</b><div class="muted" style="font-size:13px">'+esc(r.grado||'')+' · '+(r.soloBajo?'<span class="lv l1">Solo baja · '+d.reactivosBajo+' reactivos</span>':'examen completo')+(r.ultimoAcceso?' · último acceso '+fd(r.ultimoAcceso,1):' · sin ingresar')+'</div></td>'+
+      var ex={};d.examenes.forEach(function(e){ex[e.id]=e});
+      var nx=r.estados.map(function(st){var e=ex[st.examId]||{};return '<div style="margin-bottom:6px"><span class="muted" style="font-size:12.5px">'+esc(e.corto||e.nombre)+':</span> '+(st.enCurso?'<span class="pill warn">En curso</span>':st.puedeIniciar?'<span class="pill ok">Disponible</span>':'<span class="pill">'+fd(st.disponibleDesde)+'</span> <button class="btn sm" data-aallow="'+r.id+'" data-ex="'+st.examId+'">Permitir ya</button>')+'</div>'}).join('');
+      return '<tr><td><b>'+esc(r.nombre)+'</b><div class="muted" style="font-size:13px">'+esc(r.grado||'')+' · '+(r.soloBajo?'<span class="lv l1">Solo complejidad baja</span>':'examen completo')+(r.ultimoAcceso?' · último acceso '+fd(r.ultimoAcceso,1):' · sin ingresar')+'</div></td>'+
         '<td>'+(r.activo?'<span class="pill ok">Activo</span>':'<span class="pill bad">Suspendido</span>')+'</td>'+
-        '<td>'+(r.intentos.length?r.intentos.map(function(a){return '<button class="btn sm" style="margin:0 6px 6px 0" data-arep="'+a.id+'" title="'+esc(a.examen)+' · '+fd(a.emitido,1)+(a.revision?' · revisión autorizada':'')+'">#'+a.num+': <b>'+a.calificacion+'</b>'+(a.revision?' 👁':'')+'</button>'}).join(''):'<span class="muted">—</span>')+'</td>'+
+        '<td>'+(r.intentos.length?r.intentos.map(function(a){return '<button class="btn sm" style="margin:0 6px 6px 0" data-arep="'+a.id+'" title="'+esc(a.examen)+' · '+fd(a.emitido,1)+(a.revision?' · revisión autorizada':'')+'">'+esc(a.corto||'')+' #'+a.num+': <b>'+a.calificacion+'</b>'+(a.revision?' 👁':'')+'</button>'}).join(''):'<span class="muted">—</span>')+'</td>'+
         '<td>'+nx+'</td>'+
         '<td><div class="row" style="gap:6px"><button class="btn sm" data-acode="'+r.id+'">Nuevo código</button>'+
-        (!st.puedeIniciar&&!st.enCurso?'<button class="btn sm" data-aallow="'+r.id+'">Permitir ya</button>':'')+
         '<button class="btn sm" data-alvl="'+r.id+'" data-on="'+(r.soloBajo?0:1)+'">'+(r.soloBajo?'Examen completo':'Solo baja')+'</button>'+
         '<button class="btn sm" data-atog="'+r.id+'" data-on="'+(r.activo?0:1)+'">'+(r.activo?'Suspender':'Reactivar')+'</button>'+
         (d.puedeBorrar?'<button class="btn sm danger" data-adel="'+r.id+'">Borrar</button>':'')+'</div></td></tr>'}).join('')+'</tbody></table>':'<p class="muted" style="margin:0">Aún no hay residentes con acceso. Agregue el primero arriba.</p>';
@@ -390,7 +393,7 @@ document.addEventListener('click',function(ev){
     return confirmDlg(au?'¿Autorizar que el residente revise este examen? Verá su respuesta, la respuesta correcta y la explicación de cada reactivo.':'¿Retirar la autorización? El residente dejará de ver la revisión de este examen.',au?'Autorizar':'Retirar',function(){
       adm('revision',{attemptId:aid,autorizar:au}).then(function(){closeDlg();toast(au?'Revisión autorizada':'Autorización retirada');return adm('report',{attemptId:aid}).then(function(d){report(d,true)})}).catch(function(e){closeDlg();toast(e.error)})},!au)}
   if((b=ev.target.closest('[data-acode]'))){var r=findR(b.dataset.acode);return confirmDlg('¿Generar un código nuevo para '+r.nombre+'? El código anterior deja de funcionar.','Generar',function(){adm('code',{id:r.id}).then(function(d){codeDlg(d.residente.nombre,d.codigo)}).catch(function(e){toast(e.error)})})}
-  if((b=ev.target.closest('[data-aallow]'))){var r2=findR(b.dataset.aallow);return confirmDlg('¿Permitir que '+r2.nombre+' presente el examen antes de que se cumplan los 14 días?','Permitir',function(){adm('update',{id:r2.id,permitirAntes:'cardio'}).then(function(){closeDlg();admin();toast('Reintento habilitado')}).catch(function(e){toast(e.error)})})}
+  if((b=ev.target.closest('[data-aallow]'))){var r2=findR(b.dataset.aallow),exn=((window.__ADM.examenes||[]).filter(function(e){return e.id===b.dataset.ex})[0]||{}).nombre||'';return confirmDlg('¿Permitir que '+r2.nombre+' presente '+exn+' antes de que se cumplan los 14 días?','Permitir',function(){adm('update',{id:r2.id,permitirAntes:b.dataset.ex}).then(function(){closeDlg();admin();toast('Reintento habilitado')}).catch(function(e){toast(e.error)})})}
   if((b=ev.target.closest('[data-alvl]'))){var lo=b.dataset.on==='1';return adm('update',{id:b.dataset.alvl,soloBajo:lo}).then(function(){admin();toast(lo?'Presentará solo reactivos de complejidad baja (desde su próximo intento)':'Presentará el examen completo (desde su próximo intento)')}).catch(function(e){toast(e.error)})}
   if((b=ev.target.closest('[data-atog]'))){var on=b.dataset.on==='1';return adm('update',{id:b.dataset.atog,activo:on}).then(function(){admin();toast(on?'Acceso reactivado':'Acceso suspendido')}).catch(function(e){toast(e.error)})}
   if((b=ev.target.closest('[data-adel]'))){var r3=findR(b.dataset.adel);return confirmDlg('¿Borrar a '+r3.nombre+' y todos sus resultados? Esta acción no se puede deshacer.','Borrar',function(){adm('delete',{id:r3.id}).then(function(){closeDlg();admin();toast('Residente borrado')}).catch(function(e){toast(e.error)})},true)}

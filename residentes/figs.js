@@ -163,5 +163,5 @@ function renderFig(f){
   if(f.k==="sat")return figSat(f.pre,f.post);
   return ""
 }
-const isVideo=f=>!!f&&(f.k==="mon"||f.k==="echo"||(f.k==="dop"&&!!f.a));
+var isVideo=f=>!!f&&(f.k==="mon"||f.k==="echo"||(f.k==="dop"&&!!f.a));
 
