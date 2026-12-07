@@ -54,7 +54,7 @@ for i,q in enumerate(Q):
     for k in ('c','en','f'):
         if k in q: it[k]=q[k]
     items.append(it)
-CARDIO={'id':'cardio','nombre':'Cardiología Neonatal','corto':'Cardio','descripcion':'100 reactivos de cardiología neonatal: preguntas directas y casos clínicos con ECG, radiografía, ecocardiografía y Doppler, en cuatro niveles de complejidad.','minimo':60,'diasReintento':14,
+CARDIO={'id':'cardio','nombre':'Cardiología Neonatal','corto':'Cardio','descripcion':'100 reactivos de cardiología neonatal por examen: preguntas directas y casos clínicos con ECG, radiografía, ecocardiografía y Doppler, en cuatro niveles de complejidad.','minimo':60,'diasReintento':14,
  'estudios':'Interpretación de estudios (ECG, Rx, eco, Doppler)','estudiosObs':'ECG, radiografía, ecocardiograma y Doppler','items':items,
  'temas':{k:{'foco':v['foco'],'lecturas':v['lect']} for k,v in TEMAS.items()}}
 exec(open(os.path.join(D,'resp_items.py'),encoding='utf-8').read(),RS:={})
@@ -66,10 +66,49 @@ for i,x in enumerate(RS['Q']):
         if k in x: it[k]=x[k]
     assert x['t'] in TEMAS_RESP, x['t']
     ritems.append(it)
-RESP={'id':'resp','nombre':'Respiratorio Neonatal','corto':'Resp','descripcion':'100 reactivos de neumología neonatal: SDR y surfactante, ventilación, fugas aéreas, apnea, DBP, malformaciones y reanimación, con radiografías, ecografía pulmonar, curvas del ventilador y gasometrías, en cuatro niveles de complejidad.','minimo':60,'diasReintento':14,
+RESP={'id':'resp','nombre':'Respiratorio Neonatal','corto':'Resp','descripcion':'100 reactivos de neumología neonatal por examen: SDR y surfactante, ventilación, fugas aéreas, apnea, DBP, malformaciones y reanimación, con radiografías, ecografía pulmonar, curvas del ventilador y gasometrías, en cuatro niveles de complejidad.','minimo':60,'diasReintento':14,
  'estudios':'Interpretación de estudios (Rx, ecografía, ventilador, gasometría)','estudiosObs':'radiografía, ecografía pulmonar, curvas del ventilador, gasometrías y monitor','items':ritems,
  'temas':{k:{'foco':v['foco'],'lecturas':v['lect']} for k,v in TEMAS_RESP.items()}}
-EX={'cardio':CARDIO,'resp':RESP}
+# ---------- Formas A y B ----------
+# Todos los residentes presentan la misma forma en el mismo intento: A en el 1.º (y 3.º…), B en el 2.º (y 4.º…).
+# La forma B sustituye 75 de los 100 reactivos de la A por reactivos hermanos (mismo tema y nivel de complejidad).
+def add_forms(EXM,QB):
+    items=EXM['items'];byn={q['n']:q for q in items};nxt=len(items)+1;swap={}
+    for x in QB:
+        p=byn[x['par']];assert x['par'] not in swap,x['par']
+        it={'n':nxt,'l':p['l'],'t':p['t'],'tt':p['tt'],'s':x['s'],'o':x['o'],'e':x['e'],'par':p['n']}
+        if p.get('en'):it['en']=1
+        for k in ('c','f'):
+            if k in x: it[k]=x[k]
+        assert len(it['o'])==4 and len(set(it['o']))==4,it['s']
+        items.append(it);swap[p['n']]=nxt;nxt+=1
+    A=[q['n'] for q in items if 'par' not in q]
+    EXM['formas']={'A':A,'B':[swap.get(n,n) for n in A]}
+    comun=len(set(EXM['formas']['A'])&set(EXM['formas']['B']))
+    assert comun<=len(A)*0.25,(EXM['id'],comun)
+    return EXM
+from cardio_b import QB as QB_CARDIO
+from resp_b import QB as QB_RESP
+add_forms(CARDIO,QB_CARDIO);add_forms(RESP,QB_RESP)
+
+exec(open(os.path.join(D,'inf_items.py'),encoding='utf-8').read(),IS:={})
+from inf_temas import TEMAS_INF
+iitems=[]
+for i,x in enumerate(IS['A']):
+    it={'n':i+1,'l':x['l'],'t':x['t'],'tt':x.get('tt',x['t']),'s':x['s'],'o':x['o'],'e':x['e']}
+    for k in ('c','en','f'):
+        if k in x: it[k]=x[k]
+    assert x['t'] in TEMAS_INF, x['t']
+    iitems.append(it)
+INF={'id':'inf','nombre':'Infectología Neonatal','corto':'Infecto','descripcion':'100 reactivos de sepsis neonatal, choque séptico y su manejo hemodinámico: riesgo y prevención, microbiología, diagnóstico, antimicrobianos, monitorización, líquidos y vasoactivos, con biometrías, LCR, gasometrías, monitor y ecocardiograma funcional, en cuatro niveles de complejidad.','minimo':60,'diasReintento':14,
+ 'estudios':'Interpretación de estudios (laboratorio, LCR, gasometría, monitor y eco funcional)','estudiosObs':'biometrías, LCR, gasometrías, monitor y ecocardiograma funcional','items':iitems,
+ 'temas':{k:{'foco':v['foco'],'lecturas':v['lect']} for k,v in TEMAS_INF.items()}}
+add_forms(INF,IS['B'])
+
+for E in (CARDIO,RESP,INF):
+    for f in E['formas'].values():
+        for q in f: assert E['items'][q-1]['n']==q
+EX={'cardio':CARDIO,'resp':RESP,'inf':INF}
 out=os.path.join(D,'..','bank.mjs')
-open(out,'w',encoding='utf-8').write('/* Banco de exámenes para residentes de Neonatología (generado por residentes/src/genbank.py). SOLO SERVIDOR: contiene la clave (la opción correcta es siempre la primera, o[0]); el servidor baraja las opciones por intento. */\nexport default '+json.dumps(EX,ensure_ascii=False,indent=0)+';\n')
-print('bank OK', {k:len(v['items']) for k,v in EX.items()})
+open(out,'w',encoding='utf-8').write('/* Banco de exámenes para residentes de Neonatología (generado por residentes/src/genbank.py). SOLO SERVIDOR: contiene la clave (la opción correcta es siempre la primera, o[0]); el servidor baraja las opciones por intento. formas.A y formas.B: lista fija de reactivos de cada forma (igual para todos los residentes). */\nexport default '+json.dumps(EX,ensure_ascii=False,indent=0)+';\n')
+print('bank OK', {k:(len(v['items']),len(v['formas']['A']),len(set(v['formas']['A'])&set(v['formas']['B']))) for k,v in EX.items()})

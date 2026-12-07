@@ -55,8 +55,24 @@ export function createResidentes(ctx) {
   /* ---------- utilidades ---------- */
   const pubRes = r => ({ id: r.id, nombre: r.nombre, grado: r.grado || '', soloBajo: !!r.soloBajo, activo: r.activo !== false, creado: r.creado, ultimoAcceso: r.ultimoAcceso || null, permitirAntes: r.permitirAntes || {} });
   async function attemptsOf(rid) { return (await S.list('res_attempts')).filter(a => a.residentId === rid).sort((x, y) => x.inicio - y.inicio); }
-  function catalog() { return Object.values(BANK).map(e => ({ id: e.id, nombre: e.nombre, corto: e.corto || e.nombre, descripcion: e.descripcion, reactivos: e.items.length, minimo: e.minimo, diasReintento: e.diasReintento })); }
-  function summary(a) { return { id: a.id, examId: a.examId, examen: exam(a.examId).nombre, corto: exam(a.examId).corto || exam(a.examId).nombre, num: a.num, estado: a.estado, inicio: a.inicio, emitido: a.emitido || null, calificacion: a.estado === 'emitido' ? a.reporte.calificacion : null, estatus: a.estado === 'emitido' ? a.reporte.estatus : null, siguiente: a.siguiente || null, revision: !!a.revision }; }
+  /* Formas fijas del examen: todos los residentes presentan la misma forma en el mismo intento.
+     Se alterna A → B → A…; la forma B comparte como máximo 25 % de reactivos con la A. */
+  const FORMAS = ['A', 'B'];
+  const formaIds = (e, f) => (e.formas && e.formas[f]) || e.items.map(q => q.n);
+  const formaOf = a => a.forma || 'A';
+  function nextForma(ats, examId) {
+    const mine = ats.filter(a => a.examId === examId).sort((x, y) => x.inicio - y.inicio);
+    if (!mine.length) return 'A';
+    const k = FORMAS.indexOf(formaOf(mine[mine.length - 1]));
+    return FORMAS[(k + 1) % FORMAS.length];
+  }
+  function formaItems(e, f, soloBajo) {
+    const byN = {}; e.items.forEach(q => { byN[q.n] = q; });
+    const sel = formaIds(e, f).map(n => byN[n]);
+    return soloBajo ? sel.filter(q => q.l === 1) : sel;
+  }
+  function catalog() { return Object.values(BANK).map(e => ({ id: e.id, nombre: e.nombre, corto: e.corto || e.nombre, descripcion: e.descripcion, reactivos: formaIds(e, 'A').length, banco: e.items.length, minimo: e.minimo, diasReintento: e.diasReintento })); }
+  function summary(a) { return { id: a.id, examId: a.examId, examen: exam(a.examId).nombre, corto: exam(a.examId).corto || exam(a.examId).nombre, num: a.num, forma: formaOf(a), estado: a.estado, inicio: a.inicio, emitido: a.emitido || null, calificacion: a.estado === 'emitido' ? a.reporte.calificacion : null, estatus: a.estado === 'emitido' ? a.reporte.estatus : null, siguiente: a.siguiente || null, revision: !!a.revision }; }
   function statusFor(r, ats, examId) {
     const e = exam(examId), mine = ats.filter(a => a.examId === examId);
     const curso = mine.find(a => a.estado === 'en_curso');
@@ -65,17 +81,22 @@ export function createResidentes(ctx) {
     const antes = !!(r.permitirAntes || {})[examId];
     return { examId, enCurso: curso ? { id: curso.id, inicio: curso.inicio, respondidas: Object.keys(curso.respuestas || {}).length } : null,
       puedeIniciar: !curso && (disponible <= now() || antes), disponibleDesde: !curso && disponible > now() && !antes ? disponible : null,
-      intentos: mine.filter(a => a.estado === 'emitido').length, ultima: last ? { id: last.id, calificacion: last.reporte.calificacion, emitido: last.emitido } : null };
+      intentos: mine.filter(a => a.estado === 'emitido').length, proximaForma: curso ? formaOf(curso) : nextForma(ats, examId), ultima: last ? { id: last.id, calificacion: last.reporte.calificacion, emitido: last.emitido } : null };
   }
   function shuffled(seedHex) {
     let a = parseInt(seedHex, 16) >>> 0;
     const r = () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ t >>> 15, t | 1); t ^= t + Math.imul(t ^ t >>> 7, t | 61); return ((t ^ t >>> 14) >>> 0) / 4294967296; };
     const idx = [0, 1, 2, 3]; for (let j = 3; j > 0; j--) { const k = Math.floor(r() * (j + 1)); [idx[j], idx[k]] = [idx[k], idx[j]]; } return idx;
   }
-  const itemsOf = a => { const e = exam(a.examId); return a.items ? e.items.filter(q => a.items.includes(q.n)) : e.items; };
-  const nBajo = e => e.items.filter(q => q.l === 1).length;
+  /* Reactivos del intento en el orden de su forma. Los intentos anteriores a las formas no tienen items: se reconstruyen con las claves de su orden. */
+  const itemsOf = a => {
+    const e = exam(a.examId);
+    if (a.items) { const byN = {}; e.items.forEach(q => { byN[q.n] = q; }); return a.items.map(n => byN[n]).filter(Boolean); }
+    return e.items.filter(q => a.orden && a.orden[q.n]);
+  };
+  const nBajo = e => formaItems(e, 'A', true).length;
   function questionsFor(a) {
-    return itemsOf(a).map(q => ({ n: q.n, l: q.l, t: q.tt, c: q.c ? 1 : 0, en: q.en ? 1 : 0, f: q.f || null, s: q.s, o: a.orden[q.n].map(i => q.o[i]) }));
+    return itemsOf(a).map((q, i) => ({ n: q.n, p: i + 1, l: q.l, t: q.tt, c: q.c ? 1 : 0, en: q.en ? 1 : 0, f: q.f || null, s: q.s, o: a.orden[q.n].map(i => q.o[i]) }));
   }
   function cleanAns(a, ans) {
     const o = {}; if (!ans || typeof ans !== 'object') return o;
@@ -86,10 +107,10 @@ export function createResidentes(ctx) {
   /* ---------- revisión reactivo por reactivo (respuesta elegida, correcta y explicación) ---------- */
   function reviewOf(a) {
     const resp = a.respuestas || {};
-    return itemsOf(a).map(q => {
+    return itemsOf(a).map((q, pos) => {
       const ord = a.orden[q.n], d = resp[q.n], ops = ord.map(i => q.o[i]), clave = ord.indexOf(0);
       const elegida = d == null ? null : d, bien = elegida != null && ord[elegida] === 0;
-      return { n: q.n, l: q.l, t: q.tt, c: q.c ? 1 : 0, en: q.en ? 1 : 0, f: q.f || null, s: q.s, o: ops, elegida, correcta: clave, bien, explicacion: q.e || '' };
+      return { n: q.n, p: pos + 1, l: q.l, t: q.tt, c: q.c ? 1 : 0, en: q.en ? 1 : 0, f: q.f || null, s: q.s, o: ops, elegida, correcta: clave, bien, explicacion: q.e || '' };
     });
   }
 
@@ -125,7 +146,7 @@ export function createResidentes(ctx) {
     const bajos = (niv[1] || { ok: 0, total: 0 }), medios = (niv[2] || { ok: 0, total: 0 }), altos = (niv[3] || { ok: 0, total: 0 }), mAltos = (niv[4] || { ok: 0, total: 0 });
     const basico = pctOf({ ok: bajos.ok + medios.ok, total: bajos.total + medios.total }), complejo = pctOf({ ok: altos.ok + mAltos.ok, total: altos.total + mAltos.total });
     const hayB = bajos.total + medios.total > 0, hayC = altos.total + mAltos.total > 0;
-    if (!hayC) obs.push('Versión de complejidad baja: evalúa conceptos fundamentales de cardiología neonatal.');
+    if (!hayC) obs.push('Versión de complejidad baja: evalúa conceptos fundamentales de ' + e.nombre.toLowerCase() + '.');
     else if (hayB && basico - complejo >= 20) obs.push('Domina los conceptos básicos (' + basico + '% en niveles bajo y medio), pero el rendimiento baja en los reactivos de mayor complejidad (' + complejo + '%). Conviene practicar razonamiento clínico con casos integrados.');
     else if (complejo >= 70 && basico >= 70) obs.push('Rendimiento homogéneo en todos los niveles de complejidad (' + basico + '% básicos, ' + complejo + '% complejos): buen razonamiento clínico integrado.');
     else if (complejo - basico >= 15) obs.push('Resuelve mejor los casos complejos (' + complejo + '%) que los conceptos básicos (' + basico + '%): repase definiciones, valores normales y dosis.');
@@ -139,7 +160,7 @@ export function createResidentes(ctx) {
     const lecturas = base.map(x => ({ tema: x.tema, pct: x.pct, lecturas: (e.temas[x.tema] || {}).lecturas || [] }));
     const siguiente = now() + e.diasReintento * DIA;
 
-    return { examen: e.nombre, version: a.items ? 'Complejidad baja' : 'Completo', calificacion: cal, aciertos: ok, total, minimo: e.minimo, estatus, blancos,
+    return { examen: e.nombre, version: a.soloBajo || (!a.forma && a.items) ? 'Complejidad baja' : 'Completo', forma: formaOf(a), calificacion: cal, aciertos: ok, total, minimo: e.minimo, estatus, blancos,
       porTema, porNivel, estudios: est.total ? { ok: est.ok, total: est.total, pct: pe } : null, estudiosLabel: e.estudios || 'Interpretación de estudios', ingles: eng.total ? { ok: eng.ok, total: eng.total, pct: pctOf(eng) } : null,
       fortalezas, oportunidades, consolidar, observaciones: obs, lecturas, siguiente, diasReintento: e.diasReintento };
   }
@@ -172,7 +193,7 @@ export function createResidentes(ctx) {
 
   A.me = async (p, t) => {
     const r = await resident(t), ats = await attemptsOf(r.id);
-    return { residente: pubRes(r), examenes: catalog().map(e => Object.assign(e, { estado: statusFor(r, ats, e.id) }, r.soloBajo ? { reactivos: nBajo(exam(e.id)), version: 'Complejidad baja' } : {})),
+    return { residente: pubRes(r), examenes: catalog().map(e => { const st = statusFor(r, ats, e.id); return Object.assign(e, { estado: st, reactivos: st.enCurso ? itemsOf(ats.find(a => a.id === st.enCurso.id)).length : formaItems(exam(e.id), st.proximaForma, r.soloBajo).length }, r.soloBajo ? { version: 'Complejidad baja' } : {}); }),
       historial: ats.filter(a => a.estado === 'emitido').sort((x, y) => y.emitido - x.emitido).map(summary) };
   };
 
@@ -182,13 +203,13 @@ export function createResidentes(ctx) {
     let a = st.enCurso ? await S.get('res_attempts', st.enCurso.id) : null;
     if (!a) {
       if (!st.puedeIniciar) throw uerr('Podrá presentar de nuevo el examen a partir del ' + new Date(st.disponibleDesde).toLocaleDateString('es-MX', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'America/Mazatlan' }) + '.');
-      const sel = r.soloBajo ? e.items.filter(q => q.l === 1) : e.items;
+      const forma = nextForma(ats, examId), sel = formaItems(e, forma, r.soloBajo);
       const orden = {}; sel.forEach(q => { orden[q.n] = shuffled(ctx.rand(4)); });
-      a = { id: 'ra_' + ctx.rand(8), residentId: r.id, examId, items: r.soloBajo ? sel.map(q => q.n) : undefined, num: ats.filter(x => x.examId === examId).length + 1, estado: 'en_curso', inicio: now(), orden, respuestas: {} };
+      a = { id: 'ra_' + ctx.rand(8), residentId: r.id, examId, forma, soloBajo: !!r.soloBajo, items: sel.map(q => q.n), num: ats.filter(x => x.examId === examId).length + 1, estado: 'en_curso', inicio: now(), orden, respuestas: {} };
       await S.put('res_attempts', a);
       if ((r.permitirAntes || {})[examId]) { delete r.permitirAntes[examId]; await S.put('res_residents', r); }
     }
-    return { intento: { id: a.id, num: a.num, inicio: a.inicio, examen: e.nombre, minimo: e.minimo, version: a.items ? 'Complejidad baja' : 'Completo' }, preguntas: questionsFor(a), respuestas: a.respuestas };
+    return { intento: { id: a.id, num: a.num, inicio: a.inicio, examen: e.nombre, minimo: e.minimo, forma: formaOf(a), version: a.soloBajo || (!a.forma && a.items) ? 'Complejidad baja' : 'Completo' }, preguntas: questionsFor(a), respuestas: a.respuestas };
   };
 
   async function ownOpen(r, id) {
@@ -299,11 +320,13 @@ export function createResidentes(ctx) {
   A['adm.bank'] = async (p, t) => {
     await staff(t);
     const e = exam(N(p.examId) || 'cardio');
+    const fA = new Set(formaIds(e, 'A')), fB = new Set(formaIds(e, 'B'));
     const reactivos = e.items.map(q => {
       const ord = shuffled((((q.n * 2654435761) ^ e.id.length * 97) >>> 0).toString(16));
-      return { n: q.n, l: q.l, t: q.t, tt: q.tt, c: q.c ? 1 : 0, en: q.en ? 1 : 0, f: q.f || null, s: q.s, o: ord.map(i => q.o[i]), correcta: ord.indexOf(0), explicacion: q.e || '' };
+      const formas = (fA.has(q.n) ? 'A' : '') + (fB.has(q.n) ? 'B' : '');
+      return { n: q.n, formas, par: q.par || null, l: q.l, t: q.t, tt: q.tt, c: q.c ? 1 : 0, en: q.en ? 1 : 0, f: q.f || null, s: q.s, o: ord.map(i => q.o[i]), correcta: ord.indexOf(0), explicacion: q.e || '' };
     });
-    return { examen: { id: e.id, nombre: e.nombre, temas: Object.keys(e.temas) }, reactivos, examenes: catalog() };
+    return { examen: { id: e.id, nombre: e.nombre, temas: Object.keys(e.temas), formaA: fA.size, formaB: fB.size, comunes: [...fA].filter(n => fB.has(n)).length }, reactivos, examenes: catalog() };
   };
   A['adm.report'] = async (p, t) => {
     await staff(t);
