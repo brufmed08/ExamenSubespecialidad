@@ -181,12 +181,19 @@ figure .ctl{position:absolute;right:8px;bottom:8px;min-height:36px;padding:0 12p
     <div><h2 class="h2" style="margin:0 0 4px">Banco de reactivos</h2><p class="muted" style="margin:0;font-size:14px">Lea cada examen completo con su respuesta correcta y explicación. Solo el personal puede verlo.</p></div>
     <button class="btn primary" id="bk-open">Ver reactivos</button>
   </div></section>
-  <section class="blk"><div class="card">
+  <section class="blk"><div class="card row" style="justify-content:space-between">
+    <div><h2 class="h2" style="margin:0 0 4px">Hoja de calificaciones</h2><p class="muted" style="margin:0;font-size:14px">Calificaciones de todos los módulos, separadas en Pediatría, MIP y Neonatología, con su hospital. Para imprimir o descargar en Excel.</p></div>
+    <button class="btn primary" id="sh-open">Ver hoja</button>
+  </div></section>
+  <div class="msg ok" id="ad-ro" style="display:none;margin-bottom:14px">Acceso de consulta: puede ver reactivos, calificaciones, retroalimentación y respuestas de los residentes, y la hoja de calificaciones. El alta de residentes y los cambios los hace el coordinador o el personal de Neonatología.</div>
+  <section class="blk" id="ad-addcard"><div class="card">
     <h2 class="h2">Dar acceso a un residente</h2>
     <form class="row" id="f-add" style="align-items:flex-end">
       <div class="field" style="flex:2 1 260px;margin:0"><label for="ad-n">Nombre completo</label><input class="t" id="ad-n" required placeholder="Nombre y apellidos"></div>
-      <div class="field" style="flex:1 1 120px;margin:0"><label for="ad-g">Grado</label><select class="t" id="ad-g"><option>R1Neo</option><option>R2Neo</option><option>MIP</option><option>R1</option><option>R2</option><option>R3</option><option>Rotante</option></select></div>
+      <div class="field" style="flex:1 1 120px;margin:0"><label for="ad-g">Grado</label><select class="t" id="ad-g"><optgroup label="Pediatría"><option value="R1Ped">R1 Pediatría</option><option value="R2Ped">R2 Pediatría</option><option value="R3Ped">R3 Pediatría</option></optgroup><optgroup label="MIP"><option value="MIP">MIP</option></optgroup><optgroup label="Neonatología"><option value="R1Neo">R1 Neonatología</option><option value="R2Neo">R2 Neonatología</option></optgroup><optgroup label="Otros"><option value="Rotante">Rotante</option></optgroup></select></div>
       <label class="row" style="gap:8px;min-height:46px;font-size:14px;cursor:pointer;flex:1 1 200px"><input type="checkbox" id="ad-b" style="width:20px;height:20px;accent-color:var(--teal)"> Solo complejidad baja</label>
+      <label class="row" style="gap:8px;min-height:46px;font-size:14px;cursor:pointer;flex:1 1 180px"><input type="checkbox" id="ad-x" style="width:20px;height:20px;accent-color:var(--teal)"> De otro hospital</label>
+      <div class="field" id="ad-hw" style="flex:2 1 240px;margin:0;display:none"><label for="ad-h">Hospital de procedencia</label><input class="t" id="ad-h" placeholder="Nombre del hospital" maxlength="120"></div>
       <button class="btn primary">Dar acceso</button>
     </form>
     <p class="muted" style="font-size:14px;margin:12px 0 0">El sistema genera un código de 6 dígitos. El residente entra en <b id="ad-url"></b> con su nombre y ese código. Cada residente ve solo sus resultados; usted ve los de todos.</p>
@@ -210,6 +217,20 @@ figure .ctl{position:absolute;right:8px;bottom:8px;min-height:36px;padding:0 12p
     <div class="row noprint" style="justify-content:space-between;margin:16px 0 4px"><button class="btn sm" id="bk-back">← Volver al panel</button><button class="btn sm" onclick="print()">Imprimir / guardar PDF</button></div>
     <h1 style="font-size:24px;margin:10px 0 2px" id="bk-h"></h1>
     <div id="bk-list"></div><div style="height:50px"></div>
+  </div>
+</section>
+
+<!-- ============ HOJA DE CALIFICACIONES (personal) ============ -->
+<section class="view" id="v-sheet">
+  <nav class="bar noprint"><div class="wrap">
+    <select class="t" id="sh-h" aria-label="Hospital" style="min-height:40px"><option value="">Todos los hospitales</option><option value="sede">Solo de este hospital</option><option value="otro">Solo de otros hospitales</option></select>
+    <select class="t" id="sh-c" aria-label="Calificación" style="min-height:40px"><option value="ultima">Calificación del último intento</option><option value="primera">Calificación del primer intento</option></select>
+    <span style="flex:1"></span>
+    <button class="btn sm" id="sh-csv">Descargar Excel (CSV)</button><button class="btn sm" onclick="print()">Imprimir / guardar PDF</button>
+  </div></nav>
+  <div class="wrap">
+    <div class="row noprint" style="margin:16px 0 4px"><button class="btn sm" id="sh-back">← Volver al panel</button></div>
+    <div id="sh-body"></div><div style="height:50px"></div>
   </div>
 </section>
 
@@ -651,7 +672,7 @@ function report(d,admin){
   h+='<section class="blk card"><h2 class="h2">Lista de lectura para su próximo intento</h2><p class="muted" style="margin:-4px 0 14px;font-size:14.5px">Ordenada de mayor a menor prioridad según sus resultados'+(r.oportunidades.length?'':' (temas a consolidar)')+'.</p><div class="reads">'+r.lecturas.map(function(x,i){return '<div><h3>'+(i+1)+'. '+esc(x.tema)+' <span class="muted" style="font-weight:500">· '+x.pct+'%</span></h3><ol>'+x.lecturas.map(function(l){return '<li>'+esc(l)+'</li>'}).join('')+'</ol></div>'}).join('')+'</div></section>';
   h+='<section class="blk next"><div style="font-size:30px" aria-hidden="true">📅</div><div><div style="font-size:13px;color:#9fc6c3;text-transform:uppercase;letter-spacing:.06em">Próximo intento</div><b>'+fd(r.siguiente)+'</b><div style="font-size:14px;color:#cfe2e6">Podrá presentar de nuevo el examen '+r.diasReintento+' días después de este resultado. Use la lista de lectura para prepararse.</div></div></section>';
   if(admin)h+='<section class="blk card noprint"><h2 class="h2">Respuestas y revisión</h2><p class="muted" style="margin:-4px 0 14px;font-size:14.5px">Usted puede ver las respuestas de este intento en cualquier momento. El residente solo podrá revisar su examen (respuesta correcta y explicación de cada reactivo) cuando usted lo autorice.</p>'+
-    '<div class="row"><button class="btn" data-arev="'+a.id+'">Ver respuestas del residente</button>'+(a.revision?'<span class="pill ok">Revisión autorizada</span><button class="btn sm danger" data-aauth="'+a.id+'" data-on="0">Retirar autorización</button>':'<button class="btn primary" data-aauth="'+a.id+'" data-on="1">Autorizar revisión al residente</button>')+'</div></section>';
+    '<div class="row"><button class="btn" data-arev="'+a.id+'">Ver respuestas del residente</button>'+(a.revision?'<span class="pill ok">Revisión autorizada</span>'+(window.__ADM&&window.__ADM.soloLectura?'':'<button class="btn sm danger" data-aauth="'+a.id+'" data-on="0">Retirar autorización</button>'):(window.__ADM&&window.__ADM.soloLectura?'':'<button class="btn primary" data-aauth="'+a.id+'" data-on="1">Autorizar revisión al residente</button>'))+'</div></section>';
   else if(a.revision)h+='<section class="blk card noprint"><h2 class="h2">Revisión del examen</h2><p class="muted" style="margin:-4px 0 14px;font-size:14.5px">El coordinador autorizó la revisión: puede ver qué respondió, cuál era la respuesta correcta y por qué.</p><button class="btn primary" data-rev="'+a.id+'">Revisar examen</button></section>';
   h+='<p class="muted" style="font-size:12.5px;margin:0 0 40px">'+(a.revision||admin?'':'Para proteger la validez del reexamen no se muestran las respuestas correctas hasta que el coordinador autorice la revisión. ')+'Resultado generado automáticamente al calificar.</p>';
   $('#rep').innerHTML=h;$('#rep-back').onclick=function(){admin?admin_():home()};show('report');
@@ -709,18 +730,19 @@ function admin(){
   adm('list').then(function(d){
     $('#who').textContent=d.yo.nombre;$('#top-t').textContent='Panel de residentes';$('#btn-out').textContent='Volver al sistema';$('#ad-url').textContent=URL_RES;
     $('#ad-count').textContent=d.residentes.length+' residente(s)';
-    var A=window.__ADM=d;
+    var A=window.__ADM=d,RO=!!d.soloLectura;
+    $('#ad-addcard').style.display=RO?'none':'';$('#ad-ro').style.display=RO?'':'none';
     $('#ad-list').innerHTML=d.residentes.length?'<table class="tbl"><thead><tr><th>Residente</th><th>Acceso</th><th>Resultados</th><th>Próximo intento</th><th>Acciones</th></tr></thead><tbody>'+d.residentes.map(function(r){
       var ex={};d.examenes.forEach(function(e){ex[e.id]=e});
-      var nx=r.estados.map(function(st){var e=ex[st.examId]||{};return '<div style="margin-bottom:6px"><span class="muted" style="font-size:12.5px">'+esc(e.corto||e.nombre)+':</span> '+(st.proximaForma?'<span class="pill" title="Forma del siguiente intento (igual para todos los residentes en ese intento)">Forma '+st.proximaForma+'</span> ':'')+(st.enCurso?'<span class="pill warn">En curso</span>':st.puedeIniciar?'<span class="pill ok">Disponible</span>':'<span class="pill">'+fd(st.disponibleDesde)+'</span> <button class="btn sm" data-aallow="'+r.id+'" data-ex="'+st.examId+'">Permitir ya</button>')+'</div>'}).join('');
-      return '<tr><td><b>'+esc(r.nombre)+'</b><div class="muted" style="font-size:13px">'+esc(r.grado||'')+' · '+(r.soloBajo?'<span class="lv l1">Solo complejidad baja</span>':'examen completo')+(r.ultimoAcceso?' · último acceso '+fd(r.ultimoAcceso,1):' · sin ingresar')+'</div></td>'+
+      var nx=r.estados.map(function(st){var e=ex[st.examId]||{};return '<div style="margin-bottom:6px"><span class="muted" style="font-size:12.5px">'+esc(e.corto||e.nombre)+':</span> '+(st.proximaForma?'<span class="pill" title="Forma del siguiente intento (igual para todos los residentes en ese intento)">Forma '+st.proximaForma+'</span> ':'')+(st.enCurso?'<span class="pill warn">En curso</span>':st.puedeIniciar?'<span class="pill ok">Disponible</span>':'<span class="pill">'+fd(st.disponibleDesde)+'</span>'+(RO?'':' <button class="btn sm" data-aallow="'+r.id+'" data-ex="'+st.examId+'">Permitir ya</button>'))+'</div>'}).join('');
+      return '<tr><td><b>'+esc(r.nombre)+'</b>'+(r.hospital?' <span class="pill warn" title="Residente de otro hospital">'+esc(r.hospital)+'</span>':'')+'<div class="muted" style="font-size:13px">'+(r.grupo&&r.grupo!==gradoTxt(r.grado)?esc(r.grupo)+' · ':'')+esc(gradoTxt(r.grado))+' · '+(r.soloBajo?'<span class="lv l1">Solo complejidad baja</span>':'examen completo')+(r.ultimoAcceso?' · último acceso '+fd(r.ultimoAcceso,1):' · sin ingresar')+'</div></td>'+
         '<td>'+(r.activo?'<span class="pill ok">Activo</span>':'<span class="pill bad">Suspendido</span>')+'</td>'+
         '<td>'+(r.intentos.length?r.intentos.map(function(a){return '<button class="btn sm" style="margin:0 6px 6px 0" data-arep="'+a.id+'" title="'+esc(a.examen)+' · '+fd(a.emitido,1)+(a.revision?' · revisión autorizada':'')+'">'+esc(a.corto||'')+' #'+a.num+': <b>'+a.calificacion+'</b>'+(a.revision?' 👁':'')+'</button>'}).join(''):'<span class="muted">—</span>')+'</td>'+
         '<td>'+nx+'</td>'+
-        '<td><div class="row" style="gap:6px"><button class="btn sm" data-acode="'+r.id+'">Nuevo código</button>'+
+        '<td>'+(RO?'<span class="muted">Consulta</span>':'<div class="row" style="gap:6px"><button class="btn sm" data-acode="'+r.id+'">Nuevo código</button><button class="btn sm" data-aedit="'+r.id+'">Grado / hospital</button>'+
         '<button class="btn sm" data-alvl="'+r.id+'" data-on="'+(r.soloBajo?0:1)+'">'+(r.soloBajo?'Examen completo':'Solo baja')+'</button>'+
         '<button class="btn sm" data-atog="'+r.id+'" data-on="'+(r.activo?0:1)+'">'+(r.activo?'Suspender':'Reactivar')+'</button>'+
-        (d.puedeBorrar?'<button class="btn sm danger" data-adel="'+r.id+'">Borrar</button>':'')+'</div></td></tr>'}).join('')+'</tbody></table>':'<p class="muted" style="margin:0">Aún no hay residentes con acceso. Agregue el primero arriba.</p>';
+        (d.puedeBorrar?'<button class="btn sm danger" data-adel="'+r.id+'">Borrar</button>':'')+'</div>')+'</td></tr>'}).join('')+'</tbody></table>':'<p class="muted" style="margin:0">Aún no hay residentes con acceso. Agregue el primero arriba.</p>';
     show('admin');
   }).catch(function(e){if(e.code==='AUTH'||e.code==='FORBIDDEN'){ST='';$('#lg-msg').textContent=e.error;show('login')}else toast(e.error||'Error')});
 }
@@ -731,7 +753,8 @@ function codeDlg(nombre,codigo){
   $('#c-copy').onclick=function(){navigator.clipboard.writeText(txt).then(function(){toast('Mensaje copiado')},function(){toast('No se pudo copiar')})};
 }
 $('#f-add').addEventListener('submit',function(ev){ev.preventDefault();var m=$('#ad-msg');m.textContent='';
-  adm('create',{nombre:$('#ad-n').value,grado:$('#ad-g').value,soloBajo:$('#ad-b').checked}).then(function(d){$('#ad-n').value='';$('#ad-g').value='R1Neo';$('#ad-b').checked=false;admin();codeDlg(d.residente.nombre,d.codigo)}).catch(function(e){m.textContent=e.error||'Error'})});
+  if($('#ad-x').checked&&!$('#ad-h').value.trim()){m.textContent='Escriba el nombre del hospital de procedencia.';return}
+  adm('create',{nombre:$('#ad-n').value,grado:$('#ad-g').value,soloBajo:$('#ad-b').checked,hospital:$('#ad-x').checked?$('#ad-h').value:''}).then(function(d){$('#ad-n').value='';$('#ad-g').value='R1Neo';$('#ad-b').checked=false;$('#ad-x').checked=false;$('#ad-h').value='';$('#ad-hw').style.display='none';admin();codeDlg(d.residente.nombre,d.codigo)}).catch(function(e){m.textContent=e.error||'Error'})});
 document.addEventListener('click',function(ev){
   var b;
   if((b=ev.target.closest('[data-arep]')))return adm('report',{attemptId:b.dataset.arep}).then(function(d){report(d,true)}).catch(function(e){toast(e.error)});
@@ -739,6 +762,7 @@ document.addEventListener('click',function(ev){
   if((b=ev.target.closest('[data-aauth]'))){var au=b.dataset.on==='1',aid=b.dataset.aauth;
     return confirmDlg(au?'¿Autorizar que el residente revise este examen? Verá su respuesta, la respuesta correcta y la explicación de cada reactivo.':'¿Retirar la autorización? El residente dejará de ver la revisión de este examen.',au?'Autorizar':'Retirar',function(){
       adm('revision',{attemptId:aid,autorizar:au}).then(function(){closeDlg();toast(au?'Revisión autorizada':'Autorización retirada');return adm('report',{attemptId:aid}).then(function(d){report(d,true)})}).catch(function(e){closeDlg();toast(e.error)})},!au)}
+  if((b=ev.target.closest('[data-aedit]'))){var re=findR(b.dataset.aedit);return editDlg(re)}
   if((b=ev.target.closest('[data-acode]'))){var r=findR(b.dataset.acode);return confirmDlg('¿Generar un código nuevo para '+r.nombre+'? El código anterior deja de funcionar.','Generar',function(){adm('code',{id:r.id}).then(function(d){codeDlg(d.residente.nombre,d.codigo)}).catch(function(e){toast(e.error)})})}
   if((b=ev.target.closest('[data-aallow]'))){var r2=findR(b.dataset.aallow),exn=((window.__ADM.examenes||[]).filter(function(e){return e.id===b.dataset.ex})[0]||{}).nombre||'';return confirmDlg('¿Permitir que '+r2.nombre+' presente '+exn+' antes de que se cumplan los 14 días?','Permitir',function(){adm('update',{id:r2.id,permitirAntes:b.dataset.ex}).then(function(){closeDlg();admin();toast('Reintento habilitado')}).catch(function(e){toast(e.error)})})}
   if((b=ev.target.closest('[data-alvl]'))){var lo=b.dataset.on==='1';return adm('update',{id:b.dataset.alvl,soloBajo:lo}).then(function(){admin();toast(lo?'Presentará solo reactivos de complejidad baja (desde su próximo intento)':'Presentará el examen completo (desde su próximo intento)')}).catch(function(e){toast(e.error)})}
@@ -749,6 +773,60 @@ function findR(id){return (window.__ADM.residentes||[]).filter(function(x){retur
 function confirmDlg(t,lbl,fn,danger){dialog('<p style="margin-top:0">'+esc(t)+'</p><div class="row" style="justify-content:flex-end"><button class="btn" data-close>Cancelar</button><button class="btn '+(danger?'danger':'primary')+'" id="cf-ok">'+lbl+'</button></div>');$('#cf-ok').onclick=function(){this.disabled=true;fn()}}
 
 $('#ad-g').addEventListener('change',function(){$('#ad-b').checked=this.value==='MIP'});
+$('#ad-x').addEventListener('change',function(){$('#ad-hw').style.display=this.checked?'':'none';if(this.checked)$('#ad-h').focus()});
+var GRADOS={R1Ped:'R1 Pediatría',R2Ped:'R2 Pediatría',R3Ped:'R3 Pediatría',MIP:'MIP',R1Neo:'R1 Neonatología',R2Neo:'R2 Neonatología',Rotante:'Rotante',R1:'R1 Pediatría',R2:'R2 Pediatría',R3:'R3 Pediatría'};
+function gradoTxt(g){return GRADOS[g]||g||''}
+function editDlg(r){
+  var opts=$('#ad-g').innerHTML;
+  dialog('<div class="kick">Editar residente</div><h2 class="h2">'+esc(r.nombre)+'</h2>'+
+    '<div class="field"><label for="ed-g">Grado</label><select class="t" id="ed-g">'+opts+'</select></div>'+
+    '<label class="row" style="gap:8px;font-size:14px;cursor:pointer;margin:6px 0 10px"><input type="checkbox" id="ed-x" style="width:20px;height:20px;accent-color:var(--teal)"'+(r.hospital?' checked':'')+'> De otro hospital</label>'+
+    '<div class="field" id="ed-hw"'+(r.hospital?'':' style="display:none"')+'><label for="ed-h">Hospital de procedencia</label><input class="t" id="ed-h" maxlength="120" value="'+esc(r.hospital||'')+'"></div>'+
+    '<div class="msg" id="ed-msg"></div><div class="row" style="justify-content:flex-end"><button class="btn" data-close>Cancelar</button><button class="btn primary" id="ed-ok">Guardar</button></div>');
+  var sel=$('#ed-g');if(!GRADOS[r.grado]||/^R[1-3]$/.test(r.grado)){var o=document.createElement('option');o.value=r.grado;o.textContent=gradoTxt(r.grado)+' (actual)';sel.appendChild(o)}sel.value=r.grado;
+  $('#ed-x').onchange=function(){$('#ed-hw').style.display=this.checked?'':'none'};
+  $('#ed-ok').onclick=function(){var x=$('#ed-x').checked,h=$('#ed-h').value.trim();if(x&&!h){$('#ed-msg').textContent='Escriba el nombre del hospital.';return}
+    adm('update',{id:r.id,grado:sel.value,hospital:x?h:''}).then(function(){closeDlg();admin();toast('Datos actualizados')}).catch(function(e){$('#ed-msg').textContent=e.error||'Error'})};
+}
+
+/* ---------------- hoja de calificaciones ---------------- */
+var SH=null;
+function sheet(){return adm('sheet',{}).then(function(d){SH=d;renderSheet();show('sheet')}).catch(function(e){toast(e.error||'Error')})}
+function shRows(g){var hf=$('#sh-h').value;return g.residentes.filter(function(r){return !hf||(hf==='otro'?!!r.hospital:!r.hospital)})}
+function shCal(m){if(!m)return null;return $('#sh-c').value==='primera'?m.primera:m.ultima}
+function renderSheet(){
+  var d=SH,cual=$('#sh-c').value==='primera'?'primer intento':'último intento',hf=$('#sh-h').value;
+  var h='<section class="blk"><div class="kick">Exámenes para residentes · Neonatología</div><h1 style="font-size:26px;margin:4px 0">Hoja de calificaciones</h1><p class="muted" style="margin:0;font-size:14px">Calificación del '+cual+' (escala 1–100) · '+(hf==='sede'?'solo residentes de este hospital':hf==='otro'?'solo residentes de otros hospitales':'todos los hospitales')+' · generada el '+fd(d.generado,1)+'</p></section>';
+  var n=0;
+  d.grupos.forEach(function(g){
+    var rs=shRows(g);if(!rs.length)return;n+=rs.length;
+    h+='<section class="blk card"><h2 class="h2" style="margin-bottom:8px">'+esc(g.grupo)+' <span class="muted" style="font-size:14px;font-weight:400">· '+rs.length+' residente(s)</span></h2><div class="tblwrap"><table class="tbl"><thead><tr><th>#</th><th>Residente</th><th>Grado</th><th>Hospital</th>'+
+      d.examenes.map(function(e){return '<th style="text-align:center">'+esc(e.corto||e.nombre)+'</th>'}).join('')+'<th style="text-align:center">Promedio</th><th style="text-align:center">Aprobados</th></tr></thead><tbody>'+
+      rs.map(function(r,i){var cs=[];
+        var cells=d.examenes.map(function(e){var m=r.modulos[e.id],c=shCal(m);if(c==null)return '<td style="text-align:center" class="muted">—</td>';cs.push(c);
+          return '<td style="text-align:center"><b style="color:'+(c>=e.minimo?'var(--ok,#1a7f4b)':'var(--bad,#b3261e)')+'">'+c+'</b><div class="muted" style="font-size:11.5px">'+m.intentos+' intento'+(m.intentos>1?'s':'')+(m.version==='Complejidad baja'?' · baja':'')+'</div></td>'}).join('');
+        var prom=cs.length?Math.round(cs.reduce(function(s,x){return s+x},0)/cs.length*10)/10:null,apr=d.examenes.filter(function(e){var c=shCal(r.modulos[e.id]);return c!=null&&c>=e.minimo}).length;
+        return '<tr><td class="muted">'+(i+1)+'</td><td><b>'+esc(r.nombre)+'</b>'+(r.activo?'':' <span class="muted" style="font-size:12px">(suspendido)</span>')+'</td><td>'+esc(gradoTxt(r.grado))+'</td><td>'+(r.hospital?esc(r.hospital):'<span class="muted">Este hospital</span>')+'</td>'+cells+
+          '<td style="text-align:center"><b>'+(prom==null?'—':prom)+'</b></td><td style="text-align:center">'+apr+' / '+cs.length+'</td></tr>'}).join('')+'</tbody></table></div></section>';
+  });
+  if(!n)h+='<section class="blk card"><p class="muted" style="margin:0">No hay residentes con ese filtro.</p></section>';
+  h+='<p class="muted" style="font-size:12.5px">Mínimo aprobatorio por módulo: '+d.examenes.map(function(e){return esc(e.corto||e.nombre)+' '+e.minimo}).join(' · ')+'. «baja» = versión de complejidad baja. El promedio considera solo los módulos presentados.</p>'+
+    '<div class="row" style="justify-content:space-around;margin:56px 0 20px;gap:40px"><div style="text-align:center;min-width:240px;border-top:1px solid #333;padding-top:6px;font-size:13px">Jefe(a) de servicio</div><div style="text-align:center;min-width:240px;border-top:1px solid #333;padding-top:6px;font-size:13px">Coordinador(a) / Profesor(a) titular</div></div>';
+  $('#sh-body').innerHTML=h;
+}
+function csvSheet(){
+  var d=SH,q=function(v){v=v==null?'':String(v);return /[",\n;]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};
+  var head=['Grupo','Residente','Grado','Hospital'];d.examenes.forEach(function(e){head.push((e.corto||e.nombre)+' (calificación)',(e.corto||e.nombre)+' (intentos)')});head.push('Promedio','Aprobados','Presentados');
+  var L=[head.map(q).join(',')];
+  d.grupos.forEach(function(g){shRows(g).forEach(function(r){var cs=[],row=[g.grupo,r.nombre,gradoTxt(r.grado),r.hospital||'Este hospital'];
+    d.examenes.forEach(function(e){var m=r.modulos[e.id],c=shCal(m);if(c!=null)cs.push(c);row.push(c==null?'':c,m?m.intentos:'')});
+    var prom=cs.length?Math.round(cs.reduce(function(s,x){return s+x},0)/cs.length*10)/10:'',apr=d.examenes.filter(function(e){var c=shCal(r.modulos[e.id]);return c!=null&&c>=e.minimo}).length;
+    row.push(prom,apr,cs.length);L.push(row.map(q).join(','))})});
+  var blob=new Blob(['\ufeff'+L.join('\r\n')],{type:'text/csv;charset=utf-8'}),a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);a.download='Calificaciones residentes '+new Date().toISOString().slice(0,10)+'.csv';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500);
+}
+$('#sh-open').onclick=sheet;$('#sh-back').onclick=function(){admin()};$('#sh-csv').onclick=csvSheet;
+$('#sh-h').onchange=renderSheet;$('#sh-c').onchange=renderSheet;
 $('#go-admin').addEventListener('click',function(e){e.preventDefault();history.replaceState(null,'','#admin');adminGate()});
 
 /* ---------------- banco de reactivos (personal) ---------------- */
