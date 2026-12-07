@@ -295,6 +295,16 @@ export function createResidentes(ctx) {
     await audit({ tipo: a.revision ? 'residente_revision_autorizada' : 'residente_revision_retirada', residente: r ? r.nombre : a.residentId, intento: a.id, usuario: u.usuario });
     return { intento: summary(a) };
   };
+  /* Banco de reactivos para el personal: enunciado, opciones (orden fijo), respuesta correcta y explicación. */
+  A['adm.bank'] = async (p, t) => {
+    await staff(t);
+    const e = exam(N(p.examId) || 'cardio');
+    const reactivos = e.items.map(q => {
+      const ord = shuffled((((q.n * 2654435761) ^ e.id.length * 97) >>> 0).toString(16));
+      return { n: q.n, l: q.l, t: q.t, tt: q.tt, c: q.c ? 1 : 0, en: q.en ? 1 : 0, f: q.f || null, s: q.s, o: ord.map(i => q.o[i]), correcta: ord.indexOf(0), explicacion: q.e || '' };
+    });
+    return { examen: { id: e.id, nombre: e.nombre, temas: Object.keys(e.temas) }, reactivos, examenes: catalog() };
+  };
   A['adm.report'] = async (p, t) => {
     await staff(t);
     const a = await S.get('res_attempts', N(p.attemptId));
