@@ -127,7 +127,8 @@ function enter(u) {
   $('#who-r').textContent = u.cargo || ROLES[u.rol] || u.rol;
   applyRole();
   var tabs = (TABS[u.rol] || []).slice();
-  if ((u.rol === 'jefe' || u.rol === 'titular') && u.especialidad === 'neonatologia') tabs.push(['residentes', 'Residentes']);
+  /* Residentes: Neonatología administra; los demás jefes de servicio y titulares lo consultan (solo lectura). */
+  if (u.rol === 'jefe' || u.rol === 'titular') tabs.push(['residentes', 'Residentes']);
   $('#tabs').innerHTML = tabs.map(function (t) { return '<button data-v="' + t[0] + '">' + t[1] + '</button>'; }).join('');
   if (!STATUS) call('status', {}, true).then(function (s) { STATUS = s; }).catch(function () {});
   if (u.rol === 'alumno') studentHome(); else openTab(u.rol === 'admin' ? 'results' : 'results');

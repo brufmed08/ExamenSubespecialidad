@@ -33,14 +33,22 @@ export function createResidentes(ctx) {
   async function audit(o) { try { o.id = 'au_' + ctx.rand(8); o.fecha = now(); await S.put('audit', o); } catch (_) {} }
 
   /* ---------- autenticación ---------- */
+  /* Personal: el coordinador, enseñanza y el personal de Neonatología administran (escritura).
+     Los demás jefes de servicio y titulares consultan: reactivos, calificaciones, retroalimentación, respuestas y hoja de calificaciones. */
+  const puedeAdministrar = u => ROLES_ADMIN.includes(u.rol) || ((u.rol === 'jefe' || u.rol === 'titular') && u.especialidad === 'neonatologia');
+  async function staffWrite(token) {
+    const u = await staff(token);
+    if (!puedeAdministrar(u)) throw uerr('Su usuario tiene acceso de consulta: puede ver reactivos, calificaciones y respuestas, pero no modificar.', 'FORBIDDEN');
+    return u;
+  }
   async function staff(token) {
     if (!token) throw uerr('Inicie sesión en el sistema como coordinador.', 'AUTH');
     const s = await S.get('sessions', token);
     if (!s || s.expira < now()) throw uerr('Su sesión del sistema expiró. Vuelva a entrar.', 'AUTH');
     const u = await S.get('users', s.userId);
     if (!u || u.activo === false) throw uerr('Usuario no disponible.', 'AUTH');
-    const ok = ROLES_ADMIN.includes(u.rol) || ((u.rol === 'jefe' || u.rol === 'titular') && u.especialidad === 'neonatologia');
-    if (!ok) throw uerr('Solo el coordinador o el personal de Neonatología administra este módulo.', 'FORBIDDEN');
+    const ok = puedeAdministrar(u) || u.rol === 'jefe' || u.rol === 'titular';
+    if (!ok) throw uerr('Solo el coordinador, los jefes de servicio y los titulares tienen acceso a este módulo.', 'FORBIDDEN');
     return u;
   }
   async function resident(token) {
@@ -53,7 +61,9 @@ export function createResidentes(ctx) {
   }
 
   /* ---------- utilidades ---------- */
-  const pubRes = r => ({ id: r.id, nombre: r.nombre, grado: r.grado || '', soloBajo: !!r.soloBajo, activo: r.activo !== false, creado: r.creado, ultimoAcceso: r.ultimoAcceso || null, permitirAntes: r.permitirAntes || {} });
+  /* Grupo para la hoja de calificaciones, según el grado. */
+  const grupoDe = g => { g = String(g || '').toUpperCase(); return g === 'MIP' ? 'MIP' : /NEO/.test(g) ? 'Neonatología' : (/PED/.test(g) || /^R[1-3]$/.test(g)) ? 'Pediatría' : 'Otros'; };
+  const pubRes = r => ({ id: r.id, nombre: r.nombre, grado: r.grado || '', grupo: grupoDe(r.grado), hospital: r.hospital || '', soloBajo: !!r.soloBajo, activo: r.activo !== false, creado: r.creado, ultimoAcceso: r.ultimoAcceso || null, permitirAntes: r.permitirAntes || {} });
   async function attemptsOf(rid) { return (await S.list('res_attempts')).filter(a => a.residentId === rid).sort((x, y) => x.inicio - y.inicio); }
   /* Formas fijas del examen: todos los residentes presentan la misma forma en el mismo intento.
      Se alterna A → B → A…; la forma B comparte como máximo 25 % de reactivos con la A. */
@@ -254,21 +264,21 @@ export function createResidentes(ctx) {
       const mine = ats.filter(a => a.residentId === r.id);
       return Object.assign(pubRes(r), { estados: catalog().map(e => statusFor(r, mine, e.id)), intentos: mine.filter(a => a.estado === 'emitido').sort((x, y) => y.emitido - x.emitido).map(a => Object.assign(summary(a), { duracionMin: a.duracionMin || null })) });
     });
-    return { residentes: rows, examenes: catalog(), reactivosBajo: Object.fromEntries(Object.values(BANK).map(e => [e.id, nBajo(e)])), puedeBorrar: u.rol === 'admin', yo: { nombre: (u.nombre + ' ' + (u.apellidos || '')).trim(), rol: u.rol } };
+    return { residentes: rows, examenes: catalog(), reactivosBajo: Object.fromEntries(Object.values(BANK).map(e => [e.id, nBajo(e)])), puedeBorrar: u.rol === 'admin', soloLectura: !puedeAdministrar(u), yo: { nombre: (u.nombre + ' ' + (u.apellidos || '')).trim(), rol: u.rol } };
   };
   A['adm.create'] = async (p, t) => {
-    const u = await staff(t), nombre = N(p.nombre).replace(/\s+/g, ' '), nn = normName(nombre);
+    const u = await staffWrite(t), nombre = N(p.nombre).replace(/\s+/g, ' '), nn = normName(nombre);
     if (nn.split(' ').length < 2) throw uerr('Escriba nombre y apellidos del residente.');
     if ((await S.list('res_residents')).some(x => x.nombreNorm === nn)) throw uerr('Ya existe un residente con ese nombre.');
     const code = newCode(), salt = ctx.rand(12);
-    const r = { id: 'rr_' + ctx.rand(8), nombre, nombreNorm: nn, grado: N(p.grado).slice(0, 30), soloBajo: !!p.soloBajo, activo: true, creado: now(), salt, hash: hashCode(code, salt), fallos: 0, permitirAntes: {}, alta: u.usuario };
+    const r = { id: 'rr_' + ctx.rand(8), nombre, nombreNorm: nn, grado: N(p.grado).slice(0, 30), hospital: N(p.hospital).replace(/\s+/g, ' ').slice(0, 120), soloBajo: !!p.soloBajo, activo: true, creado: now(), salt, hash: hashCode(code, salt), fallos: 0, permitirAntes: {}, alta: u.usuario };
     await S.put('res_residents', r);
     await audit({ tipo: 'residente_alta', residente: nombre, usuario: u.usuario });
     return { residente: pubRes(r), codigo: code };
   };
   async function getRes(id) { const r = await S.get('res_residents', N(id)); if (!r) throw uerr('Residente no encontrado.'); return r; }
   A['adm.code'] = async (p, t) => {
-    const u = await staff(t), r = await getRes(p.id), code = newCode();
+    const u = await staffWrite(t), r = await getRes(p.id), code = newCode();
     r.salt = ctx.rand(12); r.hash = hashCode(code, r.salt); r.fallos = 0; r.bloqueadoHasta = 0;
     await S.put('res_residents', r);
     for (const s of await S.list('res_sessions')) if (s.residentId === r.id) await S.remove('res_sessions', s.id);
@@ -276,12 +286,13 @@ export function createResidentes(ctx) {
     return { codigo: code, residente: pubRes(r) };
   };
   A['adm.update'] = async (p, t) => {
-    const u = await staff(t), r = await getRes(p.id);
+    const u = await staffWrite(t), r = await getRes(p.id);
     if (p.activo != null) {
       r.activo = !!p.activo;
       if (!r.activo) for (const s of await S.list('res_sessions')) if (s.residentId === r.id) await S.remove('res_sessions', s.id);
     }
     if (p.grado != null) r.grado = N(p.grado).slice(0, 30);
+    if (p.hospital != null) r.hospital = N(p.hospital).replace(/\s+/g, ' ').slice(0, 120);
     if (p.soloBajo != null) r.soloBajo = !!p.soloBajo;
     if (p.permitirAntes) { exam(p.permitirAntes); r.permitirAntes = Object.assign(r.permitirAntes || {}, { [p.permitirAntes]: now() }); }
     await S.put('res_residents', r);
@@ -289,7 +300,7 @@ export function createResidentes(ctx) {
     return { residente: pubRes(r) };
   };
   A['adm.delete'] = async (p, t) => {
-    const u = await staff(t);
+    const u = await staffWrite(t);
     if (u.rol !== 'admin') throw uerr('Solo el coordinador puede borrar residentes.', 'FORBIDDEN');
     const r = await getRes(p.id);
     for (const a of await S.list('res_attempts')) if (a.residentId === r.id) await S.remove('res_attempts', a.id);
@@ -306,7 +317,7 @@ export function createResidentes(ctx) {
     return { intento: summary(a), reporte: a.reporte, residente: r ? pubRes(r) : null, reactivos: reviewOf(a) };
   };
   A['adm.revision'] = async (p, t) => {
-    const u = await staff(t);
+    const u = await staffWrite(t);
     const a = await S.get('res_attempts', N(p.attemptId));
     if (!a || a.estado !== 'emitido') throw uerr('Resultado no encontrado.');
     a.revision = !!p.autorizar;
@@ -334,6 +345,29 @@ export function createResidentes(ctx) {
     if (!a || a.estado !== 'emitido') throw uerr('Resultado no encontrado.');
     const r = await S.get('res_residents', a.residentId);
     return { reporte: a.reporte, intento: summary(a), residente: r ? pubRes(r) : null };
+  };
+  /* Hoja de calificaciones: por residente y módulo, el primer intento, el último y el número de intentos; agrupada en Pediatría, MIP, Neonatología y otros. */
+  A['adm.sheet'] = async (p, t) => {
+    const u = await staff(t);
+    const ats = (await S.list('res_attempts')).filter(a => a.estado === 'emitido');
+    const exs = catalog();
+    const ORDEN = ['Pediatría', 'MIP', 'Neonatología', 'Otros'];
+    const rows = (await S.list('res_residents')).map(r => {
+      const mine = ats.filter(a => a.residentId === r.id).sort((x, y) => x.emitido - y.emitido);
+      const mod = {};
+      exs.forEach(e => {
+        const m = mine.filter(a => a.examId === e.id);
+        if (!m.length) return;
+        const ult = m[m.length - 1];
+        mod[e.id] = { intentos: m.length, primera: m[0].reporte.calificacion, ultima: ult.reporte.calificacion, ultimaId: ult.id, fecha: ult.emitido, aprobado: ult.reporte.calificacion >= e.minimo, version: ult.reporte && ult.reporte.version || '' };
+      });
+      const cals = Object.values(mod).map(x => x.ultima);
+      return Object.assign(pubRes(r), { modulos: mod, presentados: cals.length, aprobados: Object.values(mod).filter(x => x.aprobado).length,
+        promedio: cals.length ? Math.round(cals.reduce((s, x) => s + x, 0) / cals.length * 10) / 10 : null });
+    }).sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'));
+    const grupos = ORDEN.map(g => ({ grupo: g, residentes: rows.filter(r => r.grupo === g) })).filter(g => g.residentes.length);
+    await audit({ tipo: 'residentes_hoja_calificaciones', usuario: u.usuario });
+    return { examenes: exs, grupos, generado: now(), yo: { nombre: (u.nombre + ' ' + (u.apellidos || '')).trim(), rol: u.rol } };
   };
 
   return {
