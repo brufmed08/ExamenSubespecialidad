@@ -115,5 +115,19 @@ bi = await call('adm.biblioSend', { examIds: ['cardio'], para: 'no-es-correo' },
 bi = await call('biblio', { examId: 'resp', pdf: true }, await login('Beto Ped Dos', cBeto)); ok(bi.ok && bi.bibliografia.biblio.length > 0 && bi.pdf, 'residente: bibliografía del módulo');
 const rv = await call('adm.review', { attemptId: sC.intento.id }, 'T'); ok(rv.ok && rv.reactivos[0].fuentes[0] === 'Fuente de prueba', 'revisión con fuente del reactivo');
 
+// Simulacros de Consejo: siempre la mezcla del examen real (100), sin niveles, y forma B distinta en el 2.º intento
+for (const id of Object.keys(BANK).filter(k => BANK[k].simulacro)) {
+  const sim = BANK[id];
+  ok(sim.cat === 'consejo' && Object.keys(PERFIL).every(nv => !soporta(sim, nv)), id + ': simulacro de Consejo sin niveles');
+  const cE = (await call('adm.create', { nombre: 'Simu ' + id + ' Uno', grado: 'R3Ped', nivel: 'muyalto' }, 'T')).codigo;
+  let tE = await login('Simu ' + id + ' Uno', cE);
+  const m1 = await call('me', {}, tE); ok(m1.examenes.find(e => e.id === id).version === 'Mezcla del examen real', id + ': se anuncia como mezcla del examen real');
+  const s1 = await call('start', { examId: id }, tE); ok(s1.ok && s1.preguntas.length === 100, id + ': 100 reactivos aunque el residente tenga nivel muy alto');
+  await call('submit', { attemptId: s1.intento.id, respuestas: resp(s1) }, tE);
+  reloj += 15 * 864e5; tE = await login('Simu ' + id + ' Uno', cE);
+  const s2b = await call('start', { examId: id }, tE), p1 = new Set(s1.preguntas.map(q => q.n));
+  ok(s2b.ok && s2b.intento.forma === 'B' && s2b.preguntas.filter(q => !p1.has(q.n)).length >= 75, id + ': 2.º intento con forma B (' + s2b.preguntas.filter(q => !p1.has(q.n)).length + ' distintos)');
+}
+
 console.log(fallas ? fallas + ' FALLAS' : 'TODO OK');
 process.exit(fallas ? 1 : 0);
