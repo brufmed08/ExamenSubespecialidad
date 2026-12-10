@@ -33,7 +33,8 @@ TEMAS={
  'lect':['Hamrick SEG, Sallmon H, Rose AT, et al. Patent ductus arteriosus of the preterm infant. Pediatrics. 2020;146(5):e20201209.',
   'Hundscheid T, Onland W, Kooi EMW, et al. Expectant management or early ibuprofen for patent ductus arteriosus. N Engl J Med. 2023;388:980–990.',
   'Gupta S, Subhedar NV, Bell JL, et al. Trial of selective early treatment of patent ductus arteriosus with ibuprofen. N Engl J Med. 2024;390:314–325.',
-  'Kluckow M, Evans N. Low superior vena cava flow and intraventricular haemorrhage in preterm infants. Arch Dis Child Fetal Neonatal Ed. 2000;82:F188–F194.']},
+  'Kluckow M, Evans N. Low superior vena cava flow and intraventricular haemorrhage in preterm infants. Arch Dis Child Fetal Neonatal Ed. 2000;82:F188–F194.',
+  'Schmidt B, Davis P, Moddemann D, et al. Long-term effects of indomethacin prophylaxis in extremely-low-birth-weight infants. N Engl J Med. 2001;344:1966–1972.']},
 'Hipertensión pulmonar persistente':{'foco':'el diagnóstico de HPPRN (oximetría pre/posductal, índice de oxigenación, eco y Doppler), el uso de iNO y el manejo según el fenotipo (disfunción del VI, HDC)',
  'lect':['Abman SH, Hansmann G, Archer SL, et al. Pediatric pulmonary hypertension: guidelines from the AHA and ATS. Circulation. 2015;132:2037–2099.',
   'Lakshminrusimha S, Keszler M. Persistent pulmonary hypertension of the newborn. NeoReviews. 2015;16(12):e680–e692.',
@@ -116,6 +117,33 @@ def biblio_de(EXM):
     return [{'k':'L%d'%(i+1),'ref':r} for i,r in enumerate(vistos)]
 for E in (CARDIO,RESP,INF):
     E['cat']='neo'; E['biblio']=biblio_de(E)
+
+# ---------- Reactivos de ampliación (X) de los módulos originales ----------
+# Solo entran en los exámenes por nivel; se anexan al final para no alterar la numeración publicada ni las formas A y B.
+CASO=('RN','Recién nacido','Prematuro','Lactante','Neonato','Feto','Hijo','Gemelo','Madre')
+def add_x(EXM,archivo):
+    f=os.path.join(D,archivo)
+    if not os.path.exists(f): return
+    exec(open(f,encoding='utf-8').read(),XS:={})
+    items=EXM['items'];bib=[b['ref'] for b in EXM['biblio']]
+    vistos={' '.join(q['s'].lower().split()):q['n'] for q in items}
+    for x in XS['X']:
+        assert x['t'] in EXM['temas'],(EXM['id'],x['t'])
+        assert x['l'] in (1,2,3,4),(EXM['id'],x['s'][:60])
+        assert len(x['o'])==4 and len(set(x['o']))==4,(EXM['id'],x['s'][:60])
+        k=' '.join(x['s'].lower().split());assert k not in vistos,(EXM['id'],'enunciado repetido',vistos.get(k));vistos[k]=len(items)+1
+        it={'n':len(items)+1,'l':x['l'],'t':x['t'],'tt':x['t'],'s':x['s'],'o':x['o'],'e':x['e']}
+        r=[x['r']] if isinstance(x.get('r'),str) else list(x.get('r') or [])
+        idx=[]
+        for frag in r:
+            m=[i+1 for i,b in enumerate(bib) if frag in b];assert m,(EXM['id'],'lectura no encontrada',frag);idx.append(m[0])
+        if idx: it['r']=idx
+        if x.get('c') or x['s'].startswith(CASO): it['c']=1
+        if x.get('f'): it['f']=x['f']
+        items.append(it)
+    larga=sum(1 for q in XS['X'] if len(q['o'][0])>max(len(o) for o in q['o'][1:])*1.25)
+    print('  %-8s +%d de ampliación · total %d · niveles %s · correcta más larga en %d de las nuevas'%(EXM['id'],len(XS['X']),len(items),[sum(1 for q in items if q['l']==l) for l in (1,2,3,4)],larga))
+add_x(CARDIO,'cardio_x.py');add_x(RESP,'resp_x.py');add_x(INF,'inf_x.py')
 
 # ---------- Módulos nuevos (un archivo <id>_bank.py por módulo) ----------
 # Cada archivo define: ID, NOMBRE, CORTO, CAT ('neo'|'ped'|'consejo'), DESC, ESTUDIOS, ESTUDIOS_OBS, SIMULACRO (opcional),
