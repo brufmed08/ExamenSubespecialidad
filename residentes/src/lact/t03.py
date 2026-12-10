@@ -1,6 +1,6 @@
 # ======================= T5 · Valoración del recién nacido amamantado =======================
 q(1,T5,'¿Qué se espera del peso de un recién nacido de término amamantado en las primeras dos semanas?',
- ['Pérdida menor de 10 % y recuperación hacia los 10–14 días','Pérdida de 15 % y recuperación al mes de vida','Ninguna pérdida si la técnica es correcta','Recuperación del peso al nacer a las 72 horas'],
+ ['Pérdida menor de 10 % y recuperación hacia los 10–14 días','Pérdida de 15 % y recuperación hasta el mes de vida','Ninguna pérdida de peso si la técnica es correcta','Recuperación del peso al nacer a las 72 horas de vida'],
  'La pérdida fisiológica suele ser de 5–7 %; más de 7 % obliga a revisar la lactancia y más de 10 % suele requerir intervención. La mayoría recupera el peso al nacer entre los 10 y 14 días.','ABM3')
 b('Al día 5–6, ¿cuántos pañales mojados al día indican una ingesta adecuada?',
  ['Seis o más','Dos o menos','Exactamente tres','Uno con orina concentrada'],
@@ -54,14 +54,14 @@ b('RN de 5 días, amamantado, con pérdida de 12 % y bilirrubina en rango de fot
  ['Fototerapia, continuar el pecho y suplementar','Fototerapia y agua glucosada entre tomas','Suspender la lactancia hasta bajar la bilirrubina','Exanguinotransfusión inmediata por la deshidratación'],
  'Se trata la hiperbilirrubinemia y la ingesta insuficiente: fototerapia, lactancia continuada y suplemento (leche extraída, donada o fórmula). El agua o el suero glucosado no se recomiendan.')
 q(4,T5,'A 10-day-old breastfed infant is 8 % below birth weight. Feeds are 6 per day, the mother has full breasts, and test weighing shows a 20 mL intake per feed. What is the best plan?',
- ['Increase feeds to 8–12/day, express and supplement EBM, recheck in 48 h','Stop breastfeeding and switch to formula','Reassure: weight is regained by 6 weeks','Add rice cereal to expressed milk'],
+ ['8–12 feeds/day, express and supplement EBM, recheck in 48 h','Stop breastfeeding and switch to formula right away','Reassure: weight is usually regained by 6 weeks of age','Add rice cereal to expressed milk in a bottle'],
  'Not regaining birth weight by 10–14 days needs active management: improve frequency and latch, express to protect supply, supplement with expressed milk and arrange close follow-up.','ABM3',en=1,tt='Assessment of the breastfed infant')
 b('A 3-week-old breastfed infant is jaundiced and gaining weight, but has pale stools and dark urine. What is the next step?',
  ['Measure direct (conjugated) bilirubin urgently','Reassure: this is breast milk jaundice','Start phototherapy at home','Stop breastfeeding for 48 hours'],
  'Pale stools and dark urine suggest cholestasis; biliary atresia must be excluded promptly because outcomes depend on early surgery.')
 
 x(1,T5,'Al día 4–5, ¿cuántas evacuaciones al día se esperan en un recién nacido con lactancia exclusiva eficaz?',
- ['Tres o más, amarillas','Una cada 3 días','Ninguna','Una de meconio'],
+ ['Tres o más, amarillas','Una cada tres días','Ninguna en esos días','Una de meconio negro'],
  'Las evacuaciones frecuentes y amarillas en la primera semana son uno de los mejores signos de ingesta adecuada.','LAWRENCE')
 x(1,T5,'Después de un egreso a las 48 horas, ¿cuándo debe revisarse al recién nacido amamantado?',
  ['A las 48–72 horas del egreso','A las 2 semanas de vida','Al mes de vida','Solo si la madre lo solicita'],
@@ -73,7 +73,7 @@ x(3,T5,'Al día 4 aparecen cristales rojizos (uratos) en el pañal de un bebé a
  ['Ingesta insuficiente con orina concentrada','Hematuria por infección urinaria','Hallazgo normal a cualquier edad','Pseudomenstruación por hormonas maternas'],
  'Los uratos son comunes en los primeros 2–3 días; si persisten después indican poca ingesta y obligan a valorar la lactancia y el peso.','LAWRENCE')
 x(4,T5,'Prematuro tardío de 36 semanas, día 3, somnoliento, pérdida de 8 % y bilirrubina en ascenso; glucemias normales. ¿Qué plan es el más adecuado?',
- ['Despertarlo cada ≤3 h, extraer tras tomas y suplementar con esa leche','Egresar con lactancia a libre demanda sin seguimiento','Fórmula exclusiva hasta las 40 semanas corregidas','Ayuno y líquidos IV para evitar aspiración'],
+ ['Despertarlo cada ≤3 h, extraer y suplementar con su leche','Egresar con lactancia a libre demanda sin seguimiento','Fórmula exclusiva hasta las 40 semanas corregidas','Ayuno y líquidos IV para evitar aspiración'],
  'El prematuro tardío se cansa y transfiere poca leche; se programan tomas, se protege la producción con extracción y se suplementa con la propia leche, con vigilancia estrecha de peso y bilirrubina.','ABM3')
 x(4,T5,'RN con hipoglucemia que a las 72 horas aún requiere una carga de glucosa de 10 mg/kg/min. ¿Qué debe sospecharse?',
  ['Hiperinsulinismo: estudiar con muestra crítica','Lactancia insuficiente que se corrige con fórmula','Transición normal del metabolismo neonatal','Error de medición del glucómetro capilar'],
@@ -105,7 +105,7 @@ b('¿Qué práctica desaconseja el protocolo 36 de la ABM en la mastitis?',
  ['El masaje profundo y vigoroso de la zona','La aplicación de compresas frías','El uso de ibuprofeno','Continuar amamantando al bebé'],
  'El masaje vigoroso puede aumentar el edema y el daño tisular; se recomienda solo masaje linfático suave.')
 q(2,T6,'Mastitis con fiebre de 39 °C que no mejora tras 24 horas de medidas conservadoras. ¿Qué tratamiento corresponde?',
- ['Antibiótico antiestafilocócico y continuar la lactancia','Solo analgésicos y esperar 72 horas más','Suspender la lactancia y vendar la mama','Antibiótico tópico en el pezón'],
+ ['Antibiótico antiestafilocócico y continuar la lactancia','Solo analgésicos y esperar 72 horas más sin cambios','Suspender la lactancia y vendar la mama afectada','Antibiótico tópico en el pezón y la areola'],
  'Si los síntomas no mejoran en 12–24 horas o hay afectación sistémica se indica antibiótico activo contra S. aureus (dicloxacilina o cefalexina); la lactancia continúa.','ABM36')
 b('Durante una mastitis bacteriana tratada con dicloxacilina, ¿puede el bebé tomar de la mama afectada?',
  ['Sí, es seguro y ayuda a resolverla','No, hasta terminar el antibiótico','Solo si se desecha la primera leche','Solo después de un cultivo negativo'],
@@ -157,13 +157,13 @@ x(3,T6,'¿Cuál es el antibiótico de primera elección en la mastitis bacterian
  ['Dicloxacilina o cefalexina','Amikacina intramuscular','Metronidazol oral','Fluconazol oral'],
  'El agente más frecuente es S. aureus sensible a meticilina; dicloxacilina y cefalexina son eficaces y compatibles con la lactancia.','ABM36')
 x(4,T6,'Madre con mastitis por SARM cuyo bebé de 8 días está ictérico. ¿Qué antibiótico conviene evitar?',
- ['Trimetoprima con sulfametoxazol','Clindamicina','Vancomicina intravenosa','Linezolid'],
+ ['Trimetoprima con sulfametoxazol','Clindamicina por vía oral','Vancomicina por vía intravenosa','Linezolid por vía oral'],
  'Las sulfonamidas pueden desplazar la bilirrubina de la albúmina; se evitan cuando el lactante es menor de 2 meses, ictérico, prematuro o con deficiencia de G6PD.','LACTMED')
 x(4,T6,'Madre con dolor persistente del pezón pese a buen agarre; el pezón está rosado brillante y el bebé tiene placas blancas en la boca que no se desprenden. ¿Cuál es el manejo?',
  ['Tratar a ambos: antifúngico oral al bebé y tópico a la madre','Tratar solo al bebé porque la madre no se infecta','Suspender la lactancia hasta curar el algodoncillo','Antibiótico oral a la madre'],
  'Cuando hay candidiasis oral en el bebé y signos compatibles en el pezón se trata a ambos para evitar la reinfección; el diagnóstico de candidiasis sin signos en el bebé suele ser excesivo.','ABM36')
 x(4,T6,'Mujer que amamanta con «mastitis» del mismo cuadrante que no resuelve tras dos esquemas de antibiótico, sin fiebre, con piel de naranja. ¿Qué es lo indicado?',
- ['Ultrasonido y biopsia para descartar cáncer inflamatorio','Tercer esquema de antibiótico intravenoso','Suspender la lactancia y esperar 1 mes','Antifúngico por mastitis micótica'],
+ ['Ultrasonido y biopsia para descartar cáncer inflamatorio','Tercer esquema de antibiótico por vía intravenosa','Suspender la lactancia y esperar un mes completo','Antifúngico oral por mastitis micótica profunda'],
  'Un eritema persistente que no responde al tratamiento, sin fiebre y con piel de naranja, obliga a descartar carcinoma inflamatorio de mama.','ABM36')
 x(4,T6,'A breastfeeding mother has a painful white spot (bleb) on the nipple tip that persists despite good latch. What is the most appropriate advice?',
  ['Avoid unroofing it with needles; treat inflammation and review the latch','Puncture it at home with a sterile needle after every feed','Stop breastfeeding on that side until it disappears','Start oral fluconazole for ductal candidiasis'],

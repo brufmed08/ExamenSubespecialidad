@@ -42,7 +42,7 @@ b('El paso 2 de la IHAN (revisión 2018) se refiere a:',
  ['Las competencias del personal en lactancia','El alojamiento conjunto las 24 horas','El contacto piel con piel en la sala de partos','La coordinación del seguimiento al alta'],
  'El paso 2 exige asegurar que el personal tenga los conocimientos, competencias y habilidades necesarios para apoyar la lactancia.')
 q(3,T3,'RN de término sano de 10 horas de vida que ha comido 3 veces; está somnoliento, sin datos de alarma y con glucemia normal. ¿Cuál es la conducta?',
- ['Piel con piel, ofrecer al despertar y extracción manual de calostro','Dar fórmula para evitar deshidratación','Separarlo para que la madre descanse','Solicitar biometría hemática y cultivos'],
+ ['Piel con piel, ofrecer al despertar y extraer calostro','Dar fórmula después de cada toma para evitar deshidratación','Separarlo al cunero para que la madre descanse','Solicitar biometría hemática y cultivos por riesgo'],
  'Tras la primera hora de alerta, muchos recién nacidos duermen más en las primeras 24 horas. El contacto piel con piel y la extracción manual de calostro ayudan; la fórmula no está indicada en ausencia de criterios médicos.','ABM3')
 q(4,T3,'Primípara sola en su cuarto a la hora del parto, muy cansada, con el RN en piel con piel en decúbito prono y la cara parcialmente cubierta por la mama. ¿Cuál es la conducta correcta?',
  ['Continuar piel con piel con posición segura y vigilancia directa','Suspender el contacto piel con piel y llevar al RN al cunero','Dejar al RN así porque la madre lo protege instintivamente','Colocar al RN en decúbito lateral junto a la madre en la cama'],
@@ -79,7 +79,7 @@ x(4,T3,'Madre sometida a cesárea urgente con anestesia general; despierta 2 hor
  ['En cuanto esté despierta y alerta, sin desechar leche','Después de desechar la leche de las primeras 24 horas','Hasta que transcurran 12 horas de la anestesia','Solo después de una prueba de tóxicos en la leche'],
  'Los anestésicos y analgésicos usuales tienen vida media corta y pasan en mínima cantidad a la leche; no se requiere desechar el calostro.','LACTMED')
 x(4,T3,'Durante la cesárea la madre recibió anestesia general y estará en recuperación 2 horas; el RN de término está estable. ¿Qué es lo más recomendable para el bebé?',
- ['Piel con piel con la pareja y lactancia en cuanto la madre despierte','Fórmula en el cunero hasta que la madre se recupere','Ayuno estricto hasta que la madre pueda amamantar','Agua glucosada para evitar la hipoglucemia'],
+ ['Piel con piel con la pareja y amamantar al despertar la madre','Fórmula en el cunero hasta que la madre se recupere por completo','Ayuno estricto hasta que la madre pueda amamantar','Agua glucosada con biberón para evitar la hipoglucemia'],
  'El contacto piel con piel con otro cuidador conserva parte de sus beneficios; en cuanto la madre está alerta se inicia la lactancia y, si hubiera indicación médica de suplemento, se prefiere leche extraída o donada.','OMS18')
 
 # ======================= T4 · Técnica: postura, agarre y transferencia de leche =======================
@@ -135,7 +135,7 @@ b('Lactante de 3 semanas que gana peso adecuadamente; la madre pregunta si deben
  ['No hay evidencia para liberarlo si come y crece bien','Debe cortarse siempre antes del mes de edad','Debe cortarse con láser para prevenir caries','Debe cortarse junto con el frenillo lingual'],
  'Un frenillo labial superior visible es una variante normal; el consenso no apoya su liberación para mejorar la lactancia. La decisión se basa en la función, no en la apariencia.')
 q(4,T4,'Lactante de 2 semanas con síndrome de Down, hipotonía y tomas largas con poca deglución; gana 10 g/día. ¿Qué conducta es la más adecuada?',
- ['Sostener mandíbula, compresión mamaria y suplementar con leche extraída','Cambiar a biberón porque la hipotonía impide amamantar','Mantener la lactancia exclusiva sin cambios','Iniciar alimentación por gastrostomía'],
+ ['Apoyo de mandíbula, compresión mamaria y su leche extraída','Cambiar a biberón porque la hipotonía impide amamantar','Mantener la lactancia exclusiva sin ningún cambio','Iniciar alimentación por gastrostomía de inmediato'],
  'La hipotonía dificulta el sellado y la succión; el apoyo de la mandíbula (posición en «mano de bailarina»), la compresión mamaria y la extracción para suplementar permiten mantener la lactancia con vigilancia del peso.','LAWRENCE')
 b('RN con labio hendido unilateral sin paladar hendido. ¿Qué es lo más correcto sobre la lactancia?',
  ['Suele ser posible porque la mama sella la hendidura','Está contraindicada hasta la cirugía','Solo puede alimentarse por sonda','Requiere obturador palatino para succionar'],
@@ -151,13 +151,13 @@ x(1,T4,'¿Debe limitarse cada toma a 10 minutos por lado para evitar grietas?',
  ['No: la duración no causa grietas; el agarre sí','Sí: es la medida preventiva más eficaz','Sí: solo en los primeros 3 días','No: deben ser 30 minutos por lado'],
  'Limitar el tiempo no previene el dolor y reduce la ingesta de leche rica en grasa; las grietas se deben al agarre inadecuado.','LAWRENCE')
 x(2,T4,'El bebé se duerme a los 5 minutos de iniciar la toma y deglute poco. ¿Qué técnica ayuda a aumentar la transferencia?',
- ['Compresión mamaria cuando deja de deglutir','Cambiar de pecho cada minuto','Quitar el pecho y ofrecer biberón','Despertarlo con agua fría'],
+ ['Compresión mamaria cuando deja de deglutir','Cambiar de pecho cada minuto durante la toma','Quitar el pecho y ofrecer biberón con fórmula','Despertarlo con agua fría en la cara'],
  'La compresión mamaria mantiene el flujo y estimula nuevas degluciones; puede combinarse con cambio de pecho cuando el bebé deja de tragar.','LAWRENCE')
 x(3,T4,'Lactante de 3 meses que súbitamente rechaza un solo pecho. ¿Qué causa debe descartarse?',
  ['Dolor de oído o tortícolis, o mastitis materna','Fin natural de la lactancia','Leche de ese lado con exceso de grasa','Alergia a la leche de ese pecho'],
  'El rechazo unilateral puede deberse a dolor al acostarse de un lado (otitis, tortícolis, clavícula) o a cambios en la leche por mastitis (más salada); se investiga antes de atribuirlo a preferencia.','LAWRENCE')
 x(4,T4,'RN con paladar hendido completo; la madre desea darle su leche. ¿Cuál es la estrategia más adecuada?',
- ['Extraer leche y darla con biberón especial de flujo asistido','Insistir en la lactancia directa exclusiva','Usar pezonera para lograr succión eficaz','Alimentar solo por sonda hasta la palatoplastia'],
+ ['Darle su leche extraída con biberón de flujo asistido','Insistir en la lactancia directa exclusiva desde el inicio','Usar pezonera para lograr succión eficaz','Alimentar solo por sonda hasta la palatoplastia'],
  'La hendidura palatina impide crear presión negativa, por lo que la lactancia directa rara vez es suficiente; la leche extraída con biberones de flujo asistido mantiene sus beneficios, y el pecho puede ofrecerse como consuelo.','LAWRENCE')
 x(4,T4,'Lactante de 6 semanas que se atraganta, tose y se separa del pecho al inicio de cada toma; gana 50 g/día y la madre gotea mucho. ¿Qué conducta es la más adecuada?',
  ['Posición semirreclinada y vaciar una mama por toma','Suspender la lactancia por riesgo de aspiración','Galactagogos para regular la producción','Fórmula espesada para evitar el reflujo'],
