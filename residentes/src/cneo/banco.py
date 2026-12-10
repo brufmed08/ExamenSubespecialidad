@@ -81,3 +81,8 @@ TEMAS = {
 }
 
 partes(os.path.dirname(os.path.abspath(__file__)), globals())
+
+# Los reactivos con viñeta (paciente concreto) se marcan como «Caso clínico», como en el examen del Consejo.
+_CASO = ('RN ', 'Recién nacido', 'Lactante', 'Prematuro', 'Gemelos', 'Hijo ', 'Madre', 'Padres')
+for _d in A + B:
+    if _d['s'].startswith(_CASO): _d['c'] = 1
