@@ -180,7 +180,8 @@ export default async function handler(req) {
   if (action.startsWith('res.')) {
     try {
       const mod = createResidentes({ store: sqlStore(pool()), sha256: s => crypto.createHash('sha256').update(s, 'utf8').digest('hex'),
-        rand: n => crypto.randomBytes(n).toString('hex'), now: () => Date.now() });
+        rand: n => crypto.randomBytes(n).toString('hex'), now: () => Date.now(),
+        pdf: PDF, mail: { configured: smtpConfigured, send: sendMail } });
       return json(await mod.handle(action.slice(4), m.params || {}, token));
     } catch (e) {
       console.error('[residentes]', action, e);
