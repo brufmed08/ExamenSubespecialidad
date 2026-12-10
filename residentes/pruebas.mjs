@@ -29,6 +29,10 @@ const sint = { id: 'sint', nombre: 'Módulo sintético', corto: 'Sint', descripc
 for (let i = 0; i < 260; i++) sint.items.push({ n: i + 1, l: (i % 4) + 1, t: temas[i % temas.length], tt: temas[i % temas.length], s: 'Reactivo ' + (i + 1), o: ['a', 'b', 'c', 'd'], e: 'x', r: [1] });
 sint.formas = { A: sint.items.slice(0, 100).map(q => q.n), B: sint.items.slice(100, 175).map(q => q.n).concat(sint.items.slice(75, 100).map(q => q.n)) };
 BANK.sint = sint;
+/* Banco chico (175 reactivos, como los módulos originales antes de su ampliación) para probar que sin banco suficiente aplica el mixto. */
+const chico = JSON.parse(JSON.stringify(BANK.cardio)); chico.id = 'chico'; chico.nombre = 'Módulo chico'; chico.corto = 'Chico';
+chico.items = chico.items.filter(q => q.n <= 175);
+BANK.chico = chico;
 
 db.users = { u1: { id: 'u1', usuario: 'admin', rol: 'admin', nombre: 'Coord', apellidos: 'Prueba', activo: true }, u2: { id: 'u2', usuario: 'jefa', rol: 'jefe', especialidad: 'cardiologia', nombre: 'Jefa', apellidos: 'Consulta', activo: true } };
 db.sessions = { T: { id: 'T', userId: 'u1', expira: reloj + 1e11 }, R: { id: 'R', userId: 'u2', expira: reloj + 1e11 } };
@@ -39,7 +43,8 @@ for (const nv of Object.keys(PERFIL)) {
   const f = formasBanco(sint, nv);
   ok(soporta(sint, nv), 'banco de 260: nivel ' + nv + ' activo · A ' + f.ev.A.join('/') + ' · B ' + f.ev.B.join('/') + ' · distintos ' + f.ev.distintos);
 }
-for (const id of ['cardio', 'resp', 'inf']) ok(Object.keys(PERFIL).every(nv => !soporta(BANK[id], nv)), id + ': niveles en ampliación con 175 reactivos (aplica mixto)');
+ok(Object.keys(PERFIL).every(nv => !soporta(chico, nv)), 'banco de 175 reactivos: los niveles aún no se activan (aplica mixto)');
+for (const id of Object.keys(BANK).filter(k => !BANK[k].simulacro && !['sint', 'chico'].includes(k))) ok(Object.keys(PERFIL).every(nv => soporta(BANK[id], nv)), id + ': cuatro niveles activos (' + BANK[id].items.length + ' reactivos)');
 
 let r = await call('adm.create', { nombre: 'Ana Mip Uno', grado: 'MIP', nivel: 'bajo', corto: true }, 'T'); ok(r.ok && r.residente.corto, 'MIP con versión corta');
 const cMip = r.codigo;
@@ -56,13 +61,14 @@ r = await call('adm.update', { id: idBeto, nivel: 'muyalto' }, 'R'); ok(!r.ok &&
 const login = async (n, c) => (await call('login', { nombre: n, codigo: c })).token;
 const tA = await login('Ana Mip Uno', cMip), tB = await login('Beto Ped Dos', cBeto), tC = await login('Carla Neo Tres', cCarla), tD = await login('Dani Neo Cuatro', cDani);
 let me = await call('me', {}, tB);
-ok(me.examenes.find(e => e.id === 'cardio').reactivos === 100 && me.examenes.find(e => e.id === 'cardio').version === 'Mixto', 'nivel aún no activo en cardio: mixto de 100 reactivos');
+ok(me.examenes.find(e => e.id === 'chico').reactivos === 100 && me.examenes.find(e => e.id === 'chico').version === 'Mixto', 'nivel aún no activo (banco de 175): mixto de 100 reactivos');
+ok(me.examenes.find(e => e.id === 'cardio').version === 'Nivel bajo', 'Cardiología con su ampliación: aplica el nivel bajo');
 ok(me.examenes.find(e => e.id === 'sint').version === 'Nivel bajo', 'módulo con banco suficiente: aplica nivel bajo');
 me = await call('me', {}, tA);
 ok(me.examenes.find(e => e.id === 'cardio').reactivos < 100, 'MIP versión corta: menos de 100 (' + me.examenes.find(e => e.id === 'cardio').reactivos + ')');
 
 let sA = await call('start', { examId: 'cardio' }, tA); ok(sA.ok && sA.preguntas.every(q => q.l === 1) && sA.preguntas.length === 22, 'MIP: 22 reactivos de nivel bajo');
-let sB = await call('start', { examId: 'cardio' }, tB); ok(sB.preguntas.length === 100 && sB.intento.version === 'Mixto', 'R1Ped en cardio: mixto de 100 mientras el nivel se activa');
+let sB = await call('start', { examId: 'chico' }, tB); ok(sB.preguntas.length === 100 && sB.intento.version === 'Mixto', 'R1Ped en un banco chico: mixto de 100 mientras el nivel se activa');
 let sC = await call('start', { examId: 'sint' }, tC), sD = await call('start', { examId: 'sint' }, tD);
 const comp = qs => [1, 2, 3, 4].map(l => qs.filter(q => q.l === l).length);
 ok(sC.preguntas.length === 100 && sC.intento.version === 'Nivel muy alto', 'muy alto: 100 reactivos · ' + comp(sC.preguntas).join('/'));
@@ -83,7 +89,7 @@ ok(s2.intento.forma === 'B' && s2.preguntas.length === 100 && nuevos >= 75 && co
 
 // banco y niveles
 let bk = await call('adm.bank', { examId: 'sint' }, 'T'); ok(bk.ok && bk.niveles.length === 4 && bk.niveles.find(n => n.nivel === 'muyalto').congeladaA, 'banco: tabla de niveles con forma congelada');
-bk = await call('adm.bank', { examId: 'cardio' }, 'R'); ok(bk.ok && bk.reactivos.length === 175, 'consulta del banco para jefe de otra especialidad');
+bk = await call('adm.bank', { examId: 'cardio' }, 'R'); ok(bk.ok && bk.reactivos.length === BANK.cardio.items.length, 'consulta del banco para jefe de otra especialidad');
 
 // nivel por grado
 r = await call('adm.nivelGrado', { grado: 'R1Neo', nivel: 'alto' }, 'T'); ok(r.ok && r.actualizados === 1, 'nivel por grado');
