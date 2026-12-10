@@ -7,28 +7,123 @@
    Personal (coordinador, enseñanza y jefe/titular de Neonatología): usa su
    sesión del sistema principal para dar acceso y revisar resultados.
 
-   Colecciones (tabla records): res_residents, res_sessions, res_attempts.
+   Nivel de complejidad por residente: mixto (examen estándar), bajo, medio,
+   alto o muy alto. Todo examen tiene 100 reactivos; solo los MIP pueden
+   presentar la versión corta (solo reactivos de nivel bajo).
+
+   Colecciones (tabla records): res_residents, res_sessions, res_attempts,
+   res_formas (formas por nivel congeladas al primer uso), res_cfg,
+   res_actas (registro de actas emitidas), res_counters.
    ===================================================================== */
 import BANK from './bank.mjs';
+import { actaPart, biblioPart } from './docs.mjs';
 
 const DIA = 86400000;
 const SESION_RES = 12 * 3600000;
 const MAX_FALLOS = 6, BLOQUEO = 15 * 60000;
 const ROLES_ADMIN = ['admin', 'ensenanza', 'calificador'];
+const TOTAL = 100, NOVEDAD_MIN = 75, TOLERANCIA = 3;
+const TZ = 'America/Mazatlan';
+
+export const NIVELES = { mixto: 'Mixto', bajo: 'Bajo', medio: 'Medio', alto: 'Alto', muyalto: 'Muy alto' };
+/* Composición de un examen de 100 reactivos con predominio del nivel elegido: [_, bajo, medio, alto, muy alto].
+   Con un banco de ≥250 reactivos (≈63 por nivel) la forma B repite la composición de la A y cambia ≥75 reactivos. */
+export const PERFIL = { bajo: [0, 38, 36, 20, 6], medio: [0, 20, 40, 30, 10], alto: [0, 10, 30, 40, 20], muyalto: [0, 6, 20, 36, 38] };
+const CATS = { neo: 'Neonatología', ped: 'Pediatría', consejo: 'Simulacros de Consejo' };
 
 function uerr(m, code) { const e = new Error(m); e.userError = true; e.code = code || 'ERROR'; return e; }
 const N = s => String(s == null ? '' : s).trim();
 export function normName(s) {
   return N(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-zñ0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
 }
+function hashStr(s) { let h = 2166136261 >>> 0; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; } return h >>> 0; }
+
+/* ---------- formas por nivel (funciones puras sobre el banco) ---------- */
+const MAPN = new Map();
+function mapN(e) { let m = MAPN.get(e.id); if (!m) { m = {}; e.items.forEach(q => { m[q.n] = q; }); MAPN.set(e.id, m); } return m; }
+const grupo = q => q.par || q.n;
+const activos = e => e.items.filter(q => !q.retirado);
+/* Orden determinista alternando temas, para que al tomar los primeros k reactivos de un nivel queden repartidos entre temas. */
+function alterna(items, seed, temas) {
+  const by = new Map(); temas.forEach(t => by.set(t, []));
+  items.forEach(q => { if (!by.has(q.t)) by.set(q.t, []); by.get(q.t).push(q); });
+  let L = [...by.values()].filter(l => l.length).map(l => l.slice().sort((a, b) => hashStr(seed + '|' + a.n) - hashStr(seed + '|' + b.n) || a.n - b.n));
+  if (L.length) { const k = hashStr(seed) % L.length; L = L.slice(k).concat(L.slice(0, k)); }
+  const out = [];
+  while (L.some(l => l.length)) for (const l of L) if (l.length) out.push(l.shift());
+  return out;
+}
+export function ordenar(e, ids) {
+  const m = mapN(e), ti = {}; Object.keys(e.temas).forEach((t, i) => { ti[t] = i; });
+  return ids.map(n => m[n]).filter(Boolean).sort((a, b) => (a.en ? 1 : 0) - (b.en ? 1 : 0) || (ti[a.t] ?? 99) - (ti[b.t] ?? 99) || a.l - b.l || a.n - b.n).map(q => q.n);
+}
+export function composicion(e, ids) { const m = mapN(e), c = [0, 0, 0, 0, 0]; ids.forEach(n => { if (m[n]) c[m[n].l]++; }); return c; }
+
+/* Forma A de un nivel: toma de cada nivel lo que pide el perfil (un reactivo por grupo de hermanos para dejar
+   sus «hermanos» a la forma B); si un nivel no alcanza, completa con el nivel más cercano. */
+export function armarA(e, nivel) {
+  const tgt = PERFIL[nivel], temas = Object.keys(e.temas), seed = e.id + '|' + nivel + '|A';
+  const byL = [null, [], [], [], []];
+  activos(e).forEach(q => byL[q.l].push(q));
+  for (let l = 1; l <= 4; l++) byL[l] = alterna(byL[l], seed + l, temas);
+  const sel = new Set(), grp = new Set(), got = [0, 0, 0, 0, 0];
+  const take = (list, k, strict) => { let n = 0; for (const q of list) { if (n >= k) break; if (sel.has(q.n) || (strict && grp.has(grupo(q)))) continue; sel.add(q.n); grp.add(grupo(q)); n++; } return n; };
+  for (let l = 1; l <= 4; l++) got[l] += take(byL[l], tgt[l], true);
+  for (let l = 1; l <= 4; l++) if (got[l] < tgt[l]) got[l] += take(byL[l], tgt[l] - got[l], false);
+  const centro = [1, 2, 3, 4].reduce((s, l) => s + l * tgt[l], 0) / TOTAL;
+  for (const l of [1, 2, 3, 4].sort((a, b) => tgt[b] - tgt[a])) {
+    let d = tgt[l] - got[l]; if (d <= 0) continue;
+    const orden = [1, 2, 3, 4].filter(m => m !== l).sort((a, b) => Math.abs(a - l) - Math.abs(b - l) || Math.abs(a - centro) - Math.abs(b - centro));
+    for (const m of orden) { if (d <= 0) break; d -= take(byL[m], d, true); if (d > 0) d -= take(byL[m], d, false); }
+  }
+  return ordenar(e, [...sel]);
+}
+/* Forma B: misma composición por nivel que la A; prefiere los «hermanos» de los reactivos de la A (mismo tema y nivel)
+   y luego otros reactivos nuevos del mismo nivel; solo si el nivel se agota repite reactivos de la A. */
+export function armarB(e, nivel, idsA) {
+  const m = mapN(e), A = idsA.map(n => m[n]).filter(Boolean), enA = new Set(A.map(q => q.n));
+  const comp = [0, 0, 0, 0, 0]; A.forEach(q => comp[q.l]++);
+  const temas = Object.keys(e.temas), seed = e.id + '|' + nivel + '|B';
+  const sel = new Set(), grp = new Set(), got = [0, 0, 0, 0, 0];
+  for (let l = 1; l <= 4; l++) {
+    const cand = activos(e).filter(q => q.l === l && !enA.has(q.n));
+    const gA = new Set(A.filter(q => q.l === l).map(grupo));
+    const herm = cand.filter(q => gA.has(grupo(q))), hs = new Set(herm.map(q => q.n));
+    const lista = alterna(herm, seed + 'h' + l, temas).concat(alterna(cand.filter(q => !hs.has(q.n)), seed + l, temas));
+    for (const q of lista) { if (got[l] >= comp[l]) break; if (sel.has(q.n) || grp.has(grupo(q))) continue; sel.add(q.n); grp.add(grupo(q)); got[l]++; }
+    for (const q of lista) { if (got[l] >= comp[l]) break; if (sel.has(q.n)) continue; sel.add(q.n); got[l]++; }
+  }
+  for (let l = 1; l <= 4; l++) {
+    if (got[l] >= comp[l]) continue;
+    for (const q of alterna(A.filter(x => x.l === l), seed + 'r' + l, temas)) { if (got[l] >= comp[l]) break; if (sel.has(q.n)) continue; sel.add(q.n); got[l]++; }
+  }
+  return ordenar(e, [...sel]);
+}
+export function evaluarFormas(e, nivel, idsA, idsB) {
+  const tgt = PERFIL[nivel], cA = composicion(e, idsA), cB = composicion(e, idsB), sA = new Set(idsA);
+  const comunes = idsB.filter(n => sA.has(n)).length;
+  const ok = idsA.length === TOTAL && idsB.length === TOTAL && TOTAL - comunes >= NOVEDAD_MIN &&
+    [1, 2, 3, 4].every(l => Math.abs(cA[l] - tgt[l]) <= TOLERANCIA && cA[l] === cB[l]);
+  return { ok, objetivo: tgt.slice(1), A: cA.slice(1), B: cB.slice(1), comunes, distintos: TOTAL - comunes };
+}
+const CACHE = new Map();
+/* Formas calculadas con el banco actual (sin congelar) y si el nivel ya puede aplicarse en el módulo. */
+export function formasBanco(e, nivel) {
+  const k = e.id + '|' + nivel;
+  let c = CACHE.get(k);
+  if (!c) { const A = armarA(e, nivel), B = armarB(e, nivel, A); c = { A, B, ev: evaluarFormas(e, nivel, A, B) }; CACHE.set(k, c); }
+  return c;
+}
+export const soporta = (e, nivel) => !e.simulacro && !!PERFIL[nivel] && formasBanco(e, nivel).ev.ok;
 
 export function createResidentes(ctx) {
-  /* ctx: { store:{get,list,put,remove} (async), sha256(s), rand(nBytes)->hex, now() } */
+  /* ctx: { store:{get,list,put,remove} (async), sha256(s), rand(nBytes)->hex, now(), pdf?: PDFBuilder, mail?: { configured(), send({to,subject,text,pdf,pdfName}) } } */
   const S = ctx.store;
   const now = () => ctx.now();
   const exam = id => { const e = BANK[id]; if (!e) throw uerr('Examen no válido.'); return e; };
   const hashCode = (code, salt) => { let h = salt + '|' + code; for (let i = 0; i < 200; i++) h = ctx.sha256(h + '|' + salt); return h; };
   const newCode = () => { let n = parseInt(ctx.rand(4), 16) % 1000000; return String(n).padStart(6, '0'); };
+  const fecha = (t, larga) => new Date(t).toLocaleDateString('es-MX', larga ? { day: 'numeric', month: 'long', year: 'numeric', timeZone: TZ } : { day: '2-digit', month: '2-digit', year: 'numeric', timeZone: TZ });
 
   async function audit(o) { try { o.id = 'au_' + ctx.rand(8); o.fecha = now(); await S.put('audit', o); } catch (_) {} }
 
@@ -63,12 +158,17 @@ export function createResidentes(ctx) {
   /* ---------- utilidades ---------- */
   /* Grupo para la hoja de calificaciones, según el grado. */
   const grupoDe = g => { g = String(g || '').toUpperCase(); return g === 'MIP' ? 'MIP' : /NEO/.test(g) ? 'Neonatología' : (/PED/.test(g) || /^R[1-3]$/.test(g)) ? 'Pediatría' : 'Otros'; };
-  const pubRes = r => ({ id: r.id, nombre: r.nombre, grado: r.grado || '', grupo: grupoDe(r.grado), hospital: r.hospital || '', soloBajo: !!r.soloBajo, activo: r.activo !== false, creado: r.creado, ultimoAcceso: r.ultimoAcceso || null, permitirAntes: r.permitirAntes || {} });
+  const esMIP = r => grupoDe(r.grado) === 'MIP';
+  /* Nivel elegido por el coordinador. Los registros anteriores con «solo baja» fuera de MIP pasan a nivel bajo con 100 reactivos. */
+  const nivelDe = r => (NIVELES[r.nivel] ? r.nivel : (r.soloBajo ? 'bajo' : 'mixto'));
+  const cortoDe = r => !!r.soloBajo && esMIP(r);
+  const nivelTxt = r => cortoDe(r) ? 'Bajo · versión corta (MIP)' : NIVELES[nivelDe(r)];
+  const pubRes = r => ({ id: r.id, nombre: r.nombre, grado: r.grado || '', grupo: grupoDe(r.grado), hospital: r.hospital || '', nivel: nivelDe(r), corto: cortoDe(r), nivelTxt: nivelTxt(r), soloBajo: cortoDe(r), activo: r.activo !== false, creado: r.creado, ultimoAcceso: r.ultimoAcceso || null, permitirAntes: r.permitirAntes || {} });
   async function attemptsOf(rid) { return (await S.list('res_attempts')).filter(a => a.residentId === rid).sort((x, y) => x.inicio - y.inicio); }
-  /* Formas fijas del examen: todos los residentes presentan la misma forma en el mismo intento.
+  /* Formas fijas del examen mixto: todos los residentes presentan la misma forma en el mismo intento.
      Se alterna A → B → A…; la forma B comparte como máximo 25 % de reactivos con la A. */
   const FORMAS = ['A', 'B'];
-  const formaIds = (e, f) => (e.formas && e.formas[f]) || e.items.map(q => q.n);
+  const formaIds = (e, f) => (e.formas && e.formas[f]) || e.items.slice(0, TOTAL).map(q => q.n);
   const formaOf = a => a.forma || 'A';
   function nextForma(ats, examId) {
     const mine = ats.filter(a => a.examId === examId).sort((x, y) => x.inicio - y.inicio);
@@ -76,13 +176,33 @@ export function createResidentes(ctx) {
     const k = FORMAS.indexOf(formaOf(mine[mine.length - 1]));
     return FORMAS[(k + 1) % FORMAS.length];
   }
-  function formaItems(e, f, soloBajo) {
-    const byN = {}; e.items.forEach(q => { byN[q.n] = q; });
-    const sel = formaIds(e, f).map(n => byN[n]);
-    return soloBajo ? sel.filter(q => q.l === 1) : sel;
+  /* Formas por nivel: se congelan en la base al primer uso para que todos los residentes del mismo nivel presenten el mismo examen
+     aunque después crezca el banco. La B se arma contra la A congelada. */
+  async function idsNivel(e, nivel, forma, congelar) {
+    const key = e.id + '|' + nivel + '|' + forma, m = mapN(e);
+    const doc = await S.get('res_formas', key);
+    if (doc && doc.items && doc.items.every(n => m[n])) return doc.items;
+    let ids;
+    if (forma === 'A') ids = formasBanco(e, nivel).A;
+    else { const dA = await S.get('res_formas', e.id + '|' + nivel + '|A'); ids = dA && dA.items ? armarB(e, nivel, dA.items) : formasBanco(e, nivel).B; }
+    if (congelar) await S.put('res_formas', { id: key, examId: e.id, nivel, forma, items: ids, creado: now(), banco: e.items.length });
+    return ids;
   }
-  function catalog() { return Object.values(BANK).map(e => ({ id: e.id, nombre: e.nombre, corto: e.corto || e.nombre, descripcion: e.descripcion, reactivos: formaIds(e, 'A').length, banco: e.items.length, minimo: e.minimo, diasReintento: e.diasReintento })); }
-  function summary(a) { return { id: a.id, examId: a.examId, examen: exam(a.examId).nombre, corto: exam(a.examId).corto || exam(a.examId).nombre, num: a.num, forma: formaOf(a), estado: a.estado, inicio: a.inicio, emitido: a.emitido || null, calificacion: a.estado === 'emitido' ? a.reporte.calificacion : null, estatus: a.estado === 'emitido' ? a.reporte.estatus : null, siguiente: a.siguiente || null, revision: !!a.revision }; }
+  /* Reactivos que corresponden a un residente en una forma: versión corta (MIP), nivel elegido o examen mixto. */
+  async function seleccion(e, r, forma, congelar) {
+    const m = mapN(e);
+    if (!e.simulacro && cortoDe(r)) return { ids: formaIds(e, forma).filter(n => m[n] && m[n].l === 1), nivel: 'bajo', corto: true, solicitado: 'bajo' };
+    const pedido = e.simulacro ? 'mixto' : nivelDe(r);
+    if (pedido !== 'mixto' && soporta(e, pedido)) return { ids: await idsNivel(e, pedido, forma, congelar), nivel: pedido, corto: false, solicitado: pedido };
+    return { ids: formaIds(e, forma), nivel: 'mixto', corto: false, solicitado: pedido };
+  }
+  const versionDe = a => a.corto || (a.soloBajo && !a.nivel) ? 'Bajo · versión corta (MIP)' : a.nivel && a.nivel !== 'mixto' ? 'Nivel ' + NIVELES[a.nivel].toLowerCase() : 'Mixto';
+  const nivelesDe = e => Object.fromEntries(Object.keys(PERFIL).map(k => [k, soporta(e, k)]));
+  function catalog() {
+    return Object.values(BANK).map(e => ({ id: e.id, nombre: e.nombre, corto: e.corto || e.nombre, descripcion: e.descripcion, cat: e.cat || 'neo', catNombre: CATS[e.cat || 'neo'], simulacro: !!e.simulacro,
+      reactivos: TOTAL, banco: activos(e).length, minimo: e.minimo, diasReintento: e.diasReintento, niveles: nivelesDe(e), fuentes: (e.biblio || []).length }));
+  }
+  function summary(a) { return { id: a.id, examId: a.examId, examen: exam(a.examId).nombre, corto: exam(a.examId).corto || exam(a.examId).nombre, num: a.num, forma: formaOf(a), nivel: a.nivel || (a.soloBajo ? 'bajo' : 'mixto'), version: versionDe(a), estado: a.estado, inicio: a.inicio, emitido: a.emitido || null, calificacion: a.estado === 'emitido' ? a.reporte.calificacion : null, estatus: a.estado === 'emitido' ? a.reporte.estatus : null, siguiente: a.siguiente || null, revision: !!a.revision }; }
   function statusFor(r, ats, examId) {
     const e = exam(examId), mine = ats.filter(a => a.examId === examId);
     const curso = mine.find(a => a.estado === 'en_curso');
@@ -93,6 +213,15 @@ export function createResidentes(ctx) {
       puedeIniciar: !curso && (disponible <= now() || antes), disponibleDesde: !curso && disponible > now() && !antes ? disponible : null,
       intentos: mine.filter(a => a.estado === 'emitido').length, proximaForma: curso ? formaOf(curso) : nextForma(ats, examId), ultima: last ? { id: last.id, calificacion: last.reporte.calificacion, emitido: last.emitido } : null };
   }
+  /* Nivel que aplicará en el siguiente intento de un módulo (con aviso si el banco aún no permite el nivel elegido). */
+  function nivelAplicado(e, r) {
+    if (e.simulacro) return { nivel: 'mixto', texto: 'Mezcla del examen real', nota: '' };
+    if (cortoDe(r)) return { nivel: 'bajo', texto: 'Bajo · versión corta (MIP)', nota: '' };
+    const p = nivelDe(r);
+    if (p === 'mixto') return { nivel: 'mixto', texto: 'Mixto', nota: '' };
+    if (soporta(e, p)) return { nivel: p, texto: 'Nivel ' + NIVELES[p].toLowerCase(), nota: '' };
+    return { nivel: 'mixto', texto: 'Mixto', nota: 'El nivel ' + NIVELES[p].toLowerCase() + ' se activará en este módulo cuando su banco llegue a 250 reactivos; mientras tanto se aplica el examen mixto.' };
+  }
   function shuffled(seedHex) {
     let a = parseInt(seedHex, 16) >>> 0;
     const r = () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ t >>> 15, t | 1); t ^= t + Math.imul(t ^ t >>> 7, t | 61); return ((t ^ t >>> 14) >>> 0) / 4294967296; };
@@ -101,10 +230,11 @@ export function createResidentes(ctx) {
   /* Reactivos del intento en el orden de su forma. Los intentos anteriores a las formas no tienen items: se reconstruyen con las claves de su orden. */
   const itemsOf = a => {
     const e = exam(a.examId);
-    if (a.items) { const byN = {}; e.items.forEach(q => { byN[q.n] = q; }); return a.items.map(n => byN[n]).filter(Boolean); }
+    if (a.items) { const byN = mapN(e); return a.items.map(n => byN[n]).filter(Boolean); }
     return e.items.filter(q => a.orden && a.orden[q.n]);
   };
-  const nBajo = e => formaItems(e, 'A', true).length;
+  const nBajo = e => formaIds(e, 'A').filter(n => mapN(e)[n] && mapN(e)[n].l === 1).length;
+  const fuentesDe = (e, q) => (q.r || []).map(i => (e.biblio || [])[i - 1]).filter(Boolean).map(b => b.ref);
   function questionsFor(a) {
     return itemsOf(a).map((q, i) => ({ n: q.n, p: i + 1, l: q.l, t: q.tt, c: q.c ? 1 : 0, en: q.en ? 1 : 0, f: q.f || null, s: q.s, o: a.orden[q.n].map(i => q.o[i]) }));
   }
@@ -114,13 +244,13 @@ export function createResidentes(ctx) {
     return o;
   }
 
-  /* ---------- revisión reactivo por reactivo (respuesta elegida, correcta y explicación) ---------- */
+  /* ---------- revisión reactivo por reactivo (respuesta elegida, correcta, explicación y fuente) ---------- */
   function reviewOf(a) {
-    const resp = a.respuestas || {};
+    const e = exam(a.examId), resp = a.respuestas || {};
     return itemsOf(a).map((q, pos) => {
       const ord = a.orden[q.n], d = resp[q.n], ops = ord.map(i => q.o[i]), clave = ord.indexOf(0);
       const elegida = d == null ? null : d, bien = elegida != null && ord[elegida] === 0;
-      return { n: q.n, p: pos + 1, l: q.l, t: q.tt, c: q.c ? 1 : 0, en: q.en ? 1 : 0, f: q.f || null, s: q.s, o: ops, elegida, correcta: clave, bien, explicacion: q.e || '' };
+      return { n: q.n, p: pos + 1, l: q.l, t: q.tt, c: q.c ? 1 : 0, en: q.en ? 1 : 0, f: q.f || null, s: q.s, o: ops, elegida, correcta: clave, bien, explicacion: q.e || '', fuentes: fuentesDe(e, q) };
     });
   }
 
@@ -170,9 +300,65 @@ export function createResidentes(ctx) {
     const lecturas = base.map(x => ({ tema: x.tema, pct: x.pct, lecturas: (e.temas[x.tema] || {}).lecturas || [] }));
     const siguiente = now() + e.diasReintento * DIA;
 
-    return { examen: e.nombre, version: a.soloBajo || (!a.forma && a.items) ? 'Complejidad baja' : 'Completo', forma: formaOf(a), calificacion: cal, aciertos: ok, total, minimo: e.minimo, estatus, blancos,
+    return { examen: e.nombre, version: versionDe(a), nivel: a.nivel || 'mixto', forma: formaOf(a), calificacion: cal, aciertos: ok, total, minimo: e.minimo, estatus, blancos,
       porTema, porNivel, estudios: est.total ? { ok: est.ok, total: est.total, pct: pe } : null, estudiosLabel: e.estudios || 'Interpretación de estudios', ingles: eng.total ? { ok: eng.ok, total: eng.total, pct: pctOf(eng) } : null,
       fortalezas, oportunidades, consolidar, observaciones: obs, lecturas, siguiente, diasReintento: e.diasReintento };
+  }
+
+  /* ---------- PDF y correo ---------- */
+  const b64 = bytes => Buffer.from(bytes).toString('base64');
+  function pdfDe(parts) { if (!ctx.pdf) throw uerr('El generador de PDF no está disponible.'); return ctx.pdf.build(parts.length === 1 ? parts[0] : { parts, footer: parts[0].footer }); }
+  const correoOk = () => !!(ctx.mail && ctx.mail.configured && ctx.mail.configured());
+  function correos(s) {
+    const L = N(s).split(/[\s,;]+/).filter(Boolean);
+    if (!L.length) throw uerr('Escriba al menos un correo.');
+    L.forEach(x => { if (!/^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/.test(x)) throw uerr('Correo inválido: ' + x); });
+    if (L.length > 30) throw uerr('Máximo 30 destinatarios por envío.');
+    return [...new Set(L.map(x => x.toLowerCase()))];
+  }
+  async function enviar(para, asunto, texto, pdf, nombre) {
+    if (!correoOk()) throw uerr('El correo del sistema no está configurado; descargue el PDF y compártalo por WhatsApp o desde su correo.');
+    const out = [];
+    for (const to of para) { const r = await ctx.mail.send({ to, subject: asunto, text: texto, pdf, pdfName: nombre }); out.push({ para: to, ok: !!r.ok, detalle: r.detalle || '' }); }
+    return out;
+  }
+
+  /* ---------- bibliografía ---------- */
+  function biblioDe(e) {
+    return { id: e.id, nombre: e.nombre, descripcion: e.descripcion, biblio: (e.biblio || []).map((b, i) => ({ n: i + 1, ref: b.ref })),
+      temas: Object.keys(e.temas).map(t => ({ tema: t, lecturas: (e.temas[t] || {}).lecturas || [] })) };
+  }
+  function biblioPdf(ids, para) {
+    const exs = ids.map(exam), f = fecha(now(), true);
+    const pdf = pdfDe(exs.map(e => biblioPart(e, { fecha: f, para })));
+    const nombre = 'Bibliografia ' + (exs.length === 1 ? (exs[0].corto || exs[0].id) : exs.length + ' modulos') + '.pdf';
+    return { pdf, nombre: nombre.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^\w .-]/g, '') };
+  }
+  const idsExamenes = p => { const ids = Array.isArray(p.examIds) && p.examIds.length ? p.examIds.map(N) : Object.keys(BANK); ids.forEach(exam); return [...new Set(ids)]; };
+
+  /* ---------- configuración de actas ---------- */
+  const SEDE_DEF = 'Hospital Pediátrico de Sinaloa';
+  function siglasDe(nombre) {
+    const st = new Set(['de', 'del', 'la', 'las', 'el', 'los', 'y', 'e', 'en', 'para', 'dr', 'dra']);
+    const s = normName(nombre).split(' ').filter(w => w && !st.has(w)).map(w => /^\d+$/.test(w) ? w : w[0]).join('').toUpperCase();
+    return (s || 'HOSP').slice(0, 8);
+  }
+  async function actaCfg() {
+    const st = (await S.get('settings', 'main')) || {}, inst = st.institucion || {}, neo = (st.especialidades || {}).neonatologia || {};
+    const c = (await S.get('res_cfg', 'actas')) || {};
+    const sede = Object.assign({ nombre: SEDE_DEF, siglas: 'HPS', ciudad: 'Culiacán, Sinaloa', jefeEnsenanza: inst.jefeEnsenanza || '', cargoEnsenanza: 'Jefe(a) de Enseñanza e Investigación', email: inst.jefeEnsenanzaEmail || '' }, c.sede || {});
+    const titular = Object.assign({ nombre: neo.titular || '', cargo: 'Titular de la especialidad en Neonatología' }, c.titular || {});
+    const jefe = Object.assign({ nombre: neo.jefe || '', cargo: 'Jefe(a) del Servicio de Neonatología' }, c.jefe || {});
+    const nombres = [...new Set((await S.list('res_residents')).map(r => N(r.hospital)).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'es'));
+    const hospitales = nombres.map(h => Object.assign({ nombre: h, siglas: siglasDe(h), jefeEnsenanza: '', cargoEnsenanza: 'Jefe(a) de Enseñanza e Investigación', email: '' }, (c.hospitales || {})[h] || {}, { nombre: h }));
+    return { sede, titular, jefe, hospitales, ccp: c.ccp != null ? c.ccp : 'Archivo del Servicio de Neonatología' };
+  }
+  const limpio = (o, campos, max) => Object.fromEntries(campos.map(k => [k, N((o || {})[k]).replace(/\s+/g, ' ').slice(0, max || 160)]));
+  async function folioActa(siglas) {
+    const y = new Date(now()).getFullYear(), id = 'acta|' + siglas + '|' + y;
+    const c = (await S.get('res_counters', id)) || { id, n: 0 };
+    c.n++; await S.put('res_counters', c);
+    return 'ACTA-RES-' + siglas + '-' + y + '-' + String(c.n).padStart(4, '0');
   }
 
   /* ---------- acciones ---------- */
@@ -203,8 +389,13 @@ export function createResidentes(ctx) {
 
   A.me = async (p, t) => {
     const r = await resident(t), ats = await attemptsOf(r.id);
-    return { residente: pubRes(r), examenes: catalog().map(e => { const st = statusFor(r, ats, e.id); return Object.assign(e, { estado: st, reactivos: st.enCurso ? itemsOf(ats.find(a => a.id === st.enCurso.id)).length : formaItems(exam(e.id), st.proximaForma, r.soloBajo).length }, r.soloBajo ? { version: 'Complejidad baja' } : {}); }),
-      historial: ats.filter(a => a.estado === 'emitido').sort((x, y) => y.emitido - x.emitido).map(summary) };
+    const examenes = catalog().map(e => {
+      const ex = exam(e.id), st = statusFor(r, ats, e.id), na = nivelAplicado(ex, r);
+      const curso = st.enCurso ? ats.find(a => a.id === st.enCurso.id) : null;
+      const n = curso ? itemsOf(curso).length : na.nivel === 'bajo' && cortoDe(r) && !ex.simulacro ? formaIds(ex, st.proximaForma).filter(k => mapN(ex)[k] && mapN(ex)[k].l === 1).length : TOTAL;
+      return Object.assign(e, { estado: st, reactivos: n, version: curso ? versionDe(curso) : na.texto });
+    });
+    return { residente: pubRes(r), examenes, historial: ats.filter(a => a.estado === 'emitido').sort((x, y) => y.emitido - x.emitido).map(summary) };
   };
 
   A.start = async (p, t) => {
@@ -212,14 +403,14 @@ export function createResidentes(ctx) {
     const st = statusFor(r, ats, examId);
     let a = st.enCurso ? await S.get('res_attempts', st.enCurso.id) : null;
     if (!a) {
-      if (!st.puedeIniciar) throw uerr('Podrá presentar de nuevo el examen a partir del ' + new Date(st.disponibleDesde).toLocaleDateString('es-MX', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'America/Mazatlan' }) + '.');
-      const forma = nextForma(ats, examId), sel = formaItems(e, forma, r.soloBajo);
-      const orden = {}; sel.forEach(q => { orden[q.n] = shuffled(ctx.rand(4)); });
-      a = { id: 'ra_' + ctx.rand(8), residentId: r.id, examId, forma, soloBajo: !!r.soloBajo, items: sel.map(q => q.n), num: ats.filter(x => x.examId === examId).length + 1, estado: 'en_curso', inicio: now(), orden, respuestas: {} };
+      if (!st.puedeIniciar) throw uerr('Podrá presentar de nuevo el examen a partir del ' + fecha(st.disponibleDesde, true) + '.');
+      const forma = nextForma(ats, examId), sel = await seleccion(e, r, forma, true), m = mapN(e);
+      const orden = {}; sel.ids.forEach(n => { orden[n] = shuffled(ctx.rand(4)); });
+      a = { id: 'ra_' + ctx.rand(8), residentId: r.id, examId, forma, nivel: sel.nivel, nivelSolicitado: sel.solicitado, corto: sel.corto, soloBajo: sel.corto, items: sel.ids.filter(n => m[n]), num: ats.filter(x => x.examId === examId).length + 1, estado: 'en_curso', inicio: now(), orden, respuestas: {} };
       await S.put('res_attempts', a);
       if ((r.permitirAntes || {})[examId]) { delete r.permitirAntes[examId]; await S.put('res_residents', r); }
     }
-    return { intento: { id: a.id, num: a.num, inicio: a.inicio, examen: e.nombre, minimo: e.minimo, forma: formaOf(a), version: a.soloBajo || (!a.forma && a.items) ? 'Complejidad baja' : 'Completo' }, preguntas: questionsFor(a), respuestas: a.respuestas };
+    return { intento: { id: a.id, num: a.num, inicio: a.inicio, examen: e.nombre, minimo: e.minimo, forma: formaOf(a), nivel: a.nivel || 'mixto', version: versionDe(a) }, preguntas: questionsFor(a), respuestas: a.respuestas };
   };
 
   async function ownOpen(r, id) {
@@ -255,6 +446,14 @@ export function createResidentes(ctx) {
     if (!a.revision) throw uerr('La revisión de este examen aún no ha sido autorizada por el coordinador.', 'FORBIDDEN');
     return { intento: summary(a), reporte: a.reporte, reactivos: reviewOf(a) };
   };
+  /* Bibliografía del módulo para el residente (no revela reactivos ni respuestas). */
+  A.biblio = async (p, t) => {
+    await resident(t);
+    const e = exam(N(p.examId));
+    const out = { bibliografia: biblioDe(e) };
+    if (p.pdf && ctx.pdf) { const b = biblioPdf([e.id]); out.pdf = b64(b.pdf); out.nombre = b.nombre; }
+    return out;
+  };
 
   /* ----- personal ----- */
   A['adm.list'] = async (p, t) => {
@@ -262,18 +461,32 @@ export function createResidentes(ctx) {
     const ats = await S.list('res_attempts');
     const rows = (await S.list('res_residents')).sort((x, y) => x.nombre.localeCompare(y.nombre, 'es')).map(r => {
       const mine = ats.filter(a => a.residentId === r.id);
-      return Object.assign(pubRes(r), { estados: catalog().map(e => statusFor(r, mine, e.id)), intentos: mine.filter(a => a.estado === 'emitido').sort((x, y) => y.emitido - x.emitido).map(a => Object.assign(summary(a), { duracionMin: a.duracionMin || null })) });
+      return Object.assign(pubRes(r), { estados: catalog().map(e => Object.assign(statusFor(r, mine, e.id), { nivelAplicado: nivelAplicado(exam(e.id), r).texto })), intentos: mine.filter(a => a.estado === 'emitido').sort((x, y) => y.emitido - x.emitido).map(a => Object.assign(summary(a), { duracionMin: a.duracionMin || null })) });
     });
-    return { residentes: rows, examenes: catalog(), reactivosBajo: Object.fromEntries(Object.values(BANK).map(e => [e.id, nBajo(e)])), puedeBorrar: u.rol === 'admin', soloLectura: !puedeAdministrar(u), yo: { nombre: (u.nombre + ' ' + (u.apellidos || '')).trim(), rol: u.rol } };
+    return { residentes: rows, examenes: catalog(), niveles: NIVELES, reactivosBajo: Object.fromEntries(Object.values(BANK).map(e => [e.id, nBajo(e)])), correo: correoOk(), puedeBorrar: u.rol === 'admin', soloLectura: !puedeAdministrar(u), yo: { nombre: (u.nombre + ' ' + (u.apellidos || '')).trim(), rol: u.rol } };
   };
+  /* Nivel y versión corta: la versión corta (menos de 100 reactivos) solo se permite a MIP. */
+  function aplicarNivel(r, p) {
+    if (p.nivel != null) { const nv = N(p.nivel); if (!NIVELES[nv]) throw uerr('Nivel no válido.'); r.nivel = nv; }
+    if (p.corto != null || p.soloBajo != null) {
+      const c = !!(p.corto != null ? p.corto : p.soloBajo);
+      if (c && !esMIP(r)) {
+        if (p.corto != null) throw uerr('La versión corta (menos de 100 reactivos) solo aplica a MIP; para los demás grados elija el nivel bajo.');
+        r.nivel = 'bajo'; r.soloBajo = false;
+      } else { r.soloBajo = c; if (c) r.nivel = 'bajo'; }
+    }
+    if (r.soloBajo && !esMIP(r)) { r.soloBajo = false; if (!NIVELES[r.nivel]) r.nivel = 'bajo'; }
+    if (!NIVELES[r.nivel]) r.nivel = 'mixto';
+  }
   A['adm.create'] = async (p, t) => {
     const u = await staffWrite(t), nombre = N(p.nombre).replace(/\s+/g, ' '), nn = normName(nombre);
     if (nn.split(' ').length < 2) throw uerr('Escriba nombre y apellidos del residente.');
     if ((await S.list('res_residents')).some(x => x.nombreNorm === nn)) throw uerr('Ya existe un residente con ese nombre.');
     const code = newCode(), salt = ctx.rand(12);
-    const r = { id: 'rr_' + ctx.rand(8), nombre, nombreNorm: nn, grado: N(p.grado).slice(0, 30), hospital: N(p.hospital).replace(/\s+/g, ' ').slice(0, 120), soloBajo: !!p.soloBajo, activo: true, creado: now(), salt, hash: hashCode(code, salt), fallos: 0, permitirAntes: {}, alta: u.usuario };
+    const r = { id: 'rr_' + ctx.rand(8), nombre, nombreNorm: nn, grado: N(p.grado).slice(0, 30), hospital: N(p.hospital).replace(/\s+/g, ' ').slice(0, 120), nivel: 'mixto', soloBajo: false, activo: true, creado: now(), salt, hash: hashCode(code, salt), fallos: 0, permitirAntes: {}, alta: u.usuario };
+    aplicarNivel(r, p);
     await S.put('res_residents', r);
-    await audit({ tipo: 'residente_alta', residente: nombre, usuario: u.usuario });
+    await audit({ tipo: 'residente_alta', residente: nombre, nivel: nivelTxt(r), usuario: u.usuario });
     return { residente: pubRes(r), codigo: code };
   };
   async function getRes(id) { const r = await S.get('res_residents', N(id)); if (!r) throw uerr('Residente no encontrado.'); return r; }
@@ -293,11 +506,25 @@ export function createResidentes(ctx) {
     }
     if (p.grado != null) r.grado = N(p.grado).slice(0, 30);
     if (p.hospital != null) r.hospital = N(p.hospital).replace(/\s+/g, ' ').slice(0, 120);
-    if (p.soloBajo != null) r.soloBajo = !!p.soloBajo;
+    const cambiaNivel = p.nivel != null || p.corto != null || p.soloBajo != null;
+    aplicarNivel(r, p);
     if (p.permitirAntes) { exam(p.permitirAntes); r.permitirAntes = Object.assign(r.permitirAntes || {}, { [p.permitirAntes]: now() }); }
     await S.put('res_residents', r);
-    await audit({ tipo: p.soloBajo != null ? 'residente_actualizado' : p.permitirAntes ? 'residente_reintento' : p.activo === false ? 'residente_suspendido' : 'residente_actualizado', residente: r.nombre, usuario: u.usuario });
+    await audit({ tipo: cambiaNivel ? 'residente_nivel' : p.permitirAntes ? 'residente_reintento' : p.activo === false ? 'residente_suspendido' : 'residente_actualizado', residente: r.nombre, nivel: cambiaNivel ? nivelTxt(r) : undefined, usuario: u.usuario });
     return { residente: pubRes(r) };
+  };
+  /* Asigna el mismo nivel a todos los residentes activos de un grado. */
+  A['adm.nivelGrado'] = async (p, t) => {
+    const u = await staffWrite(t), grado = N(p.grado);
+    if (!grado) throw uerr('Elija el grado.');
+    let n = 0;
+    for (const r of await S.list('res_residents')) {
+      if (r.activo === false || r.grado !== grado) continue;
+      aplicarNivel(r, { nivel: p.nivel, corto: grupoDe(grado) === 'MIP' ? !!p.corto : false });
+      await S.put('res_residents', r); n++;
+    }
+    await audit({ tipo: 'residentes_nivel_grado', grado, nivel: N(p.nivel), corto: !!p.corto, residentes: n, usuario: u.usuario });
+    return { actualizados: n };
   };
   A['adm.delete'] = async (p, t) => {
     const u = await staffWrite(t);
@@ -327,17 +554,24 @@ export function createResidentes(ctx) {
     await audit({ tipo: a.revision ? 'residente_revision_autorizada' : 'residente_revision_retirada', residente: r ? r.nombre : a.residentId, intento: a.id, usuario: u.usuario });
     return { intento: summary(a) };
   };
-  /* Banco de reactivos para el personal: enunciado, opciones (orden fijo), respuesta correcta y explicación. */
+  /* Banco de reactivos para el personal: enunciado, opciones (orden fijo), respuesta correcta, explicación, fuente y formas en que aparece. */
   A['adm.bank'] = async (p, t) => {
     await staff(t);
     const e = exam(N(p.examId) || 'cardio');
     const fA = new Set(formaIds(e, 'A')), fB = new Set(formaIds(e, 'B'));
+    const niveles = [];
+    for (const nv of Object.keys(PERFIL)) {
+      const fb = formasBanco(e, nv), dA = await S.get('res_formas', e.id + '|' + nv + '|A'), dB = await S.get('res_formas', e.id + '|' + nv + '|B');
+      const idsA = dA ? dA.items : fb.A, idsB = dB ? dB.items : (dA ? armarB(e, nv, dA.items) : fb.B), ev = evaluarFormas(e, nv, idsA, idsB);
+      niveles.push({ nivel: nv, nombre: NIVELES[nv], activo: !e.simulacro && fb.ev.ok, objetivo: ev.objetivo, A: ev.A, B: ev.B, distintos: ev.distintos, congeladaA: !!dA, congeladaB: !!dB, idsA, idsB });
+    }
     const reactivos = e.items.map(q => {
       const ord = shuffled((((q.n * 2654435761) ^ e.id.length * 97) >>> 0).toString(16));
       const formas = (fA.has(q.n) ? 'A' : '') + (fB.has(q.n) ? 'B' : '');
-      return { n: q.n, formas, par: q.par || null, l: q.l, t: q.t, tt: q.tt, c: q.c ? 1 : 0, en: q.en ? 1 : 0, f: q.f || null, s: q.s, o: ord.map(i => q.o[i]), correcta: ord.indexOf(0), explicacion: q.e || '' };
+      return { n: q.n, formas, par: q.par || null, l: q.l, t: q.t, tt: q.tt, c: q.c ? 1 : 0, en: q.en ? 1 : 0, f: q.f || null, s: q.s, o: ord.map(i => q.o[i]), correcta: ord.indexOf(0), explicacion: q.e || '', fuentes: fuentesDe(e, q), retirado: !!q.retirado };
     });
-    return { examen: { id: e.id, nombre: e.nombre, temas: Object.keys(e.temas), formaA: fA.size, formaB: fB.size, comunes: [...fA].filter(n => fB.has(n)).length }, reactivos, examenes: catalog() };
+    const porNivel = [0, 0, 0, 0, 0]; activos(e).forEach(q => porNivel[q.l]++);
+    return { examen: { id: e.id, nombre: e.nombre, simulacro: !!e.simulacro, temas: Object.keys(e.temas), formaA: fA.size, formaB: fB.size, comunes: [...fA].filter(n => fB.has(n)).length, banco: activos(e).length, porNivel: porNivel.slice(1) }, niveles, reactivos, examenes: catalog() };
   };
   A['adm.report'] = async (p, t) => {
     await staff(t);
@@ -359,7 +593,7 @@ export function createResidentes(ctx) {
         const m = mine.filter(a => a.examId === e.id);
         if (!m.length) return;
         const ult = m[m.length - 1];
-        mod[e.id] = { intentos: m.length, primera: m[0].reporte.calificacion, ultima: ult.reporte.calificacion, ultimaId: ult.id, fecha: ult.emitido, aprobado: ult.reporte.calificacion >= e.minimo, version: ult.reporte && ult.reporte.version || '' };
+        mod[e.id] = { intentos: m.length, primera: m[0].reporte.calificacion, ultima: ult.reporte.calificacion, mejor: Math.max(...m.map(a => a.reporte.calificacion)), ultimaId: ult.id, fecha: ult.emitido, aprobado: ult.reporte.calificacion >= e.minimo, version: versionDe(ult), nivel: ult.nivel || (ult.soloBajo ? 'bajo' : 'mixto') };
       });
       const cals = Object.values(mod).map(x => x.ultima);
       return Object.assign(pubRes(r), { modulos: mod, presentados: cals.length, aprobados: Object.values(mod).filter(x => x.aprobado).length,
@@ -368,6 +602,109 @@ export function createResidentes(ctx) {
     const grupos = ORDEN.map(g => ({ grupo: g, residentes: rows.filter(r => r.grupo === g) })).filter(g => g.residentes.length);
     await audit({ tipo: 'residentes_hoja_calificaciones', usuario: u.usuario });
     return { examenes: exs, grupos, generado: now(), yo: { nombre: (u.nombre + ' ' + (u.apellidos || '')).trim(), rol: u.rol } };
+  };
+
+  /* ----- bibliografía (personal) ----- */
+  A['adm.biblio'] = async (p, t) => {
+    await staff(t);
+    const ids = idsExamenes(p), out = { modulos: ids.map(id => biblioDe(exam(id))), correo: correoOk() };
+    if (p.pdf) { const b = biblioPdf(ids); out.pdf = b64(b.pdf); out.nombre = b.nombre; }
+    return out;
+  };
+  A['adm.biblioSend'] = async (p, t) => {
+    const u = await staffWrite(t), ids = idsExamenes(p), para = correos(p.para), b = biblioPdf(ids);
+    const nombres = ids.map(id => exam(id).nombre).join(', ');
+    const texto = (N(p.mensaje) ? N(p.mensaje).slice(0, 1500) + '\n\n' : '') + 'Le compartimos la bibliografía completa de la que se elaboraron los reactivos de: ' + nombres + '.\nEl PDF adjunto incluye todas las fuentes y las lecturas recomendadas por tema.\n\nServicio de Neonatología · Exámenes para residentes';
+    const res = await enviar(para, 'Bibliografía · ' + (ids.length === 1 ? exam(ids[0]).nombre : 'exámenes para residentes'), texto, b.pdf, b.nombre);
+    await audit({ tipo: 'residentes_bibliografia_enviada', modulos: ids, para, usuario: u.usuario });
+    return { enviados: res };
+  };
+
+  /* ----- actas por hospital ----- */
+  A['adm.actaCfg'] = async (p, t) => {
+    await staff(t);
+    const cfg = await actaCfg(), reg = (await S.list('res_actas')).sort((a, b) => b.fecha - a.fecha).slice(0, 40);
+    return { cfg, actas: reg, examenes: catalog(), correo: correoOk() };
+  };
+  A['adm.actaCfgSave'] = async (p, t) => {
+    const u = await staffWrite(t), c = (await S.get('res_cfg', 'actas')) || { id: 'actas' };
+    c.id = 'actas';
+    if (p.sede) { c.sede = limpio(p.sede, ['nombre', 'siglas', 'ciudad', 'jefeEnsenanza', 'cargoEnsenanza', 'email']); c.sede.siglas = N(c.sede.siglas).toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 8) || 'HPS'; }
+    if (p.titular) c.titular = limpio(p.titular, ['nombre', 'cargo']);
+    if (p.jefe) c.jefe = limpio(p.jefe, ['nombre', 'cargo']);
+    if (p.hospital && N(p.hospital.nombre)) {
+      const h = limpio(p.hospital, ['nombre', 'siglas', 'jefeEnsenanza', 'cargoEnsenanza', 'email']);
+      h.siglas = N(h.siglas).toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 8) || siglasDe(h.nombre);
+      c.hospitales = c.hospitales || {}; c.hospitales[h.nombre] = h;
+    }
+    if (p.ccp != null) c.ccp = N(p.ccp).slice(0, 300);
+    await S.put('res_cfg', c);
+    await audit({ tipo: 'residentes_actas_configuracion', usuario: u.usuario });
+    return { cfg: await actaCfg() };
+  };
+  /* Genera el acta de un hospital (o de todos, una por hospital en el mismo PDF). Cada acta recibe folio y huella. */
+  A['adm.acta'] = async (p, t) => {
+    const u = await staffWrite(t), cfg = await actaCfg();
+    if (p.enviar && p.hospital === '*') throw uerr('Para enviar por correo genere el acta de un hospital a la vez: cada jefe de enseñanza recibe solo la de su hospital.');
+    const ids = idsExamenes({ examIds: p.modulos }), crit = ['ultima', 'primera', 'mejor'].includes(p.calif) ? p.calif : 'ultima';
+    const desde = p.desde ? Date.parse(p.desde + 'T00:00:00-07:00') : 0, hasta = p.hasta ? Date.parse(p.hasta + 'T23:59:59-07:00') : Infinity;
+    if (Number.isNaN(desde) || Number.isNaN(hasta) || desde > hasta) throw uerr('Revise las fechas del periodo.');
+    const residentes = (await S.list('res_residents')), ats = (await S.list('res_attempts')).filter(a => a.estado === 'emitido' && a.emitido >= desde && a.emitido <= hasta && ids.includes(a.examId));
+    const destinos = p.hospital === '*' ? [{ nombre: '' }].concat(cfg.hospitales) : [N(p.hospital) ? cfg.hospitales.find(h => h.nombre === N(p.hospital)) : { nombre: '' }];
+    if (destinos.some(h => !h)) throw uerr('Hospital no encontrado.');
+    const periodo = p.desde || p.hasta ? 'Periodo ' + (p.desde ? fecha(desde) : 'inicio') + ' a ' + (p.hasta ? fecha(hasta) : fecha(now())) : 'Todos los exámenes registrados al ' + fecha(now());
+    const CRIT = { ultima: 'Se reporta la calificación del último intento de cada módulo en el periodo.', primera: 'Se reporta la calificación del primer intento de cada módulo en el periodo.', mejor: 'Se reporta la mejor calificación de cada módulo en el periodo.' };
+    const parts = [], emitidas = [];
+    for (const h of destinos) {
+      const sede = !h.nombre, hosp = sede ? cfg.sede.nombre : h.nombre;
+      const rs = residentes.filter(r => (sede ? !N(r.hospital) : N(r.hospital) === h.nombre) && (p.incluirSuspendidos || r.activo !== false)).sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'));
+      const resumen = [], detalle = []; let k = 0, aprob = 0, pres = 0; const proms = [];
+      rs.forEach(r => {
+        const mods = [];
+        ids.forEach(id => {
+          const m = ats.filter(a => a.residentId === r.id && a.examId === id).sort((x, y) => x.emitido - y.emitido);
+          if (!m.length) return;
+          const a = crit === 'primera' ? m[0] : crit === 'mejor' ? m.reduce((b, x) => x.reporte.calificacion > b.reporte.calificacion ? x : b) : m[m.length - 1];
+          mods.push({ e: exam(id), a, n: m.length });
+        });
+        if (!mods.length && !p.incluirSinResultados) return;
+        k++;
+        const cals = mods.map(x => x.a.reporte.calificacion), ap = mods.filter(x => x.a.reporte.calificacion >= x.e.minimo).length;
+        const prom = cals.length ? Math.round(cals.reduce((s, x) => s + x, 0) / cals.length * 10) / 10 : null;
+        if (prom != null) proms.push(prom);
+        aprob += ap; pres += mods.length;
+        resumen.push([String(k), r.nombre, r.grado || '—', String(mods.length), mods.length ? ap + ' de ' + mods.length : '—', prom == null ? '—' : String(prom)]);
+        mods.forEach(x => detalle.push([String(k), r.nombre, x.e.nombre, versionDe(x.a).replace(/^Nivel /, '').replace(' · versión corta (MIP)', ' (corto)'), String(x.n), fecha(x.a.emitido), String(x.a.reporte.calificacion), x.a.reporte.calificacion >= x.e.minimo ? 'Aprobado' : 'No aprobado']));
+      });
+      const dest = sede ? { nombre: N(p.destinatario && p.hospital !== '*' ? p.destinatario.nombre : '') || cfg.sede.jefeEnsenanza, cargo: N(p.destinatario && p.hospital !== '*' ? p.destinatario.cargo : '') || cfg.sede.cargoEnsenanza, hospital: hosp, email: cfg.sede.email }
+        : { nombre: N(p.destinatario && p.hospital !== '*' ? p.destinatario.nombre : '') || h.jefeEnsenanza, cargo: N(p.destinatario && p.hospital !== '*' ? p.destinatario.cargo : '') || h.cargoEnsenanza, hospital: hosp, email: h.email };
+      if (p.hospital === '*' && !resumen.length) continue;
+      const siglas = sede ? cfg.sede.siglas : h.siglas, folio = await folioActa(siglas);
+      const modsTxt = ids.length === Object.keys(BANK).length ? 'todos los módulos' : ids.map(id => exam(id).nombre).join(', ');
+      const cuerpo = 'Por medio de la presente le informamos las calificaciones obtenidas por ' + (sede ? 'los residentes de este hospital' : 'los residentes de su institución durante su rotación') +
+        ' en los exámenes para residentes del Servicio de Neonatología del ' + cfg.sede.nombre + ' (' + modsTxt + '). ' + periodo + '. ' + CRIT[crit] +
+        ' Cada examen consta de 100 reactivos de opción múltiple' + (rs.some(r => cortoDe(r)) ? ' (los médicos internos de pregrado pueden presentar la versión corta de nivel bajo)' : '') + ' y se califica automáticamente al concluir.';
+      const sello = ctx.sha256(JSON.stringify({ folio, hosp, resumen, detalle, crit, periodo }));
+      const d = { sede: cfg.sede.nombre, ciudad: cfg.sede.ciudad, folio, fecha: fecha(now(), true), periodo, destinatario: dest, cuerpo, resumen, detalle, criterio: CRIT[crit] + ' Nivel: complejidad del examen presentado (mixto o predominio del nivel elegido).',
+        minimoTxt: [...new Set(ids.map(id => exam(id).minimo))].join(' / '), observaciones: N(p.observaciones).slice(0, 1500),
+        firmas: [{ nombre: N(p.titular && p.titular.nombre) || cfg.titular.nombre, cargo: N(p.titular && p.titular.cargo) || cfg.titular.cargo }, { nombre: N(p.jefe && p.jefe.nombre) || cfg.jefe.nombre, cargo: N(p.jefe && p.jefe.cargo) || cfg.jefe.cargo }],
+        ccp: N(cfg.ccp) ? [N(cfg.ccp)] : [], sello: sello.slice(0, 40) };
+      parts.push(actaPart(d));
+      if (p.anexoBiblio) ids.forEach(id => parts.push(Object.assign(biblioPart(exam(id), { fecha: d.fecha }), { headerLine: 'Anexo del acta ' + folio + ' · Bibliografía · ' + exam(id).nombre })));
+      const reg = { id: 'act_' + ctx.rand(8), folio, hospital: hosp, sede, destinatario: dest.nombre, email: dest.email || '', fecha: now(), usuario: u.usuario, modulos: ids, calif: crit, periodo, residentes: resumen.length, presentados: pres, aprobados: aprob, promedio: proms.length ? Math.round(proms.reduce((s, x) => s + x, 0) / proms.length * 10) / 10 : null, sello };
+      await S.put('res_actas', reg); emitidas.push(reg);
+    }
+    if (!parts.length) throw uerr('No hay calificaciones de residentes de otros hospitales en el periodo y módulos elegidos.');
+    const pdf = pdfDe(parts), nombre = ('Acta ' + (emitidas.length === 1 ? emitidas[0].folio : emitidas.length + ' hospitales ' + fecha(now()).replace(/\//g, '-')) + '.pdf');
+    await audit({ tipo: 'residentes_acta', folios: emitidas.map(x => x.folio), usuario: u.usuario });
+    const out = { actas: emitidas, pdf: b64(pdf), nombre };
+    if (p.enviar) {
+      const para = correos(p.para || emitidas.map(x => x.email).filter(Boolean).join(','));
+      out.enviados = await enviar(para, 'Acta de calificaciones de residentes · ' + emitidas.map(x => x.folio).join(', '),
+        'Le enviamos el acta de calificaciones de los residentes (' + emitidas.map(x => x.hospital).join(', ') + ').\nEl documento adjunto lleva folio y huella de verificación.\n\nServicio de Neonatología · ' + cfg.sede.nombre, pdf, nombre);
+      for (const x of emitidas) { x.enviadoA = para; x.enviado = now(); await S.put('res_actas', x); }
+    }
+    return out;
   };
 
   return {

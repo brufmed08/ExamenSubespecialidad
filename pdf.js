@@ -19,6 +19,11 @@ var PDFBuilder = (function () {
     return out;
   }
   function esc(s) { return String(s).replace(/\\/g, '\\\\').replace(/\(/g, '\\(').replace(/\)/g, '\\)'); }
+  /* Sustituye los caracteres que la codificación WinAnsi no tiene (≥, subíndices, letras griegas…) por equivalentes legibles. */
+  var PRE = { '≥': '>=', '≤': '<=', '≠': '!=', '≈': '~', '→': '->', '←': '<-', '↑': '^', '↓': 'v', '−': '-', '‐': '-', '‑': '-', '‒': '-', '⁻': '-', '⁺': '+',
+    '₀': '0', '₁': '1', '₂': '2', '₃': '3', '₄': '4', '₅': '5', '₆': '6', '₇': '7', '₈': '8', '₉': '9', '⁰': '0', '⁴': '4', '⁵': '5', '⁶': '6', '⁷': '7', '⁸': '8', '⁹': '9',
+    'α': 'alfa', 'β': 'beta', 'γ': 'gamma', 'δ': 'delta', 'Δ': 'delta', 'κ': 'kappa', 'λ': 'lambda', 'σ': 'sigma', ' ': ' ', ' ': ' ', ' ': ' ', '​': '' };
+  function pre(s) { return String(s == null ? '' : s).replace(/[≥≤≠≈→←↑↓−‐‑‒⁻⁺₀-₉⁰⁴-⁹αβγδΔκλσ   ​]/g, function (c) { return PRE[c] != null ? PRE[c] : c; }); }
   function width(text, size, bold, italic) {
     var w = 0;
     for (var i = 0; i < text.length; i++) {
@@ -32,7 +37,7 @@ var PDFBuilder = (function () {
     return w * size * (bold ? 1.045 : (italic ? 0.98 : 1));
   }
   function wrap(text, maxWid, size, bold, italic) {
-    var words = String(text == null ? '' : text).split(/\s+/), lines = [], cur = '';
+    var words = pre(text).split(/\s+/), lines = [], cur = '';
     for (var i = 0; i < words.length; i++) {
       var t = cur ? cur + ' ' + words[i] : words[i];
       if (width(t, size, bold, italic) > maxWid && cur) { lines.push(cur); cur = words[i]; }
@@ -42,7 +47,7 @@ var PDFBuilder = (function () {
     return lines;
   }
   function fit(text, maxWid, size, bold, italic) {
-    var s = String(text == null ? '' : text);
+    var s = pre(text);
     if (width(s, size, bold, italic) <= maxWid) return s;
     while (s.length > 1 && width(s + '…', size, bold, italic) > maxWid) s = s.slice(0, -1);
     return s + '…';
@@ -186,22 +191,29 @@ var PDFBuilder = (function () {
 
     function drawSection(s) {
       if (s.newPage) startPage(true);
-      need(40);
-      y -= 22;
-      box(M, y - 6, maxW, 20, '0.886 0.949 0.945');
-      put(s.h, 11.5, 'F2', '0.039 0.435 0.42', M + 8, y);
-      y -= 8;
+      if (s.plain) { need(24); y -= (s.gap == null ? 8 : s.gap); }
+      else {
+        need(40);
+        y -= 22;
+        box(M, y - 6, maxW, 20, '0.886 0.949 0.945');
+        put(fit(s.h, maxW - 16, 11.5, true), 11.5, 'F2', '0.039 0.435 0.42', M + 8, y);
+        y -= 8;
+      }
       (s.items || []).forEach(function (it) {
         if (it.t === 'table') return drawTable(it);
         if (it.t === 'att') return drawAtt(it);
         if (it.t === 'sig') return drawSigs(it);
         if (it.t === 'spacer') { y -= (it.h || 10); return; }
-        var size = it.t === 'note' ? 8.9 : 9.8, color = it.t === 'note' ? '0.38 0.47 0.54' : '0.13 0.21 0.26';
-        var txt = it.t === 'li' ? '•  ' + it.text : it.text;
-        wrap(txt, maxW - (it.t === 'li' ? 12 : 0), size).forEach(function (l) {
+        /* 'b' párrafo en negritas · 'r' párrafo alineado a la derecha · 'li' viñeta · 'note' nota pequeña · 'p' párrafo */
+        var bold = it.t === 'b', size = it.size || (it.t === 'note' ? 8.9 : 9.8), color = it.t === 'note' ? '0.38 0.47 0.54' : '0.13 0.21 0.26';
+        var ind = it.t === 'li' ? 12 : 0, txt = it.t === 'li' ? (it.mark || '•') + '  ' + it.text : it.text;
+        wrap(txt, maxW - ind, size, bold).forEach(function (l) {
           need(size * 1.5); y -= size * 1.45;
-          put(l, size, 'F1', color, M + (it.t === 'li' ? 12 : 0), y);
+          var x = M + ind;
+          if (it.t === 'r') x = W - M - width(l, size, bold);
+          put(l, size, bold ? 'F2' : 'F1', color, x, y);
         });
+        if (it.after) y -= it.after;
       });
       y -= 6;
     }

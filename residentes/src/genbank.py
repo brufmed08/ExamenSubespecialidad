@@ -33,7 +33,8 @@ TEMAS={
  'lect':['Hamrick SEG, Sallmon H, Rose AT, et al. Patent ductus arteriosus of the preterm infant. Pediatrics. 2020;146(5):e20201209.',
   'Hundscheid T, Onland W, Kooi EMW, et al. Expectant management or early ibuprofen for patent ductus arteriosus. N Engl J Med. 2023;388:980–990.',
   'Gupta S, Subhedar NV, Bell JL, et al. Trial of selective early treatment of patent ductus arteriosus with ibuprofen. N Engl J Med. 2024;390:314–325.',
-  'Kluckow M, Evans N. Low superior vena cava flow and intraventricular haemorrhage in preterm infants. Arch Dis Child Fetal Neonatal Ed. 2000;82:F188–F194.']},
+  'Kluckow M, Evans N. Low superior vena cava flow and intraventricular haemorrhage in preterm infants. Arch Dis Child Fetal Neonatal Ed. 2000;82:F188–F194.',
+  'Schmidt B, Davis P, Moddemann D, et al. Long-term effects of indomethacin prophylaxis in extremely-low-birth-weight infants. N Engl J Med. 2001;344:1966–1972.']},
 'Hipertensión pulmonar persistente':{'foco':'el diagnóstico de HPPRN (oximetría pre/posductal, índice de oxigenación, eco y Doppler), el uso de iNO y el manejo según el fenotipo (disfunción del VI, HDC)',
  'lect':['Abman SH, Hansmann G, Archer SL, et al. Pediatric pulmonary hypertension: guidelines from the AHA and ATS. Circulation. 2015;132:2037–2099.',
   'Lakshminrusimha S, Keszler M. Persistent pulmonary hypertension of the newborn. NeoReviews. 2015;16(12):e680–e692.',
@@ -105,10 +106,127 @@ INF={'id':'inf','nombre':'Infectología Neonatal','corto':'Infecto','descripcion
  'temas':{k:{'foco':v['foco'],'lecturas':v['lect']} for k,v in TEMAS_INF.items()}}
 add_forms(INF,IS['B'])
 
+# ---------- Bibliografía completa de los módulos originales (lecturas de todos sus temas) ----------
+def biblio_de(EXM):
+    # Obras únicas: se quita la nota de capítulo («— …») para no repetir el mismo libro.
+    vistos=[]
+    for t in EXM['temas'].values():
+        for l in t['lecturas']:
+            b=l.split(' — ')[0].strip()
+            if b not in vistos: vistos.append(b)
+    return [{'k':'L%d'%(i+1),'ref':r} for i,r in enumerate(vistos)]
 for E in (CARDIO,RESP,INF):
+    E['cat']='neo'; E['biblio']=biblio_de(E)
+
+# ---------- Reactivos de ampliación (X) de los módulos originales ----------
+# Solo entran en los exámenes por nivel; se anexan al final para no alterar la numeración publicada ni las formas A y B.
+CASO=('RN','Recién nacido','Prematuro','Lactante','Neonato','Feto','Hijo','Gemelo','Madre')
+def add_x(EXM,archivo):
+    f=os.path.join(D,archivo)
+    if not os.path.exists(f): return
+    exec(open(f,encoding='utf-8').read(),XS:={})
+    items=EXM['items'];bib=[b['ref'] for b in EXM['biblio']]
+    vistos={' '.join(q['s'].lower().split()):q['n'] for q in items}
+    for x in XS['X']:
+        assert x['t'] in EXM['temas'],(EXM['id'],x['t'])
+        assert x['l'] in (1,2,3,4),(EXM['id'],x['s'][:60])
+        assert len(x['o'])==4 and len(set(x['o']))==4,(EXM['id'],x['s'][:60])
+        k=' '.join(x['s'].lower().split());assert k not in vistos,(EXM['id'],'enunciado repetido',vistos.get(k));vistos[k]=len(items)+1
+        it={'n':len(items)+1,'l':x['l'],'t':x['t'],'tt':x['t'],'s':x['s'],'o':x['o'],'e':x['e']}
+        r=[x['r']] if isinstance(x.get('r'),str) else list(x.get('r') or [])
+        idx=[]
+        for frag in r:
+            m=[i+1 for i,b in enumerate(bib) if frag in b];assert m,(EXM['id'],'lectura no encontrada',frag);idx.append(m[0])
+        if idx: it['r']=idx
+        if x.get('c') or x['s'].startswith(CASO): it['c']=1
+        if x.get('f'): it['f']=x['f']
+        items.append(it)
+    larga=sum(1 for q in XS['X'] if len(q['o'][0])>max(len(o) for o in q['o'][1:])*1.25)
+    print('  %-8s +%d de ampliación · total %d · niveles %s · correcta más larga en %d de las nuevas'%(EXM['id'],len(XS['X']),len(items),[sum(1 for q in items if q['l']==l) for l in (1,2,3,4)],larga))
+add_x(CARDIO,'cardio_x.py');add_x(RESP,'resp_x.py');add_x(INF,'inf_x.py')
+
+# ---------- Módulos nuevos (un archivo <id>_bank.py por módulo) ----------
+# Cada archivo define: ID, NOMBRE, CORTO, CAT ('neo'|'ped'|'consejo'), DESC, ESTUDIOS, ESTUDIOS_OBS, SIMULACRO (opcional),
+# BIB {clave: cita completa}, TEMAS {tema: {'foco':..., 'lect':[clave o texto]}}, y las listas A (forma A, 100), B (hermanos), X (ampliación).
+# La numeración es solo de anexión: A 1–100, B 101–175, X 176 en adelante. Nunca se borra ni se reordena un reactivo publicado.
+import importlib.util
+def load(name):
+    spec=importlib.util.spec_from_file_location(name.replace(os.sep,'_'),os.path.join(D,name+'.py'));m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);return m
+def nuevo(m):
+    keys=list(m.BIB.keys());idx={k:i+1 for i,k in enumerate(keys)}
+    def refs(r):
+        r=[r] if isinstance(r,str) else list(r or [])
+        for k in r: assert k in idx,(m.ID,'cita desconocida',k)
+        return [idx[k] for k in r]
+    def item(n,x,extra=None):
+        assert x['t'] in m.TEMAS,(m.ID,x['t'])
+        assert x['l'] in (1,2,3,4),(m.ID,x['s'][:60])
+        assert len(x['o'])==4 and len(set(x['o']))==4,(m.ID,x['s'][:60])
+        assert x['e'].strip() and x['s'].strip(),(m.ID,x['s'][:60])
+        it={'n':n,'l':x['l'],'t':x['t'],'tt':x.get('tt',x['t']),'s':x['s'],'o':x['o'],'e':x['e'],'r':refs(x['r'])}
+        assert it['r'],(m.ID,'sin fuente',x['s'][:60])
+        for k in ('c','en','f'):
+            if x.get(k): it[k]=x[k]
+        if extra: it.update(extra)
+        return it
+    # Los casos en inglés van al final de la forma A (sección «Clinical cases in English»); el orden es estable.
+    orden=sorted(range(len(m.A)),key=lambda i:(1 if m.A[i].get('en') else 0,i))
+    nuevoN={old+1:k+1 for k,old in enumerate(orden)}
+    items=[item(k+1,m.A[old]) for k,old in enumerate(orden)]
+    assert len(items)==100,(m.ID,'la forma A debe tener 100 reactivos',len(items))
+    EXM={'id':m.ID,'nombre':m.NOMBRE,'corto':m.CORTO,'descripcion':m.DESC,'cat':m.CAT,'minimo':60,'diasReintento':14,
+         'estudios':m.ESTUDIOS,'estudiosObs':m.ESTUDIOS_OBS,'items':items,
+         'temas':{k:{'foco':v['foco'],'lecturas':[m.BIB[c] if c in m.BIB else c for c in v['lect']]} for k,v in m.TEMAS.items()},
+         'biblio':[{'k':k,'ref':m.BIB[k]} for k in keys]}
+    if getattr(m,'SIMULACRO',False): EXM['simulacro']=True
+    if m.B:
+        QB=[]
+        for x in m.B:
+            p=m.A[x['par']-1]; y=dict(x); y['par']=nuevoN[x['par']]; y['l']=p['l']; y['t']=p['t']
+            if p.get('en'): y['en']=1; y['tt']=p.get('tt')
+            y['r']=x.get('r') or p['r']
+            QB.append(y)
+        byn={q['n']:q for q in items};nxt=len(items)+1;swap={}
+        for x in QB:
+            p=byn[x['par']];assert x['par'] not in swap,(m.ID,'hermano repetido',x['par'])
+            it=item(nxt,x,{'par':p['n']});it['tt']=p['tt']
+            items.append(it);swap[p['n']]=nxt;nxt+=1
+        Aids=[q['n'] for q in items if 'par' not in q]
+        EXM['formas']={'A':Aids,'B':[swap.get(n,n) for n in Aids]}
+        assert len(set(EXM['formas']['A'])&set(EXM['formas']['B']))<=25,(m.ID,'la forma B debe cambiar al menos 75 reactivos')
+    else:
+        EXM['formas']={'A':[q['n'] for q in items],'B':[q['n'] for q in items]}
+    nxt=len(items)+1
+    for x in getattr(m,'X',[]):
+        items.append(item(nxt,x)); nxt+=1
+    # control de calidad: enunciados únicos y sesgo de la opción más larga
+    vistos={}
+    for q in items:
+        k=' '.join(q['s'].lower().split()); assert k not in vistos,(m.ID,'enunciado repetido',q['n'],vistos.get(k)); vistos[k]=q['n']
+    larga=sum(1 for q in items if len(q['o'][0])>max(len(o) for o in q['o'][1:])*1.25)
+    print('  %-8s %3d reactivos · niveles %s · correcta más larga en %d%%'%(m.ID,len(items),[sum(1 for q in items if q['l']==l) for l in (1,2,3,4)],round(100*larga/len(items))))
+    return EXM
+
+EX={'cardio':CARDIO,'resp':RESP,'inf':INF}
+for name in ['lact','prem','rn9','cneo','neurodes','gastro','neuroped','cped']:
+    f=os.path.join(D,name,'banco.py')
+    if os.path.exists(f):
+        m=load(os.path.join(name,'banco')); EX[m.ID]=nuevo(m)
+
+for E in EX.values():
     for f in E['formas'].values():
         for q in f: assert E['items'][q-1]['n']==q
-EX={'cardio':CARDIO,'resp':RESP,'inf':INF}
+    for i,q in enumerate(E['items']): assert q['n']==i+1
+# La numeración publicada no puede cambiar: se compara con la huella del banco anterior.
+prev=os.path.join(D,'numeracion.json')
+huella={k:[[q['n'],q['s'][:50]] for q in v['items']] for k,v in EX.items()}
+if os.path.exists(prev):
+    old=json.load(open(prev,encoding='utf-8'))
+    for k,lst in old.items():
+        if k in huella:
+            for n,s0 in lst:
+                assert n<=len(huella[k]) and huella[k][n-1][1]==s0,('numeración alterada',k,n)
+json.dump(huella,open(prev,'w',encoding='utf-8'),ensure_ascii=False)
 out=os.path.join(D,'..','bank.mjs')
-open(out,'w',encoding='utf-8').write('/* Banco de exámenes para residentes de Neonatología (generado por residentes/src/genbank.py). SOLO SERVIDOR: contiene la clave (la opción correcta es siempre la primera, o[0]); el servidor baraja las opciones por intento. formas.A y formas.B: lista fija de reactivos de cada forma (igual para todos los residentes). */\nexport default '+json.dumps(EX,ensure_ascii=False,indent=0)+';\n')
+open(out,'w',encoding='utf-8').write('/* Banco de exámenes para residentes de Neonatología (generado por residentes/src/genbank.py). SOLO SERVIDOR: contiene la clave (la opción correcta es siempre la primera, o[0]); el servidor baraja las opciones por intento. formas.A y formas.B: lista fija de reactivos del examen mixto (igual para todos los residentes). r: fuentes del reactivo (índices de biblio). */\nexport default '+json.dumps(EX,ensure_ascii=False,separators=(',',':'))+';\n')
 print('bank OK', {k:(len(v['items']),len(v['formas']['A']),len(set(v['formas']['A'])&set(v['formas']['B']))) for k,v in EX.items()})
