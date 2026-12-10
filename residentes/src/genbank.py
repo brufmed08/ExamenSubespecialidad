@@ -123,7 +123,7 @@ for E in (CARDIO,RESP,INF):
 # La numeración es solo de anexión: A 1–100, B 101–175, X 176 en adelante. Nunca se borra ni se reordena un reactivo publicado.
 import importlib.util
 def load(name):
-    spec=importlib.util.spec_from_file_location(name,os.path.join(D,name+'.py'));m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);return m
+    spec=importlib.util.spec_from_file_location(name.replace(os.sep,'_'),os.path.join(D,name+'.py'));m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);return m
 def nuevo(m):
     keys=list(m.BIB.keys());idx={k:i+1 for i,k in enumerate(keys)}
     def refs(r):
@@ -141,7 +141,10 @@ def nuevo(m):
             if x.get(k): it[k]=x[k]
         if extra: it.update(extra)
         return it
-    items=[item(i+1,x) for i,x in enumerate(m.A)]
+    # Los casos en inglés van al final de la forma A (sección «Clinical cases in English»); el orden es estable.
+    orden=sorted(range(len(m.A)),key=lambda i:(1 if m.A[i].get('en') else 0,i))
+    nuevoN={old+1:k+1 for k,old in enumerate(orden)}
+    items=[item(k+1,m.A[old]) for k,old in enumerate(orden)]
     assert len(items)==100,(m.ID,'la forma A debe tener 100 reactivos',len(items))
     EXM={'id':m.ID,'nombre':m.NOMBRE,'corto':m.CORTO,'descripcion':m.DESC,'cat':m.CAT,'minimo':60,'diasReintento':14,
          'estudios':m.ESTUDIOS,'estudiosObs':m.ESTUDIOS_OBS,'items':items,
@@ -151,7 +154,7 @@ def nuevo(m):
     if m.B:
         QB=[]
         for x in m.B:
-            p=m.A[x['par']-1]; y=dict(x); y['l']=p['l']; y['t']=p['t']
+            p=m.A[x['par']-1]; y=dict(x); y['par']=nuevoN[x['par']]; y['l']=p['l']; y['t']=p['t']
             if p.get('en'): y['en']=1; y['tt']=p.get('tt')
             y['r']=x.get('r') or p['r']
             QB.append(y)
@@ -177,10 +180,10 @@ def nuevo(m):
     return EXM
 
 EX={'cardio':CARDIO,'resp':RESP,'inf':INF}
-for name in ['lact','prem','rn9','gastro','neuroped','neurodes','cped','cneo']:
-    f=os.path.join(D,name+'_bank.py')
+for name in ['lact','prem','rn9','cneo','neurodes','gastro','neuroped','cped']:
+    f=os.path.join(D,name,'banco.py')
     if os.path.exists(f):
-        m=load(name+'_bank'); EX[m.ID]=nuevo(m)
+        m=load(os.path.join(name,'banco')); EX[m.ID]=nuevo(m)
 
 for E in EX.values():
     for f in E['formas'].values():
