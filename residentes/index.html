@@ -116,6 +116,22 @@ figure .ctl{position:absolute;right:8px;bottom:8px;min-height:36px;padding:0 12p
 .why{margin-top:12px;border-left:4px solid var(--teal-2);background:var(--teal-soft);padding:10px 14px;border-radius:0 10px 10px 0;font-size:15px}
 .why.no{border-left-color:var(--red);background:var(--red-soft)}.why b{display:block;margin-bottom:2px}
 .q.ok-q{border-left:5px solid var(--teal-2)}.q.no-q{border-left:5px solid var(--red)}
+.bol{max-width:820px;margin:20px auto 50px;padding:clamp(20px,4vw,40px)}
+.bol-h{display:flex;gap:16px;align-items:center;border-bottom:3px solid var(--teal);padding-bottom:14px;margin-bottom:18px}
+.bol-h .mark{width:52px;height:52px;font-size:19px;color:#fff;flex:none}
+.bol-meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px 20px;margin:0 0 20px;font-size:14.5px}
+.bol-meta div span{display:block;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.bol .tbl td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.bol .best{font:800 22px var(--disp);color:var(--teal)}.bol .best.no{color:var(--red)}
+.bol .sum{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0}
+.bol .sum div{flex:1 1 150px;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.bol .sum b{display:block;font:800 26px var(--disp);color:var(--ink)}
+.bol .sum span{font-size:12.5px;color:var(--muted)}
+.firmas{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:40px;margin-top:60px;text-align:center;font-size:13.5px}
+.firmas div{border-top:1px solid var(--ink);padding-top:6px}
+@media print{.bol{margin:0;max-width:none;border:0}}
+@media(max-width:600px){.bol .tbl thead{display:none}.bol .tbl tr,.bol .tbl td{display:block;border:0;padding:4px 0}.bol .tbl tr{border-bottom:1px solid var(--line-2);padding:8px 0}
+.bol .tbl td[data-l]::before{content:attr(data-l);display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}}
 .next{display:flex;gap:14px;align-items:center;background:var(--ink);color:#fff;border-radius:var(--r);padding:16px 20px}
 .next b{font:700 20px var(--disp)}
 .tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
@@ -159,6 +175,8 @@ textarea.t{min-height:90px;padding:10px 12px;resize:vertical;font:inherit}
 
 <!-- ============ INICIO RESIDENTE ============ -->
 <section class="view" id="v-home"><div class="wrap">
+  <section class="blk"><h2 class="h2" id="hi"></h2><div class="grid2" id="exams"></div></section>
+  <section class="blk"><div class="row" style="justify-content:space-between;margin-bottom:12px"><h2 class="h2" style="margin:0">Mis resultados</h2><button class="btn sm" data-bol>Ver mi boleta de calificaciones</button></div><div class="card" id="hist"></div></section>
   <section class="blk"><h2 class="h2" id="hi"></h2><div id="exams"></div></section>
   <section class="blk"><h2 class="h2">Mis resultados</h2><div class="card" id="hist"></div></section>
 </div></section>
@@ -184,6 +202,9 @@ textarea.t{min-height:90px;padding:10px 12px;resize:vertical;font:inherit}
 
 <!-- ============ REPORTE ============ -->
 <section class="view" id="v-report"><div class="wrap" id="rep"></div></section>
+
+<!-- ============ BOLETA ============ -->
+<section class="view" id="v-boleta"><div class="wrap" id="bol"></div></section>
 
 <!-- ============ REVISIÓN DEL EXAMEN ============ -->
 <section class="view" id="v-review"><div class="wrap rv" id="rv"></div></section>
@@ -703,6 +724,7 @@ function home(){
 document.addEventListener('click',function(ev){
   var b=ev.target.closest('[data-start]');if(b){b.disabled=true;startExam(b.dataset.start).finally(function(){b.disabled=false});return}
   b=ev.target.closest('[data-rep]');if(b){api('report',{attemptId:b.dataset.rep}).then(function(d){report(d,false)}).catch(function(e){toast(e.error)});return}
+  b=ev.target.closest('[data-bol]');if(b){api('boleta').then(function(d){boleta(d.boleta,false)}).catch(function(e){toast(e.error)});return}
   b=ev.target.closest('[data-rev]');if(b){api('review',{attemptId:b.dataset.rev}).then(function(d){review(d,false)}).catch(function(e){toast(e.error)});return}
   b=ev.target.closest('[data-play]');if(b){var s=b.parentElement.querySelector('svg');if(s.animationsPaused()){s.unpauseAnimations();b.textContent='Pausa'}else{s.pauseAnimations();b.textContent='Reproducir'}}
 });
@@ -764,6 +786,24 @@ function report(d,admin){
   else if(a.revision)h+='<section class="blk card noprint"><h2 class="h2">Revisión del examen</h2><p class="muted" style="margin:-4px 0 14px;font-size:14.5px">El coordinador autorizó la revisión: puede ver qué respondió, cuál era la respuesta correcta y por qué.</p><button class="btn primary" data-rev="'+a.id+'">Revisar examen</button></section>';
   h+='<p class="muted" style="font-size:12.5px;margin:0 0 40px">'+(a.revision||admin?'':'Para proteger la validez del reexamen no se muestran las respuestas correctas hasta que el coordinador autorice la revisión. ')+'Resultado generado automáticamente al calificar.</p>';
   $('#rep').innerHTML=h;$('#rep-back').onclick=function(){admin?admin_():home()};show('report');
+}
+
+/* ---------------- boleta de calificaciones ---------------- */
+function boleta(B,admin){
+  var r=B.residente,h='<div class="row noprint" style="justify-content:space-between;margin:20px auto 0;max-width:820px"><button class="btn sm" id="bol-back">← '+(admin?'Volver al panel':'Volver')+'</button><button class="btn sm primary" onclick="print()">Imprimir / guardar PDF</button></div>';
+  h+='<article class="card bol"><div class="bol-h"><div class="mark">RN</div><div><div class="kick" style="margin:0">Neonatología · Exámenes para residentes</div><h1 style="font-size:26px">Boleta de calificaciones</h1></div></div>';
+  h+='<div class="bol-meta"><div><span>Residente</span><b>'+esc(r.nombre)+'</b></div><div><span>Grado</span>'+esc(r.grado||'—')+'</div><div><span>Fecha de emisión</span>'+fd(B.emitida)+'</div></div>';
+  h+='<div class="tblwrap"><table class="tbl"><thead><tr><th>Examen</th><th>Intentos</th><th>Calificaciones por intento</th><th>Calificación final<br>(mejor intento)</th><th>Estatus</th></tr></thead><tbody>'+B.examenes.map(function(e){
+    var m=e.mejor;
+    return '<tr><td><b>'+esc(e.nombre)+'</b><div class="muted" style="font-size:12.5px">Mínimo aprobatorio '+e.minimo+(m&&m.version==='Complejidad baja'?' · complejidad baja':'')+'</div></td><td class="n" data-l="Intentos">'+e.intentos.length+'</td>'+
+      '<td class="n" data-l="Calificaciones por intento">'+(e.intentos.length?e.intentos.map(function(a){return '<div'+(a.mejor?' style="font-weight:700"':'')+'>#'+a.num+': '+a.calificacion+' <span class="muted" style="font-weight:400">('+new Date(a.fecha).toLocaleDateString('es-MX',{day:'numeric',month:'short',year:'numeric',timeZone:TZ})+')</span>'+(a.mejor?' ★':'')+'</div>'}).join(''):'<span class="muted">Sin presentar</span>')+'</td>'+
+      '<td data-l="Calificación final (mejor intento)">'+(m?'<span class="best'+(m.calificacion<e.minimo?' no':'')+'">'+m.calificacion+'</span><span class="muted">/100</span><div class="muted" style="font-size:12.5px">Intento '+m.num+' · '+m.aciertos+'/'+m.total+' aciertos</div>':'<span class="muted">—</span>')+'</td>'+
+      '<td data-l="Estatus">'+(m?'<span class="pill '+pillFor(m.estatus)+'">'+m.estatus+'</span>':'<span class="pill">Pendiente</span>')+'</td></tr>'}).join('')+'</tbody></table></div>';
+  h+='<div class="sum"><div><b>'+(B.promedio==null?'—':B.promedio)+'</b><span>Promedio general (mejores calificaciones)</span></div><div><b>'+B.presentados+' / '+B.total+'</b><span>Exámenes presentados</span></div><div><b>'+B.aprobados+' / '+B.presentados+'</b><span>Exámenes aprobados</span></div></div>';
+  h+='<p class="muted" style="font-size:12.5px;margin:0">La calificación final de cada examen es la más alta obtenida entre todos sus intentos (★). La boleta se actualiza automáticamente con cada examen nuevo.</p>';
+  h+='<div class="firmas"><div>Coordinador de residentes</div><div>Jefe de Neonatología</div></div></article>';
+  $('#bol').innerHTML=h;$('#bol-back').onclick=function(){admin?admin():home()};
+  $('#top-t').textContent='Boleta de calificaciones';show('boleta');
 }
 
 /* ---------------- revisión del examen ---------------- */
@@ -849,6 +889,7 @@ $('#f-add').addEventListener('submit',function(ev){ev.preventDefault();var m=$('
 document.addEventListener('click',function(ev){
   var b;
   if((b=ev.target.closest('[data-arep]')))return adm('report',{attemptId:b.dataset.arep}).then(function(d){report(d,true)}).catch(function(e){toast(e.error)});
+  if((b=ev.target.closest('[data-abol]')))return adm('boleta',{id:b.dataset.abol}).then(function(d){boleta(d.boleta,true)}).catch(function(e){toast(e.error)});
   if((b=ev.target.closest('[data-arev]')))return adm('review',{attemptId:b.dataset.arev}).then(function(d){review(d,true)}).catch(function(e){toast(e.error)});
   if((b=ev.target.closest('[data-aauth]'))){var au=b.dataset.on==='1',aid=b.dataset.aauth;
     return confirmDlg(au?'¿Autorizar que el residente revise este examen? Verá su respuesta, la respuesta correcta y la explicación de cada reactivo.':'¿Retirar la autorización? El residente dejará de ver la revisión de este examen.',au?'Autorizar':'Retirar',function(){
