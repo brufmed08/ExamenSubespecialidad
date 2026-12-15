@@ -94,6 +94,32 @@ bk = await call('adm.bank', { examId: 'cardio' }, 'R'); ok(bk.ok && bk.reactivos
 // nivel por grado
 r = await call('adm.nivelGrado', { grado: 'R1Neo', nivel: 'alto' }, 'T'); ok(r.ok && r.actualizados === 1, 'nivel por grado');
 
+// activar todos los módulos
+{
+  const alta = async (n, g) => { const c = await call('adm.create', { nombre: n, grado: g }, 'T'); return { id: c.residente.id, t: await login(n, c.codigo) }; };
+  const hacer = async (t, ids) => { for (const examId of ids) { const s = await call('start', { examId }, t); await call('submit', { attemptId: s.intento.id, respuestas: resp(s) }, t); } };
+  const estado = async t => Object.fromEntries((await call('me', {}, t)).examenes.map(e => [e.id, e.estado]));
+  const nAudit = () => Object.values(db.audit).filter(a => a.tipo === 'residente_reintento').length;
+  const f = await alta('Fer Act Uno', 'R1Ped'), g = await alta('Gil Act Dos', 'R2Ped'), h = await alta('Hugo Act Tres', 'MIP');
+  await hacer(f.t, ['cardio', 'resp', 'gastro']); await hacer(g.t, ['cardio', 'lact']); await hacer(h.t, ['prem']);
+  await call('start', { examId: 'inf' }, f.t);
+  await call('adm.update', { id: h.id, activo: false }, 'T');
+  let e = await estado(f.t); ok(['cardio', 'resp', 'gastro'].every(k => !e[k].puedeIniciar) && e.lact.puedeIniciar, 'antes de activar: los módulos presentados quedan en espera');
+  r = await call('adm.activarTodos', {}, 'R'); ok(!r.ok && r.code === 'FORBIDDEN', 'activar todos: el acceso de consulta no puede');
+  r = await call('adm.activarTodos', {}, f.t); ok(!r.ok && r.code === 'AUTH', 'activar todos: un residente no puede');
+  r = await call('adm.activarTodos', { id: g.id }, 'T'); e = await estado(g.t);
+  ok(r.ok && r.residentes === 1 && r.modulos === 2 && Object.values(e).every(x => x.puedeIniciar), 'un residente: se activan sus 2 módulos en espera');
+  ok(!(await estado(f.t)).cardio.puedeIniciar, 'un residente: los demás no cambian');
+  r = await call('adm.activarTodos', {}, 'T'); e = await estado(f.t);
+  ok(r.ok && r.residentes === 1 && r.modulos === 3 && Object.entries(e).every(([k, x]) => k === 'inf' ? x.enCurso : x.puedeIniciar), 'todos: se activan los 3 módulos en espera y el que está en curso sigue igual');
+  ok(!('inf' in db.res_residents[f.id].permitirAntes) && !('lact' in db.res_residents[f.id].permitirAntes), 'no deja permisos de más en módulos en curso o disponibles');
+  ok(!db.res_residents[h.id].permitirAntes.prem, 'los residentes suspendidos no se incluyen');
+  const na = nAudit(); r = await call('adm.activarTodos', {}, 'T'); ok(r.ok && r.modulos === 0 && nAudit() === na, 'repetirlo sin módulos en espera no hace nada');
+  const s3 = await call('start', { examId: 'cardio' }, f.t); ok(s3.ok && s3.intento.num === 2 && s3.intento.forma === 'B', 'el residente presenta de inmediato su 2.º intento (forma B)');
+  await call('submit', { attemptId: s3.intento.id, respuestas: resp(s3) }, f.t); e = await estado(f.t);
+  ok(!e.cardio.puedeIniciar && e.resp.puedeIniciar, 'vale para un intento: después vuelve la espera de ese módulo');
+}
+
 // hoja
 const sh = await call('adm.sheet', {}, 'T'); ok(sh.ok && sh.grupos.length >= 2, 'hoja de calificaciones');
 
