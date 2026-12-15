@@ -7,7 +7,8 @@
 /* Acta de calificaciones por hospital.
    d = { hospital, ciudad, folio, fecha, periodo, destinatario:{nombre,cargo,hospital}, cuerpo,
          resumen:[[...]], detalle:[[...]], modulos:[nombre], criterio, observaciones, firmas:[{nombre,cargo}],
-         ccp:[texto], sello, totales:{residentes, aprobados, presentados, promedio}, sede } */
+         ccp:[texto], sello, totales:{residentes, aprobados, presentados, promedio}, sede, servicio,
+         sinNivel (Cirugía Pediátrica: sus simulacros no tienen niveles) } */
 export function actaPart(d) {
   const firmas = d.firmas.map(f => ({ nombre: f.nombre || '________________________', cargo: f.cargo, detalle: 'Nombre y firma' }));
   const secciones = [
@@ -28,7 +29,11 @@ export function actaPart(d) {
       { t: 'note', text: 'Promedio de los módulos presentados en el periodo. Calificación en escala de 0 a 100; mínimo aprobatorio de cada módulo: ' + d.minimoTxt + '.' }
     ] : [{ t: 'p', text: 'No hay calificaciones registradas para los residentes de este hospital en el periodo y los módulos seleccionados.' }] }
   ];
-  if (d.detalle.length) secciones.push({ h: 'Detalle por módulo', items: [
+  if (d.detalle.length && d.sinNivel) secciones.push({ h: 'Detalle por simulacro', items: [
+    { t: 'table', head: ['No.', 'Residente', 'Simulacro', 'Intentos', 'Fecha', 'Calificación', 'Resultado'], rows: d.detalle.map(r => r.filter((x, i) => i !== 3)), widths: [20, 122, 118, 40, 58, 50, 84], align: { 0: 'c', 3: 'c', 4: 'c', 5: 'c', 6: 'c' }, size: 7.8 },
+    { t: 'note', text: d.criterio }
+  ] });
+  else if (d.detalle.length) secciones.push({ h: 'Detalle por módulo', items: [
     { t: 'table', head: ['No.', 'Residente', 'Módulo', 'Nivel', 'Intentos', 'Fecha', 'Calificación', 'Resultado'], rows: d.detalle, widths: [20, 116, 98, 52, 38, 58, 48, 62], align: { 0: 'c', 3: 'c', 4: 'c', 5: 'c', 6: 'c', 7: 'c' }, size: 7.8 },
     { t: 'note', text: d.criterio }
   ] });
@@ -44,7 +49,7 @@ export function actaPart(d) {
   secciones.push({ plain: true, gap: 6, items: pie });
   return {
     compact: true,
-    eyebrow: (d.sede || 'Servicio de Neonatología').toUpperCase() + ' · SERVICIO DE NEONATOLOGÍA',
+    eyebrow: (d.sede || d.servicio || 'Servicio de Neonatología').toUpperCase() + ' · ' + (d.servicio || 'Servicio de Neonatología').toUpperCase(),
     title: 'Acta de calificaciones de residentes',
     subtitle: d.destinatario.hospital + ' · ' + d.periodo,
     meta: [],

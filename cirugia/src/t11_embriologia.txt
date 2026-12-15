@@ -1,0 +1,167 @@
+@1 1 SISTRUNK,LANGMAN
+Niño de 5 años con quiste en la línea media del cuello que asciende al sacar la lengua. ¿Qué debe incluir la resección para reducir la recurrencia?
++ La porción media del hueso hioides y el trayecto hasta la base lingual
+- Solo el quiste con su cápsula
+- El lóbulo piramidal y el istmo tiroideo con los ganglios centrales
+- El músculo esternocleidomastoideo adyacente
+= Es un quiste del conducto tirogloso. La operación de Sistrunk baja la recurrencia de cerca de 40–50 % con quistectomía simple a menos de 5 %. Antes se confirma con ultrasonido que existe tiroides normal.
+
+@1 2 LANGMAN,HOLCOMB
+¿Cuál es el origen embriológico de la mayoría de los quistes y fístulas laterales del cuello en los niños?
++ Segunda hendidura branquial
+- Primera hendidura branquial
+- Tercera bolsa faríngea
+- Cuarto arco aórtico
+= Los restos del segundo arco representan 90–95 %. El orificio se encuentra en el borde anterior del esternocleidomastoideo, en la unión del tercio medio con el inferior.
+
+@1 1 LANGMAN,MECKEL
+¿De qué estructura embrionaria es vestigio el divertículo de Meckel?
++ Conducto onfalomesentérico
+- Uraco
+- Alantoides
+- Conducto de Müller derecho
+= El conducto vitelino comunica el intestino medio con el saco vitelino y se oblitera entre la quinta y la séptima semanas. Su persistencia da divertículo, banda fibrosa, quiste o fístula umbilical.
+
+@1 1 LANGMAN,HOLCOMB
+RN con salida de líquido claro por el ombligo con creatinina elevada. ¿Qué estructura persiste?
++ Uraco
+- Conducto onfalomesentérico
+- Vena umbilical
+- Conducto venoso
+= El uraco une la cúpula vesical con el ombligo. Si persiste permeable se estudia con ultrasonido y cistouretrografía para descartar obstrucción uretral. Muchos remanentes pequeños involucionan en los primeros meses.
+
+@1 2 LANGMAN,MOORE
+Durante la rotación normal del intestino medio, ¿cuántos grados y en qué sentido gira alrededor de la arteria mesentérica superior?
++ 270 grados en sentido antihorario
+- 180 grados en sentido horario
+- 90 grados en sentido horario
+- 360 grados en sentido antihorario
+= Gira 90 grados durante la herniación fisiológica y 180 al regresar a la cavidad, en la décima semana. La falla produce ausencia de rotación, rotación incompleta o inversa.
+
+@1 1 LANGMAN,CCDH
+¿Qué falla embrionaria origina la hernia diafragmática posterolateral?
++ Cierre incompleto del pliegue pleuroperitoneal
+- Falta de fusión del tabique transverso con el esternón
+- Agenesia del mesenterio dorsal del esófago
+- Persistencia del canal pleuropericárdico
+= El pliegue pleuroperitoneal debe cerrar el canal hacia la octava semana. El lado izquierdo cierra después que el derecho, lo que explica en parte su mayor frecuencia.
+
+@2 3 LANGMAN,HOLCOMB
+Durante la resección de una fístula del segundo arco branquial, ¿qué trayecto debe esperarse?
++ Entre las carótidas interna y externa, hacia la fosa amigdalina
+- Por detrás de la carótida interna, hacia el seno piriforme
+- Por delante del nervio facial, hacia el conducto auditivo
+- Por debajo de la subclavia, hacia el mediastino
+= El trayecto pasa por encima de los nervios hipogloso y glosofaríngeo. Los restos del primer arco se relacionan con el nervio facial, y los del tercero y cuarto terminan en el seno piriforme.
+
+@2 2 LANGMAN,MOORE
+¿Qué alteración embriológica produce el páncreas anular?
++ Migración anormal de la yema pancreática ventral
+- Falta de fusión de los conductos pancreáticos
+- Agenesia de la yema dorsal
+- Heterotopia gástrica en el duodeno
+= La yema ventral bífida rodea al duodeno al rotar. La falta de fusión de los conductos produce páncreas divisum. La yema ventral forma parte de la cabeza y el proceso uncinado.
+
+@2 2 LANGMAN,ERNICAHD
+¿Qué explica que la aganglionosis siempre afecte al recto?
++ Migración craneocaudal de las células de la cresta neural
+- Isquemia del colon distal en el tercer trimestre
+- Destrucción viral de las neuronas rectales
+- Falta de rotación del intestino posterior
+= Las células de la cresta neural vagal llegan al recto en la semana 12. Si la migración, proliferación o supervivencia se detiene, el segmento distal queda sin ganglios de manera continua.
+
+@5 3 LANGMAN,HOLCOMB
+Niña de 7 años con tres episodios de tiroiditis supurada izquierda. ¿Qué anomalía debe buscarse y cómo?
++ Fístula del seno piriforme, con esofagograma o laringoscopia
+- Quiste tirogloso infectado, con gammagrama tiroideo
+- Timo ectópico cervical, con resonancia
+- Quiste dermoide, con biopsia
+= Los restos del tercer o cuarto arco, casi siempre izquierdos, causan abscesos tiroideos de repetición. Tras tratar la infección se cauteriza el orificio interno o se reseca el trayecto.
+
+@5 3 LANGMAN,HOLCOMB
+Niño de 4 años con fiebre, dolor infraumbilical y masa en la línea media entre ombligo y vejiga; el ultrasonido muestra un quiste con detritus. ¿Cuál es la estrategia recomendada?
++ Drenaje y antibióticos, y después resección del remanente
+- Resección inmediata del trayecto con cistectomía total
+- Antibiótico oral sin seguimiento
+- Derivación urinaria permanente
+= El quiste de uraco infectado se trata en dos tiempos para no lesionar la vejiga o el intestino. La resección incluye el trayecto hasta la cúpula vesical.
+
+@5 2 LANGMAN,HOLCOMB
+RN con mucosa roja en el ombligo que expulsa contenido intestinal. El contraste instilado llega al íleon. ¿Cuál es el tratamiento?
++ Resección del conducto y cierre del íleon
+- Cauterización con nitrato de plata
+- Observación hasta los 2 años
+- Cierre simple de la piel umbilical
+= El conducto permeable puede prolapsar el íleon en «T» y estrangularse. Se opera pronto por una incisión umbilical. El granuloma, en cambio, no tiene luz y responde al nitrato de plata.
+
+@5 2 LANGMAN,ARM07
+¿Qué estructura divide la cloaca en recto y seno urogenital?
++ Tabique urorrectal
+- Membrana cloacal
+- Pliegue pleuroperitoneal
+- Mesogastrio dorsal
+= El tabique desciende entre la cuarta y la séptima semana. Las alteraciones de este proceso y de la membrana cloacal dorsal originan las malformaciones anorrectales y la cloaca.
+
+@5 3 LANGMAN,HOLCOMB
+Niño con fístula preauricular y otra debajo del ángulo mandibular que drena al masticar. Corresponde a la primera hendidura branquial. ¿Qué estructura está en mayor riesgo al resecarla?
++ Nervio facial
+- Nervio vago
+- Arteria vertebral
+- Conducto torácico
+= El trayecto puede pasar por fuera, por dentro o entre las ramas del nervio y terminar en el conducto auditivo externo. Se recomienda parotidectomía superficial con monitoreo del nervio.
+
+@5 3 LANGMAN,SPITZ07
+La atresia de esófago con fístula se origina por una falla en:
++ La división del intestino anterior en tráquea y esófago
+- La recanalización de la luz del intestino medio
+- La fusión de los arcos aórticos
+- La involución del conducto vitelino
+= La división ocurre entre la cuarta y la quinta semana, con participación de NKX2-1 ventral y SOX2 dorsal. La alteración de la vía Sonic hedgehog produce el fenotipo VACTERL en modelos animales.
+
+@6 4 LANGMAN,HOLCOMB
+En una laparotomía por oclusión, el duodeno pasa por delante de la arteria mesentérica superior y el colon transverso por detrás de ella. ¿Cuál es el defecto?
++ Rotación inversa del intestino medio
+- Ausencia de rotación
+- Rotación incompleta
+- Hernia paraduodenal izquierda
+= El intestino gira 90 grados en sentido horario. El colon transverso queda comprimido por los vasos mesentéricos. Es la variante menos frecuente y puede causar oclusión colónica.
+
+@6 4 LANGMAN,SISTRUNK
+Niña de 6 años con masa cervical en la línea media; el ultrasonido no encuentra la glándula tiroides en su sitio. ¿Qué riesgo existe si se reseca la masa?
++ Hipotiroidismo permanente por tiroides ectópica
+- Hipoparatiroidismo permanente
+- Parálisis permanente del nervio hipogloso
+- Fístula salival crónica
+= La ectopia puede ser el único tejido tiroideo. Por eso se confirma la glándula por ultrasonido antes de la operación de Sistrunk. La ectopia lingual suele tratarse con levotiroxina para reducirla.
+
+@6 4 HOLCOMB,ZIEGLER
+Durante un Kasai se palpa una arteria que corre por detrás y a la derecha de la vena porta hacia el lóbulo derecho. ¿Cuál es su origen más probable?
++ Arteria mesentérica superior
+- Arteria gástrica izquierda
+- Arteria esplénica
+- Aorta, por arriba del tronco celiaco
+= La arteria hepática derecha reemplazada o accesoria aparece en 10–15 % de las personas. Reconocerla evita isquemia hepática. La hepática izquierda reemplazada nace de la gástrica izquierda.
+
+@6 4 LANGMAN,HOLCOMB
+¿Qué variante vascular acompaña al nervio laríngeo inferior derecho no recurrente?
++ Subclavia derecha aberrante
+- Doble vena cava superior
+- Arco aórtico doble
+- Persistencia del conducto arterioso
+= Al involucionar el cuarto arco aórtico derecho, el nervio no queda atrapado por la subclavia y entra directo a la laringe. El riesgo de lesión en cirugía de tiroides o de esófago cervical es mayor.
+
+@6 3 LANGMAN,MOORE
+¿Qué estructuras del mesenterio embrionario rodean al bazo y qué ligamento, si falta, explica el bazo errante?
++ Mesogastrio dorsal; ligamentos gastroesplénico y esplenorrenal
+- Mesogastrio ventral; ligamentos falciforme y gastrohepático
+- Mesocolon transverso; ligamento frenocólico
+- Mesoduodeno; ligamento hepatoduodenal
+= El bazo se desarrolla dentro del mesogastrio dorsal. Si no se fusiona con el peritoneo posterior queda un pedículo largo que puede torcerse. El mesogastrio ventral origina el epiplón menor y el ligamento falciforme.
+
+@6 4 LANGMAN,CAMPBELL
+¿Qué explica que un uréter ectópico cause incontinencia en la niña y no en el varón?
++ En la niña puede desembocar por debajo del esfínter externo
+- En el varón el uréter siempre es único
+- En la niña la vejiga tiene menor capacidad
+- En el varón el trígono carece de inervación autónoma
+= En el varón los derivados mesonéfricos (uretra prostática, vesícula seminal, conducto deferente) quedan por arriba del esfínter. En la niña los remanentes de Gartner permiten la salida a vagina, vestíbulo o uretra distal.

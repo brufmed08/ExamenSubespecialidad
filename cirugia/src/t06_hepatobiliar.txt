@@ -1,0 +1,448 @@
+@1 1 CHOL17
+Lactante de 3 semanas que persiste con ictericia. ¿Qué valor define colestasis y obliga a estudio inmediato?
++ Bilirrubina directa mayor de 1 mg/dL
+- Bilirrubina total mayor de 5 mg/dL
+- Bilirrubina indirecta mayor de 10 mg/dL
+- Transaminasas al doble de lo normal
+= La guía conjunta NASPGHAN/ESPGHAN considera anormal una bilirrubina directa mayor de 1 mg/dL. Todo lactante con ictericia más allá de las 2 semanas debe tener bilirrubina fraccionada.
+
+@1 1 CHOL17,HOLCOMB
+¿Por qué es importante operar la atresia biliar antes de los 60 días de vida?
++ Porque el drenaje biliar es mejor con cirugía temprana
+- Porque después el conducto se recanaliza solo
+- Porque la anestesia está contraindicada más tarde
+- Porque evita siempre el trasplante hepático
+= La tasa de drenaje y la supervivencia con hígado propio disminuyen con la edad; los mejores resultados se logran antes de 30–45 días. Aun con Kasai exitoso, muchos pacientes requieren trasplante.
+
+@1 1 TODANI,CHOLEDOCO14
+¿Cuál es el tipo más frecuente de quiste de colédoco en la clasificación de Todani?
++ Tipo I, dilatación extrahepática
+- Tipo II, divertículo lateral
+- Tipo III, coledococele
+- Tipo V, dilatación intrahepática
+= El tipo I (quístico, focal o fusiforme) representa 50–80 % de los casos, seguido del IV. Predomina en mujeres y en población asiática.
+
+@1 1 CHOLEDOCO14,HOLCOMB
+¿Cuál es la tríada clásica del quiste de colédoco?
++ Ictericia, dolor y masa en hipocondrio derecho
+- Fiebre, vómito y diarrea con sangre
+- Ascitis, esplenomegalia y várices esofágicas
+- Prurito, xantomas y acolia
+= La tríada completa aparece en una minoría de los niños. Las manifestaciones comunes son dolor con pancreatitis en mayores e ictericia en lactantes.
+
+@1 1 HOLCOMB,NELSON
+Escolar de 9 años con esferocitosis hereditaria y cálculos en la vesícula. ¿De qué tipo son con mayor probabilidad?
++ De pigmento negro
+- De colesterol puro
+- De pigmento pardo
+- De carbonato de calcio
+= La hemólisis crónica produce bilirrubinato de calcio. Los de colesterol predominan en adolescentes con obesidad; los pardos se asocian con infección de la vía biliar.
+
+@1 2 PANC18
+¿Qué criterios permiten diagnosticar pancreatitis aguda en un niño?
++ Dos de tres: dolor compatible, enzimas al triple o imagen
+- Amilasa elevada al doble sin dolor
+- Tomografía con necrosis pancreática en todos los casos
+- Dolor abdominal con leucocitosis
+= Se requieren dos de tres: dolor compatible, amilasa o lipasa al menos tres veces por arriba del límite normal, e imagen característica. La tomografía temprana no es necesaria si se cumplen los dos primeros.
+
+@1 2 REDBOOK24,HOLCOMB
+Niña de 8 años programada para esplenectomía. ¿Cuándo deben completarse las vacunas contra neumococo, meningococo y Haemophilus influenzae tipo b?
++ Al menos 2 semanas antes de la cirugía
+- El mismo día de la cirugía
+- A los 6 meses de haber sido operada
+- Solo si presenta fiebre
+= La respuesta de anticuerpos es mejor con bazo. Si la esplenectomía es urgente, se vacuna 2 semanas después. Se agrega penicilina profiláctica y educación sobre la fiebre.
+
+@1 2 HOLCOMB,NELSON
+¿Por qué se prefiere diferir la esplenectomía por esferocitosis hasta después de los 6 años?
++ Por el mayor riesgo de sepsis en niños pequeños
+- Por la probabilidad de curación espontánea
+- Por el tamaño insuficiente del bazo
+- Por el riesgo de pancreatitis
+= El riesgo de sepsis fulminante por gérmenes encapsulados es mayor antes de los 5–6 años. La esplenectomía parcial es una alternativa en niños pequeños con enfermedad grave.
+
+@2 2 CHOL17,HOLCOMB
+Lactante de 42 días con ictericia, acolia, coluria y bilirrubina directa de 6 mg/dL. ¿Cuál es la estrategia correcta?
++ Evaluación hepatobiliar urgente y Kasai temprano si se confirma atresia
+- Observar hasta los 3 meses por probable ictericia por leche materna
+- Fototerapia y control de bilirrubina semanal
+- Fenobarbital durante un mes y repetir estudios
+= La acolia persistente con bilirrubina directa alta es atresia biliar hasta demostrar lo contrario. Se realizan ultrasonido, biopsia y colangiografía en días, no en semanas.
+
+@2 2 HOLCOMB,CHOL17
+¿Qué tipo anatómico de atresia biliar es el más frecuente y qué implica?
++ Tipo III, obliteración hasta el hilio hepático
+- Tipo I, obliteración limitada al colédoco
+- Tipo II, obliteración del conducto hepático
+- Tipo V, dilatación de los conductos intrahepáticos
+= Cerca de 90 % son tipo III, sin conductos macroscópicos en el hilio, por lo que se hace portoenterostomía y no una anastomosis mucosa con mucosa.
+
+@2 3 HOLCOMB,ZIEGLER
+En la portoenterostomía de Kasai, ¿dónde debe seccionarse el cono fibroso del hilio?
++ Al ras de la cápsula, por detrás de la bifurcación portal
+- A 2 cm por debajo de la placa hiliar
+- Dentro del parénquima hepático, a 1 cm de profundidad
+- A nivel del conducto cístico
+= El corte al ras expone los conductillos permeables sin lesionar el parénquima, que cicatrizaría. La disección se extiende a los lados hasta la entrada de los vasos. La Y de Roux mide al menos 40 cm.
+
+@2 2 HOLCOMB,CHOL17
+Lactante operada de Kasai hace 3 meses que presenta fiebre, ictericia nueva y heces claras. ¿Cuál es el diagnóstico y tratamiento?
++ Colangitis; antibióticos intravenosos con cobertura entérica
+- Rechazo hepático; pulsos de esteroide
+- Hepatitis por citomegalovirus; ganciclovir
+- Oclusión mecánica de la Y de Roux; laparotomía inmediata
+= La colangitis ocurre en la mitad de los pacientes en los primeros dos años y deteriora el drenaje. Todo niño con Kasai y fiebre sin foco debe evaluarse y tratarse pronto.
+
+@2 2 CHOLEDOCO14,HOLCOMB
+Niña de 4 años con quiste de colédoco tipo I. ¿Cuál es el tratamiento de elección?
++ Resección del quiste con hepaticoyeyunostomía
+- Cistoduodenostomía sin resecar el quiste
+- Drenaje percutáneo y vigilancia anual
+- Esfinterotomía endoscópica aislada
+= La derivación sin resección deja mucosa con riesgo de colangitis, litiasis y cáncer. La resección completa hasta la unión pancreatobiliar reduce ese riesgo.
+
+@2 3 TODANI,CHOLEDOCO14
+Escolar de 6 años con dolor e ictericia. Se muestra la colangiorresonancia. ¿Qué tipo de Todani corresponde?
+!cir coledoco
++ Tipo IVa
+- Tipo I
+- Tipo III
+- Tipo V
+= Hay dilatación extrahepática y de los conductos intrahepáticos. El tipo I es solo extrahepático, el III es el coledococele y el V (Caroli) es exclusivamente intrahepático.
+
+@2 3 PANC18,HOLCOMB
+Niño de 8 años con seudoquiste pancreático de 9 cm en contacto con la pared gástrica, 7 semanas después de un trauma, con vómito y dolor. ¿Cuál es el tratamiento preferido?
++ Cistogastrostomía endoscópica
+- Aspiración simple con aguja
+- Pancreatectomía distal de rutina
+- Drenaje externo permanente
+= Un seudoquiste maduro (más de 4–6 semanas), sintomático y adherido al estómago se drena por vía endoscópica, o laparoscópica si no está disponible. Los pequeños asintomáticos se vigilan.
+
+@2 2 HOLCOMB,WYLLIE
+Adolescente de 14 años con colelitiasis, ictericia y colédoco de 10 mm con un cálculo distal. ¿Cuál es la secuencia más aceptada?
++ Colangiografía endoscópica y después colecistectomía
+- Colecistectomía aislada y observar el cálculo
+- Derivación biliodigestiva en Y de Roux
+- Ácido ursodesoxicólico por 6 meses
+= Se extrae el cálculo por endoscopia y se retira la vesícula en la misma hospitalización. La exploración laparoscópica del colédoco es alternativa en centros con experiencia.
+
+@2 3 BAVENO16,HOLCOMB
+Niño de 4 años con hematemesis, esplenomegalia y pruebas de función hepática normales. Tuvo catéter umbilical venoso en el periodo neonatal. ¿Cuál es la causa más probable?
++ Trombosis de la vena porta con cavernomatosis
+- Cirrosis por deficiencia de alfa-1-antitripsina
+- Fibrosis hepática congénita
+- Síndrome de Budd-Chiari
+= La obstrucción extrahepática de la porta es causa principal de hipertensión portal con hígado sano en niños. El Doppler muestra el cavernoma. La fibrosis hepática congénita se asocia con enfermedad renal quística.
+
+@3 4 HOLCOMB,CHOL17
+Lactante de 5 semanas con atresia biliar, poliesplenia, vena porta preduodenal y ausencia de la vena cava inferior retrohepática. ¿Cómo se denomina esta forma y qué implica?
++ Variante embrionaria o sindrómica, con peor pronóstico
+- Variante perinatal, con mejor pronóstico
+- Variante quística, que no requiere Kasai
+- Síndrome de Alagille, de tratamiento médico exclusivo
+= La atresia biliar con malformación esplénica aparece en cerca de 10 %. Se asocia con malrotación y cardiopatía y exige identificar las variantes vasculares antes de disecar el hilio.
+
+@3 3 SHNEIDER16,HOLCOMB
+Lactante operada de Kasai a los 50 días. A los 3 meses de la cirugía la bilirrubina total es de 8 mg/dL, con ascitis y falla de crecimiento. ¿Qué procede?
++ Referir a evaluación de trasplante hepático
+- Repetir la portoenterostomía de inmediato
+- Agregar esteroide en dosis alta
+- Esperar hasta el año de edad
+= Una bilirrubina que no baja de 2 mg/dL a los 3 meses predice falla del hígado propio en los siguientes dos años. Reoperar sin drenaje previo no mejora el resultado y complica el trasplante.
+
+@3 4 CHOLEDOCO14,HOLCOMB
+RN con ictericia directa, heces blancas y quiste subhepático de 1.5 cm sin cambios de tamaño; los conductos intrahepáticos no están dilatados y la vesícula es pequeña. ¿Cuál es el diagnóstico más probable?
++ Atresia biliar quística
+- Quiste de colédoco tipo I
+- Duplicación duodenal
+- Quiste hepático simple
+= En el quiste de colédoco hay vesícula normal, dilatación intrahepática y el quiste crece. La atresia quística requiere Kasai temprano; tratarla como quiste electivo retrasa el drenaje.
+
+@3 4 CHOL17,WYLLIE
+Lactante con colestasis, frente amplia, soplo por estenosis pulmonar periférica, vértebras en mariposa y biopsia con escasez de conductos. ¿Qué conducta debe evitarse?
++ Portoenterostomía de Kasai
+- Vitaminas liposolubles
+- Ácido ursodesoxicólico
+- Estudio genético de JAG1
+= Es el síndrome de Alagille. La portoenterostomía no mejora el flujo y se asocia con peor evolución hepática. La colangiografía puede mostrar conductos hipoplásicos que se confunden con atresia.
+
+@3 4 REX98,BAVENO16
+Niña de 7 años con trombosis de la vena porta extrahepática, hígado sano, hiperesplenismo y receso de Rex permeable. ¿Qué procedimiento restituye el flujo portal fisiológico?
++ Derivación mesoportal (meso-Rex)
+- Derivación esplenorrenal distal
+- Derivación portocava laterolateral
+- Esplenectomía con desvascularización
+= El injerto, por lo general de vena yugular interna, lleva sangre mesentérica a la porta izquierda. Corrige la hipertensión y mejora coagulación, crecimiento y función cognitiva. Las otras derivaciones desvían sangre del hígado.
+
+@3 4 HOLCOMB,PURI
+Lactante de 5 semanas con distensión progresiva, ictericia leve fluctuante, heces claras y ascitis teñida de bilis. ¿Cuál es el diagnóstico y el sitio habitual de la lesión?
++ Perforación espontánea de la vía biliar, en la unión del cístico
+- Atresia biliar rota, en la placa hiliar
+- Quiste de colédoco roto, en su porción intrapancreática
+- Perforación duodenal, en la segunda porción
+= La perforación suele localizarse en la cara anterior de la unión del cístico con el colédoco. Se trata con colangiografía y drenaje; el cierre espontáneo es común si no hay obstrucción distal.
+
+@3 4 PANC18,WYLLIE
+Adolescente de 13 años con cuatro episodios de pancreatitis; la colangiorresonancia muestra drenaje dominante del conducto dorsal por la papila menor. ¿Qué tratamiento inicial se considera?
++ Esfinterotomía endoscópica de la papila menor
+- Pancreatoduodenectomía
+- Pancreatectomía total con autotrasplante
+- Colecistectomía aislada
+= Es páncreas divisum, presente en 5–10 % de la población. Antes de atribuirle la pancreatitis se buscan causas genéticas (PRSS1, SPINK1, CFTR). La terapia endoscópica se ofrece en casos recurrentes.
+
+@3 4 CHI23,HOLCOMB
+Lactante de 6 semanas con hipoglucemia e insulina elevada que no responde a diazóxido. La tomografía con 18F-DOPA muestra captación focal en el cuerpo del páncreas. ¿Cuál es el tratamiento?
++ Resección limitada de la lesión focal
+- Pancreatectomía de 95 % o más
+- Octreótido de por vida como única opción
+- Pancreatoduodenectomía
+= En el hiperinsulinismo focal la resección guiada por imagen y patología transoperatoria cura sin causar diabetes. La pancreatectomía casi total se reserva para la forma difusa refractaria.
+
+@3 3 HOLCOMB,NELSON
+Niño de 9 años con fiebre, dolor en hipocondrio derecho y absceso hepático de 6 cm en el lóbulo derecho; serología positiva para Entamoeba histolytica. ¿Cuál es el tratamiento inicial?
++ Metronidazol, seguido de un amebicida luminal
+- Drenaje quirúrgico abierto inmediato
+- Resección hepática segmentaria
+- Albendazol y aspiración con salina hipertónica
+= La mayoría responde en 72 horas. Se drena si no mejora, si hay riesgo de rotura, si se localiza en el lóbulo izquierdo cerca del pericardio o si hay duda de absceso piógeno.
+
+@3 3 NELSON,HOLCOMB
+Niño de 3 años con fiebre de 6 días, conjuntivitis, labios fisurados y masa dolorosa en hipocondrio derecho. El ultrasonido muestra vesícula muy distendida sin cálculos ni pared engrosada. ¿Cuál es la conducta respecto a la vesícula?
++ Observación, mientras se trata la enfermedad de Kawasaki
+- Colecistectomía laparoscópica urgente
+- Colecistostomía percutánea
+- Colangiografía endoscópica con esfinterotomía
+= El hidrops vesicular se asocia con Kawasaki y otras infecciones, y se resuelve al tratar la enfermedad. La colecistitis alitiásica, con pared gruesa y sepsis, sí puede requerir drenaje.
+
+@4 3 HOLCOMB,SSC20
+Lactante de 7 meses operada de Kasai, con fiebre de 39.8 °C, ictericia creciente, llenado capilar de 4 segundos e hipotensión. ¿Cuál es la conducta inicial?
++ Reanimación y antibiótico intravenoso en la primera hora
+- Antibiótico oral y cita en 48 horas
+- Colangiografía percutánea antes de iniciar antibióticos
+- Esteroide en dosis de choque
+= La colangitis puede progresar a choque séptico. Se cubren enterobacterias y enterococo (por ejemplo, piperacilina con tazobactam) tras los hemocultivos. Una nueva ictericia persistente obliga a revisar la Y de Roux.
+
+@4 3 BAVENO16,PCC
+Niña de 6 años con cavernomatosis portal, hematemesis masiva y choque. Tras reponer volumen, ¿qué conjunto de medidas se recomienda antes de la endoscopia?
++ Octreótido, ceftriaxona y transfusión restrictiva
+- Propranolol intravenoso y plasma en exceso
+- Vitamina K como único tratamiento
+- Esplenectomía de urgencia
+= El octreótido reduce el flujo esplácnico y el antibiótico disminuye infección y resangrado. La meta de hemoglobina de 7–8 g/dL evita elevar la presión portal. Después se ligan las várices por endoscopia.
+
+@4 3 PANC18
+Adolescente de 12 años con pancreatitis aguda, frecuencia cardiaca de 140, hematocrito de 48 % y diuresis baja. ¿Qué manejo de las primeras 24–48 horas tiene mejor respaldo?
++ Cristaloide generoso y nutrición enteral temprana
+- Ayuno de 7 días con nutrición parenteral total
+- Imipenem profiláctico por 14 días
+- Necrosectomía quirúrgica temprana
+= La guía de la NASPGHAN recomienda líquidos a 1.5–2 veces el mantenimiento tras corregir la hipovolemia e iniciar alimentación enteral en 48–72 horas. El antibiótico se reserva para infección demostrada.
+
+@4 3 REDBOOK24,HOLCOMB
+Niño de 5 años, esplenectomizado hace 2 años, con fiebre de 39 °C de 3 horas, sin foco y con buen aspecto. ¿Cuál es la conducta?
++ Hemocultivo y ceftriaxona inmediata con vigilancia
+- Antitérmico y cita al día siguiente
+- Amoxicilina oral si persiste 72 horas
+- Aplicar vacuna antineumocócica y egresar
+= La sepsis posesplenectomía puede ser mortal en 24 horas aunque el niño luzca bien y esté vacunado. Se trata en la primera hora, sin esperar resultados.
+
+@5 2 CHOL17,HOLCOMB
+Lactante de 5 semanas con colestasis y gammagrama hepatobiliar. ¿Qué resultado descarta razonablemente la atresia biliar?
++ Paso del trazador al intestino
+- Captación hepática lenta
+- Ausencia de excreción a las 24 horas
+- Excreción renal del trazador
+= El paso al intestino demuestra permeabilidad. La falta de excreción no es específica, porque también ocurre en hepatitis neonatal grave. El fenobarbital previo mejora la prueba, pero no debe retrasar el diagnóstico.
+
+@5 2 CHOL17,HOLCOMB
+En un lactante con colestasis, ¿qué signo del ultrasonido apoya la atresia biliar?
++ Cordón triangular ecogénico en el hilio
+- Dilatación de los conductos intrahepáticos
+- Vesícula grande que se contrae tras comer
+- Barro biliar móvil
+= El signo corresponde al remanente fibroso junto a la bifurcación portal. La vesícula ausente, pequeña o irregular también orienta. Un ultrasonido normal no descarta la enfermedad.
+
+@5 3 START14
+¿Qué mostró el ensayo START sobre esteroides en dosis alta después de la portoenterostomía?
++ Sin mejoría significativa del drenaje a los 6 meses
+- Duplicación de la supervivencia con hígado propio
+- Menos colangitis y mejor crecimiento
+- Beneficio solo en mayores de 90 días
+= No hubo diferencia significativa en drenaje biliar ni en supervivencia con hígado propio a los 2 años. Los eventos graves aparecieron antes en el grupo con esteroides.
+
+@5 3 SHNEIDER16
+Después de un Kasai, ¿qué resultado a los 3 meses se asocia con buena supervivencia con hígado propio?
++ Bilirrubina total menor de 2 mg/dL
+- Fosfatasa alcalina normal
+- Transaminasas menores de 200 U/L
+- Albúmina mayor de 3 g/dL
+= Los niños que alcanzan menos de 2 mg/dL en los primeros 3 meses tienen supervivencia con hígado propio a 2 años cercana a 86 %, contra 20 % en quienes no la alcanzan.
+
+@5 3 CHOLEDOCO14,HOLCOMB
+¿Qué anomalía explica la mayoría de los quistes de colédoco y su riesgo de cáncer?
++ Unión pancreatobiliar anómala con conducto común largo
+- Ausencia de esfínter de Oddi
+- Páncreas anular con estenosis del duodeno distal
+- Ligadura congénita del cístico
+= El reflujo de jugo pancreático eleva la amilasa biliar, inflama y debilita la pared. La unión anómala sin dilatación también confiere riesgo, sobre todo de cáncer de vesícula.
+
+@5 3 CHOLEDOCO14,HOLCOMB
+Adolescente con colangitis de repetición y dilataciones saculares limitadas a los conductos intrahepáticos del lóbulo izquierdo. ¿Cuál es el tratamiento más adecuado?
++ Hepatectomía izquierda
+- Resección del colédoco y hepaticoyeyunostomía
+- Esfinterotomía endoscópica repetida
+- Antibiótico profiláctico de por vida
+= Es la enfermedad de Caroli (Todani V) localizada. La afección difusa con colangitis o fibrosis hepática puede requerir trasplante. Persiste riesgo de colangiocarcinoma.
+
+@5 2 HOLCOMB,NELSON
+Niño de 8 años con anemia de células falciformes, cálculos vesiculares y cólicos de repetición. ¿Cuál es la conducta recomendada?
++ Colecistectomía laparoscópica electiva
+- Colecistostomía percutánea
+- Litotricia extracorpórea
+- Esperar a que presente colecistitis
+= La cirugía electiva, con hidratación, calor y transfusión preoperatoria según protocolo, tiene menos complicaciones que la urgente. También evita confundir una crisis abdominal con colecistitis.
+
+@5 3 HOLCOMB,MATTEI
+Niño de 4 años con esferocitosis grave dependiente de transfusión. ¿Qué ventaja tiene la esplenectomía parcial?
++ Reduce la hemólisis y conserva función inmunitaria
+- Elimina la necesidad de vacunación
+- Evita para siempre la reoperación y la litiasis
+- Cura el defecto de la membrana
+= Conservar 10–20 % del bazo mantiene la fagocitosis. El remanente crece y algunos pacientes requieren completar la esplenectomía o colecistectomía después.
+
+@5 3 HOLCOMB,MATTEI
+Niña de 7 años con dolor abdominal intermitente y una masa móvil; la tomografía muestra bazo en la pelvis, viable, con pedículo largo enrollado. ¿Cuál es el tratamiento?
++ Detorsión y esplenopexia
+- Esplenectomía de rutina
+- Observación con restricción de deportes
+- Embolización de la arteria esplénica
+= El bazo errante carece de ligamentos. La fijación en una bolsa extraperitoneal o con malla conserva su función. La esplenectomía se reserva para el infarto.
+
+@5 3 HOLCOMB,MATTEI
+Adolescente con quiste esplénico no parasitario de 9 cm y dolor. ¿Cuál es el tratamiento que conserva función con baja recurrencia?
++ Esplenectomía parcial que incluya el quiste
+- Aspiración percutánea repetida
+- Esplenectomía total de manera sistemática
+- Albendazol por 3 meses
+= Los quistes epiteliales grandes o sintomáticos se tratan con esplenectomía parcial o destechamiento amplio. La aspiración y la fenestración limitada recurren. Debe descartarse hidatidosis antes de puncionar.
+
+@5 3 PIZZO,HOLCOMB
+Adolescente de 15 años con masa sólida y quística de 7 cm en la cola del páncreas, bien delimitada, y marcadores normales. ¿Cuál es el tumor más probable y su tratamiento?
++ Tumor sólido seudopapilar; resección completa
+- Adenocarcinoma ductal; quimioterapia paliativa
+- Pancreatoblastoma; observación
+- Seudoquiste; drenaje endoscópico
+= El tumor de Frantz predomina en mujeres jóvenes, es de bajo grado y la resección con conservación del bazo, si es posible, cura a más de 95 %. El pancreatoblastoma ocurre en niños pequeños con alfafetoproteína alta.
+
+@5 3 BAVENO16,HOLCOMB
+Adolescente con cirrosis compensada y sangrado por várices que recurre pese a ligaduras repetidas, sin datos para trasplante próximo. ¿Qué derivación conserva en parte el flujo portal?
++ Esplenorrenal distal
+- Portocava terminolateral
+- Mesocava de calibre amplio
+- Portoatrial
+= La derivación selectiva de Warren descomprime las várices a través del bazo y mantiene el flujo mesentérico hacia el hígado, con menos encefalopatía que las derivaciones totales.
+
+@6 4 HOLCOMB,WYLLIE
+Niña de 8 años con cirrosis por atresia biliar, cianosis, acropaquia y saturación que cae al ponerse de pie. El ecocardiograma con burbujas es positivo tardío. ¿Cuál es el tratamiento definitivo?
++ Trasplante hepático
+- Embolización de fístulas pulmonares
+- Oxígeno domiciliario permanente
+- Derivación portosistémica
+= Es el síndrome hepatopulmonar, por dilatación vascular intrapulmonar. El trasplante lo revierte en la mayoría. Una derivación portosistémica lo agravaría.
+
+@6 4 HOLCOMB,WYLLIE
+En el trasplante hepático de donante vivo para un lactante de 8 kg, ¿qué segmentos se utilizan por lo general?
++ II y III
+- V y VI
+- IV y VIII
+- VI y VII
+= El segmento lateral izquierdo aporta masa suficiente con bajo riesgo para el donante. Un injerto mayor de 4 % del peso del receptor puede causar síndrome de injerto grande y requerir cierre abdominal diferido.
+
+@6 3 HOLCOMB,PIZZO
+Según la segmentación de Couinaud, ¿qué segmentos comprende una hepatectomía derecha?
++ V, VI, VII y VIII
+- IV, V y VI
+- I, II, III y IV
+- IV, V, VI, VII y VIII
+= El plano principal corre de la fosa vesicular a la cava y sigue la vena hepática media. Agregar el segmento IV define la trisegmentectomía derecha.
+
+@6 4 CHI23,HOLCOMB
+Lactante con hiperinsulinismo difuso por variantes bialélicas de ABCC8, refractario a tratamiento médico. ¿Cuál es la principal secuela a largo plazo de la pancreatectomía casi total?
++ Diabetes mellitus
+- Obstrucción duodenal
+- Pancreatitis crónica
+- Hipertensión portal
+= La resección de 95–98 % no siempre controla la hipoglucemia y la mayoría desarrolla diabetes hacia la adolescencia, además de insuficiencia exocrina. Por eso se agota antes el tratamiento con octreótido y alimentación continua.
+
+@6 4 TODANI,CHOLEDOCO14
+Niño de 10 años con pancreatitis recurrente; la endoscopia muestra una dilatación quística intraduodenal del colédoco distal de 1.5 cm. ¿Cuál es el tratamiento de primera elección?
++ Esfinterotomía endoscópica con destechamiento
+- Resección de la vía biliar extrahepática
+- Pancreatoduodenectomía
+- Hepatectomía izquierda
+= El coledococele (Todani III) tiene bajo riesgo de malignidad y responde al drenaje endoscópico. Los mayores de 3 cm pueden requerir resección transduodenal.
+
+@6 4 PANC18,WYLLIE
+Adolescente con ictericia obstructiva indolora y páncreas aumentado «en salchicha», sin masa. ¿Qué tratamiento evita una cirugía innecesaria?
++ Esteroide, tras confirmar pancreatitis autoinmune
+- Antibiótico, tras confirmar absceso
+- Quimioterapia, tras confirmar linfoma
+- Enzimas pancreáticas como único tratamiento
+= La pancreatitis autoinmune simula una neoplasia. En niños la IgG4 puede ser normal. La biopsia guiada por ultrasonido endoscópico apoya el diagnóstico y la respuesta al esteroide es rápida.
+
+@6 4 WYLLIE,HOLCOMB
+Adolescente de 16 años con pancreatitis hereditaria por PRSS1, dolor diario y conducto pancreático de 9 mm con cálculos. ¿Qué cirugía de drenaje se considera?
++ Pancreatoyeyunostomía longitudinal
+- Esfinteroplastia de la papila mayor
+- Gastroyeyunostomía
+- Coledocoduodenostomía
+= La operación de Puestow modificada drena un conducto mayor de 6–7 mm y conserva parénquima. Reduce dolor y hospitalizaciones, pero no el riesgo de cáncer de páncreas.
+
+@6 4 WYLLIE,PANC18
+Niña de 12 años con pancreatitis crónica genética, dolor incapacitante, conducto fino y fracaso endoscópico. ¿Qué ventaja ofrece la pancreatectomía total con autotrasplante de islotes?
++ Alivia el dolor y reduce la gravedad de la diabetes
+- Evita la insuficiencia exocrina
+- Garantiza independencia permanente de insulina
+- Corrige el defecto genético
+= Los islotes propios se infunden por la porta. Los niños pequeños logran mejor función del injerto. Todos requieren enzimas pancreáticas y cerca de la mitad necesita algo de insulina.
+
+@6 4 HOLCOMB,WYLLIE
+Lactante en el tercer día posterior a un trasplante hepático con elevación brusca de transaminasas y ausencia de flujo arterial en el Doppler. ¿Cuál es la conducta?
++ Reexploración urgente para revascularizar
+- Biopsia hepática y pulsos de esteroide
+- Anticoagulación oral ambulatoria
+- Repetir el Doppler en 72 horas
+= La trombosis temprana de la arteria hepática causa necrosis biliar y pérdida del injerto. La trombectomía en horas puede salvarlo; si no, se enlista de urgencia para retrasplante.
+
+@6 4 HOLCOMB,WYLLIE
+Niña de 6 años con amonio alto, nódulos hepáticos y drenaje directo de la vena mesentérica a la cava, sin ramas portales intrahepáticas. ¿Cuál es el diagnóstico?
++ Malformación de Abernethy
+- Cavernomatosis portal
+- Fístula arterioportal
+- Síndrome de Budd-Chiari
+= La derivación portosistémica congénita extrahepática causa encefalopatía, síndrome hepatopulmonar y tumores. Si hay ramas intrahepáticas rudimentarias puede cerrarse; si no, se valora trasplante.
+
+@6 4 WYLLIE,HOLCOMB
+Niño de 4 años con colestasis intrahepática familiar progresiva tipo 2, prurito intratable y sin cirrosis. ¿Qué procedimiento quirúrgico reduce los ácidos biliares?
++ Derivación biliar externa parcial
+- Portoenterostomía de Kasai
+- Resección de la vía biliar principal
+- Derivación portosistémica
+= Desvía parte de la bilis de la vesícula a la piel mediante un asa de yeyuno. Los inhibidores del transportador ileal de ácidos biliares son hoy la alternativa médica.
+
+@6 4 WYLLIE,HOLCOMB
+¿Qué variables incluye la escala PELD clásica para priorizar el trasplante hepático en menores de 12 años?
++ Bilirrubina, INR, albúmina, edad y crecimiento
+- Creatinina, sodio, bilirrubina e INR
+- Ascitis, encefalopatía, albúmina y plaquetas
+- Amonio, transaminasas, glucosa y edad
+= A diferencia del MELD, el PELD clásico no considera la creatinina y agrega crecimiento y edad. Versiones recientes incorporan la función renal. Algunas indicaciones, como el hepatoblastoma, reciben puntos de excepción.
+
+@6 4 BAVENO16,REX98
+Antes de indicar una derivación meso-Rex en un niño con cavernomatosis, ¿qué estudio define mejor la permeabilidad del sistema portal intrahepático?
++ Portografía retrógrada transyugular
+- Gammagrama hepatoesplénico con tecnecio
+- Elastografía hepática
+- Serie esofagogastroduodenal
+= La portografía en cuña por vía transyugular muestra el receso de Rex y la porta izquierda, y permite biopsia y medición de presiones. El hígado debe ser sano y conviene descartar trombofilia.

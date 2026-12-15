@@ -1,0 +1,335 @@
+@1 2 IVF18,NELSON
+¿Cuál es el requerimiento hídrico de mantenimiento en 24 horas de un niño de 18 kg según Holliday y Segar?
++ 1,400 mL
+- 900 mL
+- 1,800 mL
+- 2,200 mL
+= Son 100 mL/kg por los primeros 10 kg (1,000 mL) más 50 mL/kg por los siguientes 8 kg (400 mL). Arriba de 20 kg se agregan 20 mL/kg.
+
+@1 2 IVF18
+¿Qué solución de mantenimiento recomienda la Academia Americana de Pediatría en niños hospitalizados de 28 días a 18 años, incluido el periodo posoperatorio?
++ Isotónica con potasio y dextrosa
+- Hipotónica con 30 mEq/L de sodio
+- Dextrosa al 5 % en agua
+- Hipertónica al 3 %
+= Las soluciones isotónicas reducen la hiponatremia intrahospitalaria, porque el dolor, la cirugía y la enfermedad elevan la hormona antidiurética y limitan la excreción de agua libre.
+
+@1 1 ASA23
+Lactante de 5 meses alimentado con leche materna que se operará de forma electiva. ¿Cuál es el ayuno mínimo recomendado para la leche materna?
++ 4 horas
+- 2 horas
+- 6 horas
+- 8 horas
+= Líquidos claros, 2 horas; leche materna, 4; fórmula y comida ligera, 6. Prolongar el ayuno causa hipoglucemia, deshidratación e irritabilidad sin mayor seguridad.
+
+@1 2 PROF13,SSI17
+¿Cuándo debe administrarse la cefazolina como profilaxis quirúrgica?
++ En los 60 minutos previos a la incisión
+- Al cerrar la herida
+- La noche anterior a la cirugía
+- Dos horas después de la incisión
+= El objetivo es tener concentración tisular al incidir. La dosis pediátrica es 30 mg/kg y se repite a las 4 horas si la cirugía continúa o hay sangrado importante. No se prolonga después del cierre en heridas limpias.
+
+@1 2 HOLCOMB,PCC
+¿Cuál es el volumen sanguíneo circulante aproximado de un RN de término?
++ 80 a 90 mL/kg
+- 40 a 50 mL/kg
+- 60 a 65 mL/kg
+- 120 a 130 mL/kg
+= En el prematuro es de 90–100 mL/kg y en el niño mayor de 70–75 mL/kg. En un RN de 3 kg, perder 30 mL ya es más de 10 % del volumen, por lo que se cuantifica cada gasa.
+
+@2 3 HOLCOMB,PCC
+Lactante nacido a las 28 semanas, hoy con 48 semanas de edad posmenstrual y hemoglobina de 8.9 g/dL, operado de hernia inguinal con anestesia general. ¿Qué debe planearse?
++ Hospitalización con monitoreo de apnea
+- Alta a las 2 horas si tolera la vía oral
+- Alta con oxígeno domiciliario
+- Observación solo si vomita
+= El riesgo de apnea posoperatoria es mayor antes de las 55–60 semanas posmenstruales y con anemia. Se vigila al menos 12–24 horas. La anestesia regional en paciente despierto reduce la apnea temprana.
+
+@2 2 PCC,NUTR17
+Adolescente desnutrida que inicia nutrición parenteral completa después de una cirugía; a los 3 días presenta debilidad, arritmia y fósforo de 0.9 mg/dL. ¿Cuál es el diagnóstico?
++ Síndrome de realimentación
+- Insuficiencia suprarrenal
+- Sepsis por catéter
+- Hiperglucemia por dextrosa
+= La insulina desplaza fósforo, potasio y magnesio al interior celular. Se previene iniciando con pocas calorías, tiamina y reposición de electrólitos con vigilancia diaria.
+
+@2 2 TRIPICU,PCC
+Niño de 5 años posoperado, hemodinámicamente estable en terapia intensiva, con hemoglobina de 7.6 g/dL. ¿Cuál es la conducta respecto a la transfusión?
++ No transfundir si está estable y sin sangrado
+- Transfundir hasta 10 g/dL
+- Transfundir hasta 12 g/dL
+- Transfundir plasma y plaquetas como prevención
+= El ensayo TRIPICU mostró que un umbral de 7 g/dL es tan seguro como el de 9.5 g/dL en niños críticos estables y reduce la exposición a eritrocitos. No se aplica a sangrado activo, choque o cardiopatía cianógena.
+
+@2 2 HOLCOMB,OGRADY11
+¿Dónde debe quedar la punta de un catéter venoso central colocado por vena yugular en un niño?
++ En la unión de la cava superior con la aurícula derecha
+- En el ventrículo derecho
+- En la vena subclavia contralateral o en la yugular alta
+- En la parte media de la vena yugular
+= La posición en la unión cavoauricular reduce trombosis y disfunción. Más abajo hay riesgo de arritmia y perforación, en especial en el RN; más arriba aumentan trombosis y extravasación.
+
+@2 2 SSC20
+Niña de 4 años con choque séptico abdominal en un hospital con terapia intensiva. ¿Cómo se administra el líquido en la primera hora?
++ Bolos de 10–20 mL/kg con reevaluación frecuente
+- Un bolo único de 100 mL/kg
+- Solo mantenimiento, para evitar edema
+- Albúmina al 25 % como primer líquido en bolo
+= Se prefieren cristaloides balanceados y se suspenden si aparecen hepatomegalia, estertores o signos de sobrecarga. Donde no hay terapia intensiva y no existe hipotensión, se evita el bolo.
+
+@3 3 IAH13
+Lactante de 8 meses con cierre abdominal a tensión, oliguria, aumento de presión inspiratoria y presión intravesical de 16 mmHg. ¿Cuál es la interpretación según el consenso?
++ Síndrome compartimental: más de 10 mmHg con falla orgánica nueva
+- Presión normal en lactantes ventilados
+- Hipertensión leve que no requiere ninguna conducta por ahora
+- No es diagnóstico hasta superar 30 mmHg
+= En pediatría el umbral es menor que en el adulto (20 mmHg). Se intenta sedación, descompresión gástrica y evacuación de líquido; si persiste la disfunción, se abre el abdomen con cierre temporal.
+
+@3 3 PCC,HOLCOMB
+Niña de 9 años con enfermedad de Crohn que toma prednisona desde hace 5 meses; presenta hipotensión refractaria a líquidos durante una resección intestinal. ¿Qué fármaco falta?
++ Hidrocortisona intravenosa
+- Dexametasona nebulizada
+- Vasopresina como primer fármaco
+- Bicarbonato de sodio
+= La supresión del eje hipotálamo-hipófisis-suprarrenal exige dosis de estrés (hidrocortisona 50 mg/m² al inducir y después 50–100 mg/m²/día). Se sospecha ante hipotensión, hipoglucemia e hiponatremia.
+
+@3 3 TAPS,HOLCOMB
+Niño de 7 años con anemia de células falciformes (SS), hemoglobina de 7.2 g/dL, programado para esplenectomía. ¿Qué preparación reduce las complicaciones perioperatorias?
++ Transfusión simple hasta hemoglobina cercana a 10 g/dL
+- Exanguinotransfusión sistemática en todos los casos
+- Ninguna transfusión, solo oxígeno
+- Transfusión hasta 14 g/dL
+= El ensayo TAPS mostró menos eventos, sobre todo síndrome torácico agudo, con transfusión preoperatoria en cirugía de riesgo bajo o medio. Superar 10–11 g/dL aumenta la viscosidad. Se agregan hidratación, calor y espirometría.
+
+@3 4 PALICC23,PCC
+Niño de 6 años y 20 kg con síndrome de dificultad respiratoria aguda grave después de una peritonitis. ¿Qué estrategia ventilatoria es congruente con la guía PALICC-2?
++ Volumen de 6–8 mL/kg y meseta de 28 cmH₂O o menos
+- Volumen de 12 mL/kg para normalizar la PaCO₂
+- Meseta de 38 cmH₂O con PEEP de 3 cmH₂O
+- FiO₂ de 1.0 sostenida para saturación de 100 %
+= Limitar volumen y presión reduce la lesión inducida por el ventilador. Se titula la PEEP según la FiO₂ y se aceptan saturaciones de 88–92 % en casos graves con pH mayor de 7.20.
+
+@4 3 MH15
+Niño de 5 años que, tras inducción con sevoflurano y succinilcolina, presenta rigidez, CO₂ espirado de 80 mmHg, taquicardia y temperatura de 39.6 °C en ascenso. ¿Cuál es el tratamiento específico?
++ Dantroleno intravenoso
+- Paracetamol rectal
+- Neostigmina con atropina
+- Verapamilo intravenoso
+= La hipertermia maligna exige suspender los agentes, hiperventilar con oxígeno al 100 %, dar dantroleno 2.5 mg/kg repetido y tratar hiperpotasemia y acidosis. El verapamilo con dantroleno causa colapso cardiovascular.
+
+@4 3 IVF18,PCC
+Niña de 3 años, 18 horas después de una apendicectomía con solución hipotónica, presenta convulsión. El sodio es de 117 mEq/L. ¿Cuál es el tratamiento inmediato?
++ Salina al 3 % en bolo de 3–5 mL/kg
+- Restricción de líquidos como única medida
+- Solución de Ringer lactato a mantenimiento
+- Desmopresina intravenosa
+= En la encefalopatía hiponatrémica se eleva el sodio 4–6 mEq/L con rapidez para detener la crisis. Después se corrige de forma lenta (no más de 8–10 mEq/L en 24 horas) para evitar desmielinización.
+
+@4 4 HOLCOMB,PCC
+RN con catéter central cuya punta está en la aurícula derecha, que presenta colapso súbito, ruidos apagados y bradicardia. ¿Cuál es la causa que debe tratarse de inmediato?
++ Taponamiento por perforación del catéter
+- Neumotórax a tensión izquierdo
+- Sepsis fulminante por el catéter
+- Hiperpotasemia por nutrición parenteral
+= Se detiene la infusión, se aspira por el catéter y se hace pericardiocentesis. El líquido suele ser la nutrición parenteral. Se previene verificando que la punta quede fuera de la silueta cardiaca en el RN.
+
+@4 4 HOLCOMB,PCC
+Durante la colocación de un catéter yugular se desconecta la aguja y el niño presenta hipotensión súbita, caída del CO₂ espirado y soplo en rueda de molino. ¿Cuál es la primera maniobra?
++ Decúbito izquierdo con cabeza baja y ocluir la entrada
+- Elevar el tórax a 45 grados
+- Puncionar el tórax derecho
+- Administrar heparina en bolo y retirar la guía
+= La embolia aérea obstruye la salida del ventrículo derecho. Se da oxígeno al 100 %, se aspira por el catéter si está en la aurícula y se inicia reanimación si hace falta. Se previene con Trendelenburg durante la punción.
+
+@4 2 PCC,NELSON
+Escolar que, minutos después de recibir cefazolina, presenta urticaria, sibilancias y presión de 60/30 mmHg. ¿Cuál es el primer fármaco?
++ Adrenalina intramuscular
+- Difenhidramina intravenosa
+- Hidrocortisona intravenosa
+- Salbutamol nebulizado
+= La dosis es 0.01 mg/kg en la cara lateral del muslo, repetida cada 5–15 minutos, más líquidos y oxígeno. El antihistamínico y el esteroide son complementarios y no revierten el choque.
+
+@4 3 PCC,HOLCOMB
+Durante la emersión anestésica un lactante presenta estridor que pasa a silencio, tiraje y saturación de 68 %. ¿Cuál es el manejo inicial?
++ Presión positiva con oxígeno al 100 % y tracción mandibular
+- Traqueostomía inmediata
+- Nebulización con budesonida y vigilancia en recuperación
+- Colocar cánula nasal a 2 L/min
+= Es un laringoespasmo. Si no cede se profundiza con propofol o se da succinilcolina con atropina. El riesgo es mayor con infección respiratoria reciente, secreciones y anestesia superficial.
+
+@4 4 LAPANES,PCC
+Lactante de 6 kg que recibió 6 mL de bupivacaína al 0.5 % en infiltración; minutos después convulsiona y presenta arritmia ventricular. ¿Qué tratamiento específico se administra?
++ Emulsión de lípidos al 20 %
+- Lidocaína intravenosa
+- Flumazenil intravenoso
+- Azul de metileno
+= Recibió 30 mg, es decir, 5 mg/kg, el doble del máximo de 2.5 mg/kg. Se da un bolo de 1.5 mL/kg de lípidos, se controlan las crisis con benzodiacepina y se usan dosis bajas de adrenalina.
+
+@4 3 SSC20
+Niño de 2 años con peritonitis y choque que persiste después de 60 mL/kg: extremidades frías, llenado de 6 segundos y disfunción miocárdica en el ecocardiograma. ¿Qué vasoactivo es apropiado?
++ Adrenalina
+- Fenilefrina
+- Nitroprusiato
+- Vasopresina como único fármaco
+= La guía sugiere adrenalina o noradrenalina antes que dopamina. Con disfunción miocárdica se prefiere adrenalina; con vasodilatación, noradrenalina. Puede iniciarse por vía periférica mientras se coloca el acceso central.
+
+@4 2 PALS20
+Niño de 20 kg en paro con actividad eléctrica sin pulso durante una cirugía abdominal. ¿Qué dosis intravenosa de adrenalina corresponde?
++ 0.2 mg (2 mL de la dilución 0.1 mg/mL)
+- 0.02 mg (0.2 mL de la dilución 0.1 mg/mL)
+- 2 mg (20 mL de la dilución 0.1 mg/mL)
+- 1 mg en dosis única sin repetir
+= Son 0.01 mg/kg cada 3–5 minutos. Se comprime de inmediato y se buscan causas reversibles; en quirófano, las más probables son hipovolemia, hipoxia, neumotórax a tensión, hiperpotasemia y embolia aérea.
+
+@4 4 PCC,HOLCOMB
+Varón de 4 años, caminador tardío con pantorrillas grandes, en paro con QRS ancho segundos después de recibir succinilcolina. ¿Qué tratamiento es prioritario junto con la reanimación?
++ Cloruro o gluconato de calcio
+- Dantroleno como primera dosis
+- Amiodarona en bolo
+- Sulfato de magnesio
+= La succinilcolina provoca rabdomiólisis e hiperpotasemia letal en la distrofia muscular no diagnosticada. Se da calcio, bicarbonato, insulina con glucosa e hiperventilación. Por eso no se usa de rutina en niños.
+
+@4 3 NELSON,PCC
+Escolar de 9 años con dolor abdominal difuso, vómito, respiración profunda, deshidratación y leucocitos de 19,000/µL, referido por apendicitis. La glucosa es de 480 mg/dL. ¿Qué procede primero?
++ Tratar la cetoacidosis y reexplorar el abdomen
+- Laparotomía inmediata
+- Laparoscopia diagnóstica en la siguiente hora
+- Tomografía contrastada urgente
+= La cetoacidosis causa dolor y leucocitosis que ceden al corregir la acidosis en horas. Si el dolor persiste o se localiza, se investiga apendicitis, que también puede desencadenarla.
+
+@4 3 HOLCOMB,PCC
+Niña de 5 años, 4 horas después de una hepatectomía, con frecuencia cardiaca de 175, presión de 68/40 mmHg, drenaje de 350 mL de sangre y hemoglobina que baja de 10 a 6 g/dL; la coagulación es normal. ¿Qué procede?
++ Transfundir y reexplorar de inmediato
+- Aumentar el drenaje con succión
+- Vitamina K y reevaluar en 12 horas
+- Tomografía y esperar el informe
+= El sangrado activo con coagulación normal es quirúrgico hasta demostrar lo contrario. La reanimación y el control del sangrado son simultáneos; retrasar la reexploración agrava la coagulopatía.
+
+@5 2 NUTR17
+En un niño grave con tubo digestivo funcional, ¿qué recomienda la guía SCCM/ASPEN sobre nutrición?
++ Nutrición enteral en las primeras 24–48 horas
+- Nutrición parenteral completa desde el primer día
+- Ayuno hasta retirar los vasoactivos
+- Proteína menor de 0.8 g/kg/día
+= La nutrición enteral temprana se asocia con mejor evolución. Se sugiere proteína de al menos 1.5 g/kg/día y no iniciar la parenteral en las primeras 24 horas en quienes pueden recibir la enteral.
+
+@5 2 PROF13
+Cirugía oncológica de 5 horas con profilaxis de cefazolina. ¿Cuándo se administra una segunda dosis transoperatoria?
++ A las 4 horas de la primera
+- Al cierre de la piel
+- A las 8 horas de la primera
+- No se requiere
+= Se repite cada dos vidas medias o si la pérdida de sangre es mayor de 25 mL/kg. En heridas limpias y limpias contaminadas no se prolonga después del cierre.
+
+@5 3 HOLCOMB,NELSON
+Niño con hemofilia A grave programado para orquidopexia. ¿Qué meta de factor VIII se busca antes de una cirugía mayor?
++ 80 a 100 %
+- 10 a 20 %
+- 30 a 40 %
+- 150 a 200 %
+= Se mantiene arriba de 50–60 % durante la primera semana. Antes se descartan inhibidores. Una unidad por kilogramo de factor VIII eleva la actividad cerca de 2 %.
+
+@5 2 HOLCOMB,PCC
+Niña con mielomeningocele que será operada por cuarta vez. ¿Qué precaución es obligatoria?
++ Quirófano libre de látex
+- Evitar cefalosporinas
+- Transfusión profiláctica
+- Ayuno de 12 horas
+= La exposición repetida sensibiliza hasta 30–60 % de los pacientes con espina bífida. La anafilaxia por látex suele aparecer 20–60 minutos después de iniciar la cirugía.
+
+@5 3 ELSO20,PCC
+¿Qué ventaja tiene el ECMO venovenoso sobre el venoarterial en la falla respiratoria neonatal?
++ Conserva el flujo pulsátil y evita ligar la carótida
+- Sostiene mejor un ventrículo con falla grave
+- No requiere anticoagulación
+- Elimina la recirculación
+= También disminuye la embolia sistémica y oxigena la circulación pulmonar. El venoarterial se prefiere cuando hay disfunción cardiaca grave. La recirculación es propia del venovenoso.
+
+@5 3 PCC,NELSON
+Niño con ileostomía de alto gasto y potasio de 2.5 mEq/L que no mejora pese a reposición adecuada. ¿Qué electrólito debe medirse y corregirse?
++ Magnesio
+- Cloro
+- Calcio total
+- Sodio urinario
+= La hipomagnesemia aumenta la excreción renal de potasio y vuelve refractaria la hipopotasemia. También causa hipocalcemia y arritmias.
+
+@5 3 PCC,IVF18
+Adolescente operada de escoliosis con sodio de 126 mEq/L, euvolemia, osmolaridad urinaria de 520 mOsm/kg y sodio urinario de 70 mEq/L, sin síntomas. ¿Cuál es el tratamiento inicial?
++ Restricción de líquidos
+- Salina al 3 % en bolo
+- Desmopresina
+- Dextrosa al 5 %
+= Es secreción inapropiada de hormona antidiurética. La salina hipertónica se reserva para síntomas neurológicos. En la pérdida cerebral de sal hay hipovolemia y se repone sodio y volumen.
+
+@5 2 PCC,NELSON
+Niño de 5 años operado de amigdalectomía y hernia. ¿Qué analgésico debe evitarse por el riesgo de depresión respiratoria en metabolizadores ultrarrápidos?
++ Codeína
+- Paracetamol
+- Ibuprofeno
+- Ketorolaco
+= La enzima CYP2D6 la convierte en morfina con velocidad variable. Está contraindicada en menores de 12 años, igual que el tramadol. Se prefiere analgesia multimodal con paracetamol, antiinflamatorio y bloqueo regional.
+
+@6 4 PCC
+Niño en terapia intensiva con lesión renal aguda que acumula 6 L de líquido; pesaba 30 kg al ingreso. ¿Qué porcentaje de sobrecarga tiene y qué implica?
++ 20 %; apoya iniciar terapia de reemplazo renal
+- 6 %; no modifica el pronóstico
+- 10 %; indica aumentar los líquidos y el diurético
+- 50 %; contraindica la hemofiltración
+= Sobrecarga = (ingresos − egresos en litros) / peso de ingreso × 100 = 6/30 = 20 %. A partir de 10 % debe restringirse el aporte y desde 15–20 % se valora la terapia continua.
+
+@6 4 HOLCOMB,NELSON
+Niña con enfermedad de Von Willebrand tipo 2B que será operada. ¿Qué fármaco puede causar trombocitopenia y suele evitarse?
++ Desmopresina
+- Ácido tranexámico
+- Concentrado de factor VIII/von Willebrand
+- Ácido aminocaproico
+= En el tipo 2B el factor tiene mayor afinidad por las plaquetas y liberarlo provoca agregación y consumo. Se usa concentrado con factor von Willebrand y antifibrinolítico.
+
+@6 4 ELSO20,PCC
+Lactante en ECMO venovenoso con saturación venosa del circuito en ascenso y saturación arterial en descenso. ¿Cuál es la explicación más probable?
++ Recirculación por posición de la cánula
+- Recuperación de la función pulmonar
+- Hemólisis por presión negativa
+- Falla del intercambiador de calor
+= La sangre oxigenada regresa al circuito sin llegar al paciente. Se corrige recolocando la cánula con ecocardiograma, ajustando el flujo o tratando la causa de mala venoclisis.
+
+@6 3 MTP15,PCC
+Niño que recibe 60 mL/kg de hemoderivados en una hora y presenta hipotensión con QT largo. ¿Qué alteración debe corregirse?
++ Hipocalcemia por citrato
+- Hipercalcemia por hemólisis
+- Hipermagnesemia por plasma
+- Hipernatremia por albúmina
+= El citrato quela el calcio ionizado, sobre todo con plasma y en hipotermia o disfunción hepática. Se da calcio guiado por calcio ionizado durante la transfusión masiva.
+
+@6 4 NUTR17
+En un adolescente quemado y en ventilación prolongada, ¿cuál es el método recomendado para determinar el gasto energético?
++ Calorimetría indirecta
+- Ecuación de Harris-Benedict con factor de 2
+- Balance de nitrógeno aislado
+- Prealbúmina semanal
+= Las ecuaciones predictivas son inexactas en el niño grave. Si no hay calorimetría se usan las de Schofield o la OMS sin factores de estrés, para evitar sobrealimentación con hipercapnia y esteatosis.
+
+@6 4 PCC,SSC20
+Lactante con choque frío, presión arterial normal, resistencias sistémicas altas y gasto cardiaco bajo pese a adrenalina. ¿Qué fármaco puede agregarse con volumen adecuado?
++ Milrinona
+- Fenilefrina
+- Vasopresina
+- Esmolol
+= Es inotrópico, lusitrópico y vasodilatador. Aumenta el gasto sin gran consumo de oxígeno. Se acumula en insuficiencia renal y puede causar hipotensión si falta volumen.
+
+@6 4 PCC
+Cuatro horas después de una transfusión de plasma, un niño presenta hipoxemia e infiltrados bilaterales, sin datos de sobrecarga y con ecocardiograma normal. ¿Cuál es el diagnóstico?
++ Lesión pulmonar aguda por transfusión
+- Sobrecarga circulatoria por transfusión
+- Reacción febril no hemolítica
+- Neumonía asociada al ventilador
+= La lesión pulmonar por transfusión aparece en las primeras 6 horas por anticuerpos del donador. El tratamiento es de soporte y se notifica al banco de sangre. En la sobrecarga hay hipertensión y responde a diurético.
+
+@6 4 PCC,ELSO20
+Niño en ECMO que requiere dosis crecientes de heparina sin alcanzar la anticoagulación. ¿Qué deficiencia explica la resistencia?
++ Antitrombina
+- Proteína S
+- Plasminógeno
+- Factor XIII
+= La heparina actúa al potenciar la antitrombina, que es baja en el RN y se consume en el circuito. Puede reponerse con concentrado o plasma, o cambiar a un inhibidor directo de trombina como la bivalirudina.

@@ -1,0 +1,111 @@
+@1 2 USERS,HOLCOMB
+En 100 niños con apendicitis confirmada, el ultrasonido fue positivo en 85. En 200 sin apendicitis, fue negativo en 190. ¿Cuál es la sensibilidad?
++ 85 %
+- 95 %
+- 89 %
+- 92 %
+= Sensibilidad = verdaderos positivos / enfermos = 85/100. La especificidad es 190/200 = 95 %. El valor predictivo positivo es 85/(85 + 10) = 89 %.
+
+@1 1 CHECKLIST
+¿Cuáles son los tres momentos de la lista de verificación de la seguridad de la cirugía de la OMS?
++ Antes de la anestesia, antes de la incisión y antes de salir de quirófano
+- Al ingreso, en la visita preoperatoria y al alta
+- En urgencias, en recuperación y en piso
+- Antes de la incisión, al cerrar la piel y a las 24 horas en piso
+= Su aplicación redujo complicaciones y mortalidad en ocho hospitales de distintos países. Incluye identidad, sitio, alergias, vía aérea, riesgo de sangrado, antibiótico, imágenes y cuenta de gasas.
+
+@1 2 CONSENT16,LGSREG
+Niño de 11 años que será operado de forma electiva. ¿Qué corresponde legal y éticamente?
++ Consentimiento informado de los padres y asentimiento del niño
+- Solo la firma del niño
+- Solo la autorización del director del hospital y del jefe de servicio
+- Ninguno, por ser menor de edad
+= Los padres o el representante legal otorgan el consentimiento escrito. El asentimiento reconoce la capacidad progresiva del menor: se le informa en términos comprensibles y se toma en cuenta su opinión.
+
+@2 3 DINDO
+Niño con absceso posoperatorio que requirió drenaje percutáneo con anestesia general. ¿Qué grado de la clasificación de Clavien-Dindo corresponde?
++ Grado IIIb
+- Grado I
+- Grado II
+- Grado IVa
+= El grado I no requiere tratamiento especial; el II, fármacos, transfusión o nutrición parenteral; el III, intervención sin (a) o con (b) anestesia general; el IV amenaza la vida, y el V es la muerte.
+
+@2 2 USERS,GRADE08
+¿Qué diseño es el más adecuado para comparar la eficacia de dos técnicas quirúrgicas con equilibrio clínico?
++ Ensayo clínico aleatorizado
+- Estudio de casos y controles
+- Serie de casos consecutivos
+- Estudio transversal
+= La aleatorización equilibra los factores conocidos y desconocidos. En cirugía se agregan retos como la curva de aprendizaje, el cegamiento y el apego a la técnica, que deben considerarse en el protocolo.
+
+@3 3 CONSENT16,LGSREG,SCJN1049
+Niña de 6 años con choque hemorrágico que requiere transfusión para sobrevivir; los padres la rechazan por motivos religiosos y no hay alternativa disponible. ¿Cuál es la conducta éticamente aceptada?
++ Transfundir para salvar la vida, documentar y avisar a la autoridad
+- Respetar la negativa y no transfundir
+- Esperar la resolución judicial antes de transfundir
+- Dar de alta voluntaria a la paciente
+= El interés superior del menor prevalece sobre las creencias de los padres cuando hay riesgo inminente de muerte. En situaciones no urgentes se usan alternativas, diálogo, comité de bioética y vía legal.
+
+@5 2 USERS
+Un tratamiento reduce la infección de 20 a 15 %. ¿Cuál es el número necesario a tratar?
++ 20
+- 5
+- 4
+- 25
+= Reducción absoluta del riesgo = 0.20 − 0.15 = 0.05; NNT = 1/0.05 = 20. La reducción relativa es de 25 %, cifra que suele impresionar más sin reflejar el beneficio absoluto.
+
+@5 3 USERS
+Una prueba con sensibilidad y especificidad de 90 % se aplica en una población con prevalencia de 1 %. ¿Qué ocurre con su valor predictivo positivo?
++ Es bajo, cercano a 8 %
+- Es de 90 %
+- Es intermedio, cercano a 50 %
+- Es de 99 %
+= De 1,000 personas, 10 están enfermas (9 positivos verdaderos) y 990 sanas (99 falsos positivos): 9/108 = 8 %. Por eso una prueba útil en un servicio quirúrgico puede fallar como tamiz.
+
+@5 2 NOM004
+Según la NOM-004-SSA3-2012, ¿qué documento debe elaborar el cirujano al terminar la intervención, con hallazgos, técnica, complicaciones y cuenta de gasas?
++ Nota posoperatoria
+- Nota de evolución de enfermería
+- Carta de consentimiento informado
+- Hoja de referencia y contrarreferencia
+= La nota incluye diagnóstico pre y posoperatorio, operación planeada y realizada, hallazgos, reporte de gasas y compresas, sangrado, incidentes, estado del paciente, plan y piezas enviadas a patología.
+
+@5 3 CHECKLIST,USERS
+Tras operar el lado equivocado en un niño sin daño permanente, ¿cuál es la respuesta institucional correcta?
++ Informar a la familia y hacer análisis de causa raíz
+- Ocultar el hecho si no hubo secuelas
+- Sancionar al residente y cerrar el caso
+- Esperar a que la familia presente una queja
+= Es un evento centinela. La comunicación honesta y el análisis del sistema (marcado del sitio, pausa quirúrgica) previenen la repetición. La cultura punitiva reduce los reportes.
+
+@6 4 USERS,APPY
+En un ensayo de no inferioridad con margen de 20 %, la diferencia de fracasos fue de 27 % con intervalo de 90 % de 22 a 32 %. ¿Cuál es la conclusión?
++ No se demuestra no inferioridad
+- Se demuestra equivalencia
+- Se demuestra superioridad del tratamiento nuevo
+- El resultado no es interpretable
+= Para concluir no inferioridad, el límite superior del intervalo debe quedar por debajo del margen. Aquí todo el intervalo lo rebasa, por lo que el tratamiento nuevo es peor de lo tolerado.
+
+@6 4 USERS
+Un estudio retrospectivo halla más mortalidad en los prematuros tratados con drenaje que en los operados con laparotomía. ¿Qué sesgo explica mejor el resultado?
++ Confusión por indicación
+- Sesgo de memoria
+- Sesgo de publicación
+- Efecto Hawthorne
+= Los pacientes más graves recibieron drenaje. El ajuste estadístico o los puntajes de propensión reducen la confusión, pero solo la aleatorización la controla para factores no medidos.
+
+@6 4 GRADE08
+Según el sistema GRADE, ¿qué característica puede aumentar la calidad de la evidencia de un estudio observacional?
++ Magnitud grande del efecto
+- Intervalos de confianza amplios
+- Resultados heterogéneos
+- Población distinta de la pregunta
+= También la elevan el gradiente dosis-respuesta y que los confusores posibles reduzcan el efecto observado. La imprecisión, la inconsistencia, la evidencia indirecta, el riesgo de sesgo y el sesgo de publicación la disminuyen.
+
+@6 4 PRISMA,USERS
+Un metaanálisis de toracoscopia neonatal informa I² de 82 %. ¿Qué significa?
++ Heterogeneidad considerable entre los estudios
+- Que 82 % de los estudios favorece la toracoscopia
+- Que la probabilidad de azar es de 82 %
+- Que la calidad de los estudios es alta
+= El valor I² estima qué parte de la variación se debe a diferencias reales y no al azar. Por arriba de 75 % obliga a explorar subgrupos y a interpretar con cautela el efecto combinado.

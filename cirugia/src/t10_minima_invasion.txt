@@ -1,0 +1,279 @@
+@1 2 LAPANES,HOLCOMB
+¿Qué presión de neumoperitoneo es apropiada para iniciar una laparoscopia en un RN?
++ 6 a 8 mmHg
+- 1 a 2 mmHg
+- 12 a 15 mmHg
+- 18 a 20 mmHg
+= El RN tolera mal las presiones altas por su menor distensibilidad y reserva cardiaca. En lactantes se usan 8–10 mmHg y en niños mayores 10–12 mmHg, siempre la mínima que permita trabajar.
+
+@1 1 LAPANES,HOLCOMB
+¿Por qué se usa dióxido de carbono para el neumoperitoneo?
++ Porque no es combustible y es muy soluble en sangre
+- Porque no se absorbe por el peritoneo
+- Porque mejora la distensibilidad pulmonar
+- Porque evita la hipotermia
+= Su solubilidad reduce el riesgo de embolia gaseosa mortal y permite usar electrocirugía. A cambio se absorbe y eleva la PaCO₂, por lo que se aumenta la ventilación minuto.
+
+@1 2 LAPANES,PCC
+¿Qué cambio fisiológico se espera durante la laparoscopia en un lactante sano?
++ Aumento de la PaCO₂ y de la presión inspiratoria
+- Disminución de la resistencia vascular sistémica
+- Aumento de la diuresis transoperatoria
+- Disminución de la presión intracraneal
+= El diafragma sube, baja la capacidad residual funcional y se absorbe el gas. También aumentan la poscarga y la presión intracraneal y disminuye la diuresis, de forma reversible.
+
+@1 2 HOLCOMB,ZIEGLER
+¿Qué técnica de acceso inicial se prefiere en lactantes por seguridad?
++ Abierta por el ombligo
+- Aguja de Veress en el flanco izquierdo
+- Trocar óptico en hipogastrio
+- Punción suprapúbica directa
+= La pared delgada y la corta distancia a los grandes vasos hacen riesgosa la punción a ciegas. Además, la vejiga es intraabdominal y el hígado rebasa el borde costal.
+
+@1 1 HOLCOMB,ZIEGLER
+¿Qué principio describe la colocación ideal de los trocares respecto al objetivo quirúrgico?
++ Triangulación, con la cámara al centro
+- Alineación, con los tres en un mismo eje
+- Superposición, con los instrumentos cruzados
+- Oposición, con la cámara detrás del cirujano
+= La triangulación da un ángulo de trabajo cercano a 60–90 grados y evita el choque de instrumentos. En el niño pequeño los trocares se colocan más lejos del objetivo para ganar espacio.
+
+@2 3 CVS10
+En la colecistectomía laparoscópica, ¿qué define la visión crítica de seguridad?
++ Triángulo limpio, base vesicular separada y solo dos estructuras
+- Identificación del colédoco en toda su longitud
+- Visualización de la unión del cístico con el hepático común
+- Colangiografía transoperatoria normal
+= Se deben cumplir los tres criterios antes de engrapar o cortar. Disecar el colédoco para buscarlo aumenta el riesgo. Si no se logra la visión, se usa colangiografía, colecistectomía parcial o conversión.
+
+@2 2 HOLCOMB,ZIEGLER
+¿Qué debe hacerse con el sitio de un trocar de 5 mm en un lactante de 8 meses al terminar la cirugía?
++ Cerrar la aponeurosis
+- Cerrar solo la piel con adhesivo
+- Dejar un drenaje por 24 horas
+- Infiltrar y cubrir con gasa
+= En lactantes hay hernia o salida de epiplón incluso por orificios de 5 mm o menos, porque la pared es delgada. En niños mayores suele bastar cerrar los de 10 mm o más.
+
+@2 2 HOLCOMB,LAPANES
+¿Cuál es una contraindicación para iniciar un abordaje laparoscópico?
++ Choque hemorrágico no controlado
+- Cirugía abdominal previa
+- Peso de 4 kg
+- Apendicitis perforada localizada
+= El neumoperitoneo disminuye el retorno venoso y agrava el choque. La cirugía previa, el peso bajo y la peritonitis localizada son contraindicaciones relativas que dependen de la experiencia del equipo.
+
+@2 3 HOLCOMB,ZIEGLER
+Niña de 8 años con perforación de íleon 4 días después de una apendicectomía laparoscópica sin incidentes. El íleon perforado estaba fuera del campo visual. ¿Cuál es el mecanismo más probable?
++ Falla del aislamiento del instrumento monopolar
+- Presión excesiva del neumoperitoneo
+- Toxicidad tisular del dióxido de carbono
+- Retiro temprano de la sonda gástrica
+= La corriente escapa por un defecto del aislante y quema tejido no visible; la perforación se manifiesta entre el tercero y el séptimo día. Se previene revisando los instrumentos y activando solo con la punta a la vista.
+
+@2 2 HERNIAAAP,HOLCOMB
+¿Qué ventaja ofrece la reparación laparoscópica de la hernia inguinal infantil?
++ Permite revisar el anillo contralateral
+- Elimina por completo la recurrencia
+- Evita la anestesia general
+- Reduce a la mitad el costo del material
+= La recurrencia es similar en manos expertas (1–3 %). También ayuda en hernias recurrentes e incarceradas, porque se observa la viabilidad intestinal.
+
+@2 2 HOLCOMB,ZIEGLER
+Durante una esplenectomía laparoscópica por esferocitosis, ¿qué debe buscarse para evitar la recurrencia de la hemólisis?
++ Bazos accesorios en el hilio y el epiplón
+- Ganglios del tronco celiaco
+- Páncreas ectópico en la pared del estómago
+- Divertículo de Meckel
+= Existen en 15–20 % de los niños. Se buscan al inicio, en hilio, cola del páncreas, ligamentos y epiplón. Un bazo accesorio omitido se hipertrofia y la hemólisis reaparece.
+
+@3 4 LAPANES,PCC
+Al iniciar la insuflación, un niño presenta caída brusca del CO₂ espirado de 36 a 12 mmHg, hipotensión y bradicardia. ¿Cuál es la conducta inmediata?
++ Desinsuflar, oxígeno al 100 % y decúbito izquierdo con cabeza baja
+- Aumentar la presión del neumoperitoneo a 15 mmHg y dar vasopresor
+- Continuar la cirugía con vasopresor
+- Puncionar el tórax izquierdo
+= Es una embolia de CO₂ por insuflación intravascular o visceral. Al suspender el gas, la burbuja se disuelve pronto. Se aspira por un catéter central si existe y se da reanimación.
+
+@3 3 HOLCOMB,ATLS
+Al introducir el primer trocar en un niño de 6 años sale sangre a presión y cae la presión arterial. ¿Qué debe hacerse?
++ Dejar el trocar en su sitio y hacer laparotomía inmediata
+- Retirar el trocar y comprimir el ombligo
+- Insuflar para taponar y buscar el vaso con la cámara
+- Solicitar una angiotomografía
+= La lesión de aorta, cava o vasos iliacos exige control vascular directo. El trocar tapona de manera parcial y señala el sitio. Cada minuto de retraso aumenta la mortalidad.
+
+@3 4 HYPERCAP13,CDHEURO
+RN de 3 días sometido a reparación toracoscópica de hernia diafragmática. A los 40 minutos tiene pH de 7.05, PaCO₂ de 98 mmHg y caída de la saturación cerebral. ¿Cuál es la conducta más segura?
++ Suspender la insuflación y convertir a cirugía abierta
+- Continuar, porque la acidosis es inocua
+- Aumentar la insuflación para ver mejor
+- Dar bicarbonato y prolongar el procedimiento
+= La absorción de CO₂ en el tórax del RN causa hipercapnia y acidosis graves y prolongadas, con posible daño cerebral. Solo deben seleccionarse pacientes estables, con presiones bajas y tiempo corto.
+
+@3 3 CVS10,HOLCOMB
+Adolescente con colecistitis grave; la inflamación impide identificar el conducto cístico durante la laparoscopia. ¿Qué opción reduce el riesgo de lesión biliar?
++ Colecistectomía subtotal o conversión
+- Engrapar la estructura más ancha
+- Disecar el colédoco hasta el páncreas
+- Cortar de abajo hacia arriba con energía monopolar
+= Cuando no se logra la visión crítica, la colecistectomía subtotal con extracción de cálculos y drenaje es una salida segura. La colangiografía y la fluorescencia ayudan. Convertir es un acto de buen juicio.
+
+@3 4 HOLCOMB,PCC
+Niña de 9 años, 8 días después de una esplenectomía laparoscópica por enfermedad hemolítica, con fiebre, dolor abdominal difuso y plaquetas de 950,000/µL. ¿Qué complicación debe buscarse con Doppler?
++ Trombosis de la vena porta
+- Seudoquiste pancreático
+- Embolia de la mesentérica superior
+- Síndrome de Budd-Chiari
+= Aparece en hasta 5–10 % o más si se busca de manera dirigida, sobre todo con bazo grande y hemólisis. Se trata con anticoagulación. El riesgo disminuye con movilización temprana y vigilancia.
+
+@5 3 FUNDO11
+Según el ensayo aleatorizado en niños, ¿qué maniobra disminuye la herniación de la funduplicatura laparoscópica?
++ Movilización mínima del esófago
+- Disección circunferencial amplia del hiato
+- Sección de ambos nervios vagos
+- Funduplicatura de 5 cm de longitud
+= La herniación fue de 30 % con movilización extensa y cerca de 8 % con movilización mínima, que conserva la membrana frenoesofágica. También bajó la necesidad de reoperar.
+
+@5 3 HOLCOMB,LAPANES
+¿Qué estrategia permite exponer el campo en una toracoscopia de un lactante de 5 kg?
++ Insuflación de CO₂ a 4–6 mmHg con colapso pulmonar
+- Tubo de doble luz número 35
+- Insuflación de CO₂ a 15 mmHg
+- Ventilación de ambos pulmones con volumen alto
+= No existen tubos de doble luz para menores de 8–10 años. Se usa flujo bajo con presión baja, intubación selectiva o un bloqueador bronquial, y la posición en prono modificado ayuda a desplazar el pulmón.
+
+@5 3 HOLCOMB,LAPANES
+Niño con derivación ventriculoperitoneal y apendicitis. ¿Qué es correcto respecto a la laparoscopia?
++ Es factible con presión baja y vigilancia neurológica
+- Está contraindicada por riesgo de herniación
+- Exige exteriorizar siempre el catéter antes
+- Requiere presiones de 20 mmHg
+= Las válvulas actuales impiden el reflujo y la mayoría de los casos transcurre sin complicaciones. En peritonitis difusa se valora exteriorizar el catéter por riesgo de infección.
+
+@5 3 MALROTAPSA,HOLCOMB
+¿Cuál es la principal preocupación al comparar el procedimiento de Ladd laparoscópico con el abierto?
++ Mayor frecuencia de vólvulo recurrente
+- Mayor frecuencia de adherencias
+- Mayor estancia hospitalaria
+- Mayor infección de la herida
+= La laparoscopia reduce estancia y adherencias, pero las series muestran más vólvulo posterior, quizá por ampliar de manera insuficiente el mesenterio. Se convierte si hay vólvulo con isquemia o anatomía dudosa.
+
+@5 3 TEFMULTI05,TEFSCOPE12
+¿Qué mostró el análisis multiinstitucional inicial de la reparación toracoscópica de la atresia de esófago?
++ Fuga y estenosis comparables con las series abiertas
+- Fuga de más de 50 %
+- Mortalidad mayor de 30 %
+- Conversión a toracotomía en la mayoría de los casos
+= En 104 pacientes la fuga temprana o estenosis en el esofagograma fue de 7.6 % y cerca de una tercera parte requirió dilataciones. Requiere selección y un equipo con experiencia.
+
+@5 2 HOLCOMB,ZIEGLER
+¿Por qué se recomienda extraer en bolsa una pieza infectada o tumoral?
++ Para evitar contaminación e implantes en el trayecto
+- Para reducir el dolor de hombro
+- Para disminuir el consumo de CO₂
+- Para evitar la formación de seroma en la herida
+= La bolsa limita la infección de la herida en apendicitis y la siembra tumoral. En los tumores malignos se evita fragmentar la pieza, porque impide valorar márgenes.
+
+@5 2 HOLCOMB,ZIEGLER
+Al usar la aguja de Veress, ¿qué dato confirma mejor su posición intraperitoneal?
++ Presión inicial baja con flujo libre de gas
+- Presión inicial de 18 mmHg
+- Aspirado de líquido amarillo
+- Resistencia al instilar solución salina
+= Una presión inicial menor de 8–10 mmHg es el indicador más confiable. La presión alta sugiere posición preperitoneal o contra una víscera y obliga a retirar la aguja.
+
+@5 2 LAPANES,PCC
+Durante una laparoscopia de 3 horas con 12 mmHg, un niño normovolémico tiene diuresis de 0.4 mL/kg/h. ¿Cuál es la interpretación más adecuada?
++ Efecto reversible del neumoperitoneo
+- Lesión renal aguda establecida
+- Hipovolemia que requiere 40 mL/kg
+- Lesión ureteral bilateral
+= La compresión del parénquima y de la vena renal y la mayor liberación de vasopresina reducen la diuresis, que se recupera al desinsuflar. Darle líquidos sin otros datos causa sobrecarga.
+
+@5 3 HOLCOMB,EAU
+¿En qué procedimiento pediátrico tiene mayor adopción la cirugía robótica?
++ Pieloplastia
+- Piloromiotomía
+- Reparación de atresia de esófago
+- Apendicectomía
+= La sutura fina en espacio reducido se beneficia de la visión tridimensional y las pinzas articuladas. Sus límites en lactantes son el tamaño del instrumental, la distancia entre trocares y el costo.
+
+@6 4 HYPERCAP13
+¿Qué mostró el ensayo piloto que comparó cirugía abierta y toracoscópica en hernia diafragmática y atresia de esófago neonatales?
++ Hipercapnia y acidosis más graves con toracoscopia
+- Menor acidosis con toracoscopia en ambos grupos
+- Mayor mortalidad con cirugía abierta
+- Menor recurrencia de hernia con toracoscopia
+= En la hernia diafragmática la PaCO₂ transoperatoria llegó a valores muy altos con pH bajo y prolongado. El hallazgo motivó cautela y mejor selección de pacientes.
+
+@6 4 HOLCOMB,ZIEGLER
+¿Cuál es la utilidad de administrar verde de indocianina intravenoso antes de una colecistectomía laparoscópica?
++ Delinear la vía biliar extrahepática con fluorescencia
+- Reducir el sangrado del lecho hepático por vasoespasmo
+- Disolver cálculos del colédoco
+- Esterilizar la bilis
+= Se excreta por la bilis y se observa con luz infrarroja cercana. También ayuda a valorar perfusión de anastomosis, segmentos pulmonares y hepáticos, y metástasis de hepatoblastoma.
+
+@6 4 CCDH,HOLCOMB
+¿Qué desventaja se ha asociado de forma constante con la reparación toracoscópica de la hernia diafragmática frente a la abierta?
++ Mayor recurrencia
+- Mayor obstrucción por adherencias
+- Mayor deformidad torácica
+- Mayor estancia hospitalaria
+= La recurrencia es varias veces mayor, en especial con parche. Por eso se limita a defectos pequeños en pacientes estables. La cirugía abierta tiene más adherencias y deformidad de la pared.
+
+@6 4 HOLCOMB,ZIEGLER
+¿En qué situación ocurre el acoplamiento capacitivo durante la cirugía laparoscópica?
++ Corriente que pasa a través de un aislante íntegro hacia otro conductor
+- Contacto directo del electrodo con otro instrumento metálico
+- Rotura visible del aislante del electrodo
+- Uso de energía bipolar en tejido húmedo
+= Se favorece con sistemas híbridos de metal y plástico, voltaje alto y activación en el aire. Se previene con trocares de un solo material, corte en lugar de coagulación y activaciones breves. La segunda opción es acoplamiento directo.
+
+@6 4 HOLCOMB,WYLLIE
+¿Cuál es la principal desventaja de la miotomía endoscópica peroral frente a la miotomía de Heller con funduplicatura en niños?
++ Mayor reflujo gastroesofágico posterior
+- Menor eficacia a corto plazo
+- Imposibilidad de tratar el tipo III
+- Necesidad de toracotomía
+= La técnica endoscópica no incluye procedimiento antirreflujo. Su eficacia es alta y permite miotomías largas, útiles en la acalasia espástica. Requiere vigilancia con pH-metría o endoscopia.
+
+@6 4 KASAILAP11,HOLCOMB
+¿Qué ocurrió en el ensayo prospectivo que comparó portoenterostomía laparoscópica y abierta en atresia biliar?
++ Menor supervivencia con hígado propio con laparoscopia
+- Mejor drenaje biliar con laparoscopia a los 6 meses
+- Equivalencia de resultados a 5 años
+- Suspensión por hemorragia en el grupo abierto
+= A los 6 meses la supervivencia con hígado propio fue menor en el grupo laparoscópico. Series asiáticas con gran volumen informan resultados similares, por lo que el tema sigue en discusión.
+
+@6 4 SIOP16,PDQW
+¿Cuál es un requisito para considerar la nefrectomía laparoscópica en un tumor de Wilms?
++ Tumor pequeño y central, sin trombo y extraído íntegro
+- Tumor roto con estadio III local
+- Trombo que llega a la cava inferior
+- Tumor que rebasa el borde contralateral de la columna
+= El protocolo UMBRELLA la permite si el tumor no rebasa el borde ipsilateral de la columna, no infiltra y se extrae en bolsa sin fragmentar por una incisión adecuada. Omitir ganglios es el error más común.
+
+@6 4 ZIEGLER,HOLCOMB
+Lactante con atresia de esófago tipo A con cabos a 2.5 cm de distancia. ¿Cuál es la limitación principal de la anastomosis por compresión magnética?
++ Estenosis que requiere dilataciones o prótesis
+- Imposibilidad de retirar los imanes
+- Necesidad de toracotomía previa
+- Fístula traqueal tardía en todos los casos
+= Los imanes logran la anastomosis en 3–7 días si la brecha es de 4 cm o menos y no hay fístula. Casi todos los pacientes requieren dilataciones posteriores.
+
+@6 3 LAPANES,HOLCOMB
+¿Por qué la absorción de CO₂ durante la laparoscopia es mayor en el lactante que en el adulto?
++ Por mayor superficie peritoneal en relación con el peso
+- Por menor gasto cardiaco por kilogramo
+- Por mayor capacidad residual funcional en decúbito
+- Por menor consumo de oxígeno
+= La distancia capilar es corta y la superficie relativa mayor. La eliminación de CO₂ aumenta 20–30 % y sigue alta minutos después de desinsuflar, por lo que se ajusta la ventilación y se vigila el despertar.
+
+@6 4 HOLCOMB,ZIEGLER
+Al retirar un trocar lateral en un adolescente aparece sangrado pulsátil por la pared abdominal. ¿Qué vaso es el más probable y cómo se controla?
++ Epigástrica inferior; sutura transfascial bajo visión
+- Circunfleja femoral; compresión externa
+- Mamaria interna; pinza vascular por toracoscopia
+- Iliaca externa; parche venoso
+= Se evita la lesión con transiluminación y colocando el trocar por fuera del borde del recto. Antes de terminar se retiran los trocares bajo visión y con baja presión, porque el neumoperitoneo oculta el sangrado venoso.

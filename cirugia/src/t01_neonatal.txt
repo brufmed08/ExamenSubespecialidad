@@ -1,0 +1,843 @@
+@1 1 SPITZ07,HOLCOMB
+¿Cuál es la variante anatómica más frecuente de la atresia de esófago?
++ Atresia con fístula traqueoesofágica distal
+- Atresia sin fístula traqueoesofágica
+- Fístula en H sin atresia
+- Atresia con fístula traqueoesofágica proximal
+= El tipo C de Gross (bolsón proximal ciego y fístula distal) representa cerca de 85 % de los casos. La atresia pura ronda 7–8 %, la fístula en H 4 % y las variantes con fístula proximal son raras.
+
+@1 1 SPITZ07,ERNICAEA
+RN de término con sialorrea, cianosis con el primer alimento y sonda orogástrica que se detiene a 10 cm. ¿Cuál es la medida inicial más importante mientras se programa la cirugía?
++ Aspiración continua del bolsón proximal con el tórax elevado
+- Intubación electiva y ventilación con presión positiva
+- Esofagograma con bario para delimitar el bolsón
+- Gastrostomía descompresiva urgente
+= La aspiración continua y la posición semisentada evitan la broncoaspiración. La presión positiva innecesaria distiende el estómago a través de la fístula, el bario puede broncoaspirarse y la gastrostomía no es rutinaria.
+
+@1 2 ERNICAEA,HOLCOMB
+¿Qué estudio debe realizarse antes de reparar una atresia de esófago porque puede cambiar el lado del abordaje y el riesgo anestésico?
++ Ecocardiograma con determinación del lado del arco aórtico
+- Tomografía de tórax con contraste y reconstrucción en 3D
+- pH-impedancia esofágica
+- Ultrasonido transfontanelar
+= El ecocardiograma detecta cardiopatía mayor (factor pronóstico) y arco aórtico derecho, presente en alrededor de 5 % de los casos. Los otros estudios no modifican el abordaje inicial.
+
+@1 1 CCDH,HOLCOMB
+¿Dónde se localiza con mayor frecuencia el defecto de la hernia diafragmática congénita?
++ Posterolateral izquierdo
+- Posterolateral derecho
+- Retroesternal derecho
+- Tendón central del diafragma
+= La hernia de Bochdalek izquierda representa 80–85 % de los casos y la derecha 10–15 %. La hernia de Morgagni (retroesternal) es mucho menos frecuente y suele ser asintomática.
+
+@1 2 CDHEURO,CCDH
+RN de 38 semanas con diagnóstico prenatal de hernia diafragmática izquierda y dificultad respiratoria al nacer. ¿Cuál es la secuencia inicial correcta?
++ Intubación traqueal y sonda gástrica a succión
+- Ventilación con mascarilla durante 5 minutos
+- CPAP nasal con presión de 8 cmH₂O
+- Tubo pleural izquierdo profiláctico
+= Se intuba de inmediato y se descomprime el estómago para evitar que el intestino intratorácico se distienda. La mascarilla y el CPAP introducen aire al tubo digestivo; el tubo pleural no se indica de forma profiláctica.
+
+@1 1 WALLDEF
+¿Qué dato distingue al onfalocele de la gastrosquisis?
++ Vísceras cubiertas por una membrana en la que se inserta el cordón
+- Defecto a la derecha de un cordón de inserción normal
+- Asas engrosadas por contacto directo con líquido amniótico
+- Asociación más estrecha con atresia intestinal que con cromosomopatía
+= El onfalocele tiene saco (amnios y peritoneo) y se asocia con cromosomopatías y cardiopatía. Los otros datos describen a la gastrosquisis, cuya anomalía asociada típica es la atresia intestinal (10–15 %).
+
+@1 2 WALLDEF,HOLCOMB
+RN de 4,300 g con onfalocele y macroglosia. ¿Qué alteración metabólica debe buscarse de inmediato?
++ Hipoglucemia
+- Hipercalcemia
+- Hipernatremia
+- Hipopotasemia
+= El cuadro sugiere síndrome de Beckwith-Wiedemann, con hipoglucemia por hiperinsulinismo en una proporción importante de los RN. A largo plazo se vigila tumor de Wilms y hepatoblastoma.
+
+@1 1 HOLCOMB,PURI
+RN con vómito desde las primeras horas de vida. Se muestra la radiografía de abdomen. ¿Con qué cromosomopatía se asocia más este diagnóstico?
+!cir doble_burbuja
++ Trisomía 21
+- Trisomía 13
+- Monosomía X
+- Deleción 22q11
+= La doble burbuja sin gas distal indica atresia duodenal. Cerca de un tercio de los pacientes tiene síndrome de Down, por lo que también se busca cardiopatía antes de la cirugía.
+
+@1 2 MALROTAPSA,HOLCOMB
+RN de término, 3 días de vida, previamente sano, con vómito verde, abdomen blando y estabilidad hemodinámica. ¿Qué estudio define mejor la anatomía de la rotación intestinal?
++ Serie esofagogastroduodenal
+- Colon por enema
+- Tomografía sin contraste
+- Radiografía simple cada 6 horas
+= La serie esofagogastroduodenal muestra la posición de la unión duodenoyeyunal y sigue siendo el estudio de referencia. La radiografía normal no descarta vólvulo y el ciego móvil del RN resta valor al enema.
+
+@1 2 HOLCOMB,LANGMAN
+¿Cuál es el mecanismo aceptado de la mayoría de las atresias yeyunoileales?
++ Accidente vascular mesentérico intrauterino
+- Falta de recanalización de la luz intestinal
+- Ausencia de células ganglionares
+- Compresión extrínseca por bandas de Ladd
+= Los trabajos de Louw y Barnard mostraron que la isquemia mesentérica tardía reproduce la atresia yeyunoileal, lo que explica su baja asociación con otras malformaciones. La falta de recanalización explica la atresia duodenal.
+
+@1 1 WALSH86,HOLCOMB
+Prematuro de 29 semanas, 14 días de vida, con distensión abdominal y sangre en heces. Se muestra la radiografía. ¿Qué hallazgo característico se observa?
+!cir neumatosis
++ Gas en la pared intestinal
+- Aire libre subdiafragmático
+- Calcificaciones peritoneales
+- Burbuja gástrica única
+= La neumatosis intestinal es el signo radiológico característico de la enterocolitis necrosante (estadio II de Bell o mayor). El aire libre indicaría perforación y las calcificaciones, peritonitis meconial.
+
+@1 2 WALLDEF
+RN con gastrosquisis en un hospital sin cirugía pediátrica. ¿Cuál es la preparación correcta para el traslado?
++ Cubrir las asas con bolsa estéril, sonda gástrica a succión y líquidos IV
+- Envolver las asas con gasas húmedas a temperatura ambiente y comprimirlas
+- Reducir las asas y suturar la piel sobre ellas
+- Colocar al RN en supino con las asas sin soporte
+= La bolsa limita la pérdida de calor y líquidos, la sonda descomprime y las asas se sostienen sin torcer el mesenterio (decúbito lateral derecho). Las gasas húmedas enfrían y el cierre improvisado causa hipertensión abdominal.
+
+@1 1 HOLCOMB,NELSON
+Un RN con íleo meconial debe estudiarse en busca de:
++ Fibrosis quística
+- Hipotiroidismo congénito
+- Galactosemia
+- Síndrome de Down
+= Alrededor de 80–90 % de los RN con íleo meconial tiene fibrosis quística, y el íleo es la manifestación inicial en 10–20 % de los pacientes con esta enfermedad.
+
+@1 2 MALROTAPSA,HOLCOMB
+En una serie esofagogastroduodenal normal, ¿dónde se localiza la unión duodenoyeyunal?
++ A la izquierda de la columna, a la altura del bulbo duodenal
+- En la línea media, a la altura de la cuarta vértebra lumbar
+- A la derecha de la columna, por debajo del píloro
+- A la izquierda de la columna, a la altura de la cresta iliaca
+= El ligamento de Treitz fija la unión a la izquierda del pedículo vertebral izquierdo, al nivel del píloro o bulbo. Una unión baja o a la derecha sugiere malrotación.
+
+@2 2 SPITZ07,HOLCOMB
+¿Cuál es el abordaje abierto habitual para la atresia de esófago tipo C con arco aórtico izquierdo?
++ Toracotomía derecha extrapleural por el cuarto espacio
+- Toracotomía izquierda transpleural por el séptimo espacio
+- Esternotomía media con apertura del pericardio
+- Cervicotomía izquierda con tracción del bolsón
+= El abordaje posterolateral derecho evita la aorta y la vía extrapleural limita el empiema si la anastomosis fuga. La cervicotomía se usa para la fístula en H.
+
+@2 3 ERNICAEA,HOLCOMB
+El ecocardiograma preoperatorio de un RN de 2,700 g con atresia de esófago tipo C muestra arco aórtico derecho. ¿Cuál es la implicación quirúrgica?
++ Puede abordarse por la izquierda y debe buscarse un anillo vascular
+- Contraindica la reparación primaria en el periodo neonatal
+- Obliga a practicar esofagostomía cervical
+- Indica diferir la cirugía hasta los 3 meses
+= El arco derecho ocurre en cerca de 5 %. La reparación es posible desde cualquiera de los dos lados, pero debe planearse el abordaje y descartarse anillo vascular con angiotomografía si hay duda.
+
+@2 2 SPITZ07,EAESPGHAN
+RN operado de atresia de esófago tipo C. El día 6 el esofagograma muestra una fuga pequeña y contenida; está afebril y el drenaje es escaso. ¿Cuál es la conducta?
++ Mantener el drenaje y repetir el estudio en una semana
+- Rehacer la anastomosis el mismo día
+- Esofagostomía cervical con gastrostomía de alimentación
+- Colocar una prótesis metálica permanente
+= La mayoría de las fugas son menores y cierran con drenaje, ayuno o alimentación transanastomótica y soporte nutricional. La reoperación se reserva para dehiscencias mayores o sepsis no controlada.
+
+@2 3 CDHEURO,CCDH
+¿Qué conjunto de datos indica que un RN con hernia diafragmática está listo para la reparación?
++ Presión arterial normal, SpO₂ preductal de 85–95 % con FiO₂ <0.5 y lactato <3 mmol/L
+- PaCO₂ <35 mmHg lograda con PIP de 32 cmH₂O, FiO₂ de 0.9 y alcalosis inducida
+- Edad mayor de 24 horas, sin importar la dosis de vasoactivos
+- Ausencia total de cortocircuito ductal en dos ecocardiogramas
+= La cirugía es electiva tras la estabilización: presión media normal para la edad, oxigenación preductal adecuada con FiO₂ menor de 0.5, lactato menor de 3 mmol/L y diuresis mayor de 1 mL/kg/h. No hay una edad fija.
+
+@2 2 WALLDEF
+RN con gastrosquisis simple en quien el intestino no cabe sin elevar las presiones ventilatorias; se coloca un silo preformado. ¿Cómo continúa el manejo?
++ Reducción gradual diaria y cierre en la primera semana
+- Reducción forzada completa a las 12 horas con relajante
+- Mantener el silo hasta que el intestino granule
+- Retirar el silo y dejar el defecto abierto con gasas
+= El silo permite reducir por gravedad y presión suave, por lo general en menos de 7 días, y después cerrar el defecto. La reducción forzada provoca síndrome compartimental.
+
+@2 3 WALLDEF,PURI
+RN con onfalocele gigante de membrana íntegra e hipoplasia pulmonar grave. ¿Qué estrategia tiene menor riesgo inicial?
++ Escarificación tópica de la membrana y cierre diferido
+- Cierre fascial primario el primer día de vida
+- Resección de la membrana con malla en la primera semana
+- Silo suturado con reducción total en 48 horas
+= La escarificación («pintar y esperar») favorece la epitelización y permite madurar al pulmón; la hernia ventral se repara meses después. Si se usa yodopovidona debe vigilarse la función tiroidea.
+
+@2 2 HOLCOMB,ZIEGLER
+¿Cuál es la técnica de elección para la atresia duodenal completa?
++ Duodenoduodenostomía en diamante
+- Gastroyeyunostomía
+- Resección del páncreas anular
+- Duodenoyeyunostomía en Y de Roux
+= La anastomosis en diamante (incisión transversa proximal y longitudinal distal) es fisiológica, se vacía pronto y tiene baja tasa de estenosis. La gastroyeyunostomía causa asa ciega y úlcera marginal.
+
+@2 3 HOLCOMB,ZIEGLER
+Durante la cirugía de una obstrucción duodenal se sospecha una membrana en manga de viento. ¿Qué precaución es indispensable al resecarla?
++ Identificar la ampolla en el borde medial de la membrana
+- Resecar toda la segunda porción del duodeno
+- Ligar el conducto pancreático accesorio
+- Abrir el duodeno en la zona más dilatada sin pasar sonda
+= La ampolla suele desembocar en el borde medial o cerca de él, por lo que la resección se hace por el lado lateral. La inserción de la membrana es más proximal que la zona de cambio de calibre y se ubica pasando una sonda.
+
+@2 3 GROSFELD,HOLCOMB
+En un RN con atresia yeyunal alta, el íleon está enrollado alrededor de un vaso y el defecto mesentérico es amplio. ¿Qué describe mejor esta lesión?
++ Tipo IIIb, con irrigación distal retrógrada e intestino corto
+- Tipo I, con membrana interna y longitud normal
+- Tipo II, con cordón fibroso, mesenterio íntegro y longitud normal
+- Tipo IV, con atresias múltiples en rosario
+= La atresia en cáscara de manzana (IIIb) depende de la irrigación retrógrada por la ileocólica o cólica derecha y se asocia con prematurez, malrotación e intestino corto.
+
+@2 2 HOLCOMB,PURI
+RN con íleo meconial no complicado y hemodinámicamente estable. ¿Cuál es el tratamiento inicial de elección?
++ Enema hidrosoluble hiperosmolar con hidratación intravenosa
+- Ileostomía en asa de urgencia con irrigación distal
+- Enema de bario a presión
+- Procinéticos y observación por 72 horas
+= El contraste hiperosmolar atrae líquido a la luz y desprende el meconio; exige reposición de volumen. La cirugía se reserva para el íleo complicado o el fracaso del enema.
+
+@2 2 HOLCOMB,MALROTAPSA
+En el procedimiento de Ladd, después de devolvular en sentido antihorario y seccionar las bandas, ¿qué maniobra reduce más la recurrencia del vólvulo?
++ Ampliar la base del mesenterio
+- Fijar el ciego a la fosa iliaca derecha
+- Suturar el duodeno al ligamento falciforme
+- Practicar cecostomía
+= Separar las hojas del mesenterio aleja el duodeno del ciego y ensancha el pedículo. La fijación del intestino no ha demostrado beneficio y la apendicectomía se agrega por la posición atípica del ciego.
+
+@2 2 WALSH86,HOLCOMB
+¿Cuál es la indicación quirúrgica absoluta en un prematuro con enterocolitis necrosante?
++ Neumoperitoneo
+- Neumatosis intestinal aislada
+- Residuo gástrico biliar
+- Trombocitopenia de 120,000/µL
+= La perforación obliga a intervenir. El deterioro clínico pese a tratamiento máximo, el gas venoso portal, el asa fija y la masa con eritema de pared son indicaciones relativas.
+
+@2 3 HOLCOMB,PURI
+Prematuro de 3 días con ventilación a presión positiva que presenta neumoperitoneo masivo súbito. En la laparotomía se encuentra perforación gástrica. ¿Cuál es su localización habitual?
++ Curvatura mayor, cerca del fondo
+- Cara posterior del antro, cerca del píloro
+- Canal pilórico
+- Borde derecho del cardias
+= La perforación gástrica neonatal suele ser una rotura lineal de la curvatura mayor, relacionada con distensión, prematurez, isquemia o sonda. Se trata con desbridamiento y cierre.
+
+@2 3 SPITZ07,EAESPGHAN
+Lactante de 3 meses operado de atresia de esófago con cianosis y apnea al alimentarse y tos «de foca». La broncoscopia en ventilación espontánea muestra colapso traqueal mayor de 75 %. ¿Qué cirugía se emplea con más frecuencia?
++ Aortopexia
+- Resección traqueal segmentaria
+- Esofagectomía con ascenso gástrico
+- Traqueostomía permanente
+= La traqueomalacia grave con crisis de apnea se trata con aortopexia (o traqueopexia), que tracciona la pared anterior. Antes deben descartarse reflujo, estenosis y fístula recurrente.
+
+@3 3 SPITZ07,ERNICAEA
+RN de 37 semanas, 2,600 g, con atresia de esófago sin gas abdominal. La medición de cabos muestra una separación de cinco cuerpos vertebrales. ¿Cuál es la estrategia inicial más aceptada?
++ Gastrostomía, aspiración del bolsón y anastomosis diferida a las 8–12 semanas
+- Ascenso gástrico en la primera semana de vida
+- Anastomosis con miotomías circulares múltiples en las primeras 24 horas
+- Esofagostomía cervical y gastrostomía con alta temprana
+= El abdomen sin gas indica atresia pura de brecha larga. Los cabos crecen en 8–12 semanas y permiten conservar el esófago propio; la esofagostomía compromete esa posibilidad y el reemplazo es la última opción.
+
+@3 4 SPITZ07,HOLCOMB
+Prematuro de 30 semanas, 1,250 g, con atresia de esófago tipo C y síndrome de dificultad respiratoria. Pese a surfactante requiere PIP de 28 cmH₂O, el estómago está muy distendido y la ventilación empeora. ¿Cuál es la conducta más adecuada?
++ Ligadura urgente de la fístula y anastomosis diferida si persiste inestable
+- Gastrostomía a derivación como único procedimiento
+- Esperar a que alcance 2,000 g para operar
+- Reparación completa en un tiempo sin importar la estabilidad
+= El gas se fuga por la fístula hacia el estómago; ligarla restablece la ventilación. La gastrostomía aislada ofrece una vía de baja resistencia y agrava la fuga; la anastomosis puede diferirse.
+
+@3 4 CDHEURO,CCDH
+RN de 10 horas con hernia diafragmática izquierda: SpO₂ preductal 84 % y posductal 70 %, lactato 5.6 mmol/L e hipotensión. El ecocardiograma muestra ventrículo izquierdo hipocontráctil, conducto restrictivo y presión pulmonar suprasistémica. ¿Qué intervención es más lógica?
++ Prostaglandina E₁ e inotrópico para sostener el gasto
+- Óxido nítrico inhalado a 40 ppm como monoterapia
+- Cierre del conducto con indometacina
+- Hiperventilación hasta PaCO₂ de 30 mmHg
+= Con disfunción izquierda, reabrir el conducto descarga el ventrículo derecho y mantiene el flujo sistémico. El óxido nítrico puede aumentar la presión auricular izquierda y empeorar el edema; la hiperventilación lesiona el pulmón.
+
+@3 4 CCDH,ELSO20
+RN con hernia diafragmática en ECMO venoarterial desde hace 3 días; se decide reparar el defecto durante el soporte. ¿Qué complicación debe anticiparse y cómo se reduce?
++ Hemorragia; disección mínima, parche y antifibrinolítico
+- Recurrencia inmediata; cierre primario a tensión
+- Neumotórax contralateral; tubos pleurales bilaterales
+- Quilotórax; ligadura rutinaria del conducto torácico
+= La anticoagulación hace del sangrado la principal complicación de la reparación en ECMO. Se reduce con hemostasia meticulosa, parche sin disección extensa, ácido épsilon-aminocaproico o tranexámico y metas bajas de anticoagulación.
+
+@3 4 WALLDEF,HOLCOMB
+RN con gastrosquisis y atresia ileal; las asas están edematosas y cubiertas por una capa gruesa que impide distinguir los cabos. ¿Cuál es el plan más seguro?
++ Reducir el intestino, cerrar la pared y reparar la atresia a las 4–6 semanas
+- Resecar todo el intestino cubierto por la capa fibrosa
+- Anastomosis primaria a través de la capa inflamatoria el primer día
+- Dejar las asas en el silo hasta que la capa desaparezca
+= La serositis se resuelve en semanas dentro del abdomen. Mientras tanto se descomprime con sonda y se da nutrición parenteral; después la anastomosis es más segura y se conserva longitud.
+
+@3 4 WALLDEF,SBS17
+Feto con gastrosquisis en quien el anillo se estrecha de forma progresiva. Al nacer solo se observa un muñón necrótico con el defecto casi cerrado. ¿Cuál es la consecuencia esperada?
++ Atresia con síndrome de intestino corto
+- Onfalocele roto con intestino íntegro
+- Extrofia vesical con intestino normal
+- Resolución espontánea sin secuelas
+= Es la gastrosquisis en cierre: el anillo estrangula el intestino y produce atresia, pérdida extensa del intestino medio y, con frecuencia, insuficiencia intestinal.
+
+@3 3 PURI,HOLCOMB
+Prematuro de 26 semanas y 780 g con enterocolitis necrosante, neumatosis, trombocitopenia progresiva y acidosis persistente pese a 24 horas de tratamiento máximo. No hay aire libre. ¿Cuál es la interpretación correcta?
++ El deterioro refractario justifica valorar intervención urgente
+- La ausencia de aire libre descarta necrosis intestinal
+- Debe esperarse a que aparezca la perforación para operar
+- La trombocitopenia contraindica cualquier procedimiento
+= Puede haber necrosis extensa sin neumoperitoneo. El deterioro clínico, metabólico y hematológico refractario es indicación aceptada de laparotomía o drenaje peritoneal.
+
+@3 4 PURI,HOLCOMB
+Prematuro de 27 semanas, 900 g, hipotenso y coagulopático por enterocolitis. En la laparotomía hay necrosis en parches, con segmentos viables que suman unos 35 cm. ¿Qué opción preserva mejor la longitud y la vida?
++ Resecar solo lo necrótico, ligar cabos y revisar en 24–48 horas
+- Resección en bloque de todo el segmento afectado con yeyunostomía
+- Anastomosis de todos los segmentos en el mismo acto
+- Cerrar sin resecar y limitar el tratamiento de inmediato
+= La técnica de ligar y regresar los cabos controla la contaminación en poco tiempo y permite revisar la viabilidad. Las anastomosis múltiples en un paciente inestable y la resección en bloque aumentan fugas e intestino corto.
+
+@3 3 REES08,HOLCOMB
+Prematuro de 25 semanas, 690 g, de 7 días, tratado con indometacina e hidrocortisona. Presenta de forma súbita abdomen distendido azulado y aire libre sin neumatosis. ¿Cuál es el diagnóstico más probable?
++ Perforación intestinal espontánea
+- Enterocolitis necrosante estadio IIIB
+- Íleo meconial complicado
+- Vólvulo de intestino medio
+= La perforación focal espontánea aparece en la primera o segunda semana en prematuros extremos, suele ser antimesentérica del íleon terminal y se relaciona con esteroides e indometacina tempranos. Falta la neumatosis.
+
+@3 4 HOLCOMB,PURI
+RN de 4 días con vólvulo de intestino medio. Tras devolvular y aplicar compresas tibias 20 minutos, el intestino desde el yeyuno proximal hasta el colon transverso sigue oscuro, sin perforación. ¿Cuál es la mejor conducta?
++ Cierre temporal y nueva revisión en 24–48 horas
+- Resección inmediata de todo el intestino medio
+- Completar el Ladd y cerrar sin nueva revisión
+- Derivación yeyunocólica laterolateral
+= La segunda revisión da tiempo a recuperar segmentos de viabilidad dudosa y evita una enterectomía masiva innecesaria. Solo se reseca lo claramente necrótico.
+
+@3 4 GROSFELD,SBS17
+RN con atresias ileales múltiples (tipo IV): hay seis segmentos viables de 5 a 8 cm y 30 cm de yeyuno proximal dilatado. ¿Qué principio técnico debe guiar la cirugía?
++ Conservar longitud con anastomosis múltiples sobre una sonda
+- Resecar en bloque todos los segmentos atrésicos
+- Ileostomía proximal y abandono del intestino distal
+- Derivación del yeyuno al colon transverso
+= Cada centímetro cuenta para la autonomía enteral. Las anastomosis seriadas sobre una sonda transluminal permiten conservar segmentos cortos viables, incluida la válvula ileocecal.
+
+@3 3 HOLCOMB,PURI
+RN con distensión, calcificaciones abdominales y una masa quística grande con nivel hidroaéreo. ¿Cuál es la explicación más probable?
++ Peritonitis meconial con seudoquiste por perforación intrauterina
+- Duplicación gástrica comunicante con el colon
+- Teratoma retroperitoneal infectado con comunicación intestinal
+- Quiste de colédoco roto
+= La perforación prenatal causa peritonitis química, calcificación y, si no sella, un seudoquiste gigante. Se trata con drenaje, resección del segmento y estoma o anastomosis según la estabilidad; debe buscarse fibrosis quística.
+
+@3 4 ERNICAHD,HOLCOMB
+RN con atresia de colon transverso tipo III y colostomía. Antes de restablecer la continuidad, ¿qué condición asociada debe descartarse con biopsia del segmento distal?
++ Enfermedad de Hirschsprung
+- Poliposis juvenil
+- Linfangiectasia intestinal
+- Enfermedad de Crohn
+= La atresia de colon puede coexistir con aganglionosis distal. Omitir la biopsia conduce a fuga u obstrucción de la anastomosis.
+
+@3 3 ERNICAEA,EAESPGHAN
+Lactante de 4 meses operado de atresia de esófago con tos al beber, neumonías de repetición y distensión por aire. ¿Qué estudio confirma mejor una fístula recurrente?
++ Broncoscopia o esofagograma en prono con retiro de la sonda
+- pH-impedancia de 24 horas
+- Gammagrama de vaciamiento gástrico con imágenes tardías
+- Radiografía lateral de cuello en inspiración
+= La fístula recurrente (3–10 %) puede pasar inadvertida en un esofagograma simple. La broncoscopia permite canularla e instilar azul de metileno, y el esofagograma con retiro de sonda a presión aumenta la sensibilidad.
+
+@3 4 CCDH,HOLCOMB
+RN sano al nacer que presenta sepsis por estreptococo del grupo B a las 24 horas. Una semana después reaparece la dificultad respiratoria y la radiografía muestra el hígado en el hemitórax derecho. ¿Cuál es el diagnóstico?
++ Hernia diafragmática derecha de presentación tardía
+- Derrame paraneumónico derecho con loculación basal
+- Secuestro pulmonar extralobar
+- Parálisis frénica obstétrica
+= La asociación de sepsis temprana por estreptococo del grupo B con hernia diafragmática derecha tardía está bien descrita. La infección reduce la distensibilidad y retrasa la herniación evidente.
+
+@3 4 PURI,HOLCOMB
+RN de 36 semanas, 2,400 g, estable, con atresia de esófago tipo C y atresia duodenal. ¿Cuál es la prioridad quirúrgica más segura?
++ Controlar primero la fístula traqueoesofágica
+- Reparar el duodeno y diferir el tórax 2 semanas
+- Gastrostomía y reparación de ambas a los 3 meses
+- Piloromiotomía y esperar el cierre de la fístula
+= El estómago y el duodeno forman un asa cerrada que se distiende a través de la fístula, con riesgo de perforación y aspiración. Se liga la fístula primero; el duodeno se repara en el mismo tiempo o después, según la estabilidad.
+
+@4 3 CCDH,HOLCOMB
+RN con hernia diafragmática izquierda ventilado con PIP de 24 cmH₂O presenta caída súbita de SpO₂ a 52 %, bradicardia e hipotensión, con transiluminación positiva en el hemitórax derecho. ¿Qué se hace primero?
++ Descompresión pleural derecha inmediata
+- Aumentar la PIP a 32 cmH₂O
+- Solicitar radiografía y esperar el resultado
+- Punción del hemitórax izquierdo
+= Es un neumotórax a tensión contralateral, complicación letal del pulmón menos hipoplásico. Se descomprime por clínica; aumentar la presión lo agrava.
+
+@4 3 MALROTAPSA,HOLCOMB
+RN de 6 días con 10 horas de vómito verde, sangre por recto, abdomen tenso, presión arterial de 45/20 mmHg y lactato de 7 mmol/L. ¿Cuál es la conducta correcta?
++ Reanimar durante el traslado a laparotomía sin esperar contraste
+- Serie esofagogastroduodenal antes de decidir la laparotomía
+- Colon por enema y observación por 6 horas
+- Tomografía abdominal con contraste intravenoso
+= El vómito biliar con choque y sangrado es vólvulo con isquemia hasta demostrar lo contrario. Los estudios se reservan para pacientes estables.
+
+@4 3 WALLDEF
+RN con gastrosquisis que llega con las asas violáceas y congestivas; el defecto mide 1.5 cm. ¿Cuál es la primera maniobra?
++ Ampliar el defecto y corregir la torsión del mesenterio
+- Colocar el silo sin modificar el anillo
+- Resecar las asas violáceas en la cuna
+- Cubrir con gasas y trasladar a quirófano en 6 horas
+= El anillo estrecho estrangula el pedículo; ampliar la fascia y enderezar el mesenterio puede recuperar la perfusión en minutos. Un silo sobre un anillo estrecho mantiene la isquemia.
+
+@4 3 IAH13,HOLCOMB
+RN de 36 semanas con gastrosquisis. Después de la reducción primaria presenta oliguria, aumento de las presiones ventilatorias, hipotensión y mala perfusión de las piernas. ¿Cuál es la conducta prioritaria?
++ Descomprimir el abdomen de urgencia y colocar un silo
+- Furosemida intravenosa en bolo
+- Incrementar la PEEP, la sedación y la relajación muscular
+- Bicarbonato de sodio en infusión
+= Es un síndrome compartimental abdominal. El tratamiento es descompresión; el diurético y el bicarbonato tratan consecuencias y la PEEP alta reduce más el retorno venoso.
+
+@4 4 SPITZ07,HOLCOMB
+RN de 1,400 g con atresia de esófago tipo C, ventilado por síndrome de dificultad respiratoria, presenta distensión extrema, neumoperitoneo y ventilación imposible por la fuga a través de la fístula. ¿Qué debe hacerse?
++ Descomprimir el abdomen y ocluir la fístula de urgencia
+- Gastrostomía abierta sin controlar la fístula
+- Cerrar la perforación gástrica como único procedimiento
+- Aumentar la frecuencia y el volumen corriente
+= El estómago roto deja a la fístula como vía de menor resistencia. Se ocluye de inmediato (tubo traqueal distal a la fístula, balón por broncoscopia o ligadura) y se descomprime el abdomen; tratar solo el estómago no recupera la ventilación.
+
+@4 3 WALLDEF
+RN con gastrosquisis y silo preformado. A las 24 horas las asas se ven oscuras y el anillo del silo comprime el mesenterio. ¿Cuál es la conducta?
++ Retirar el silo, valorar la perfusión y ampliar el defecto
+- Continuar la reducción programada cada 12 horas
+- Elevar el silo y reevaluar al día siguiente
+- Agregar antibiótico tópico sobre las asas
+= El silo transparente permite detectar isquemia. El cambio de color obliga a retirarlo y corregir la compresión o torsión; esperar puede costar todo el intestino medio.
+
+@4 3 NEST,MOSS06
+Prematuro de 24 semanas, 640 g, con neumoperitoneo, dos vasoactivos y FiO₂ de 1.0. ¿Qué opción inicial es aceptable en la cuna?
++ Drenaje peritoneal con reevaluación estrecha
+- Enema con contraste hidrosoluble
+- Antibióticos y nueva radiografía en 24 horas
+- Resección con anastomosis primaria
+= En prematuros extremos inestables el drenaje es una alternativa aceptada a la laparotomía. Debe vigilarse la respuesta porque una parte importante requiere laparotomía posterior.
+
+@4 2 HOLCOMB,WALSH86
+Prematuro de 31 semanas, 1,500 g, estable, con neumoperitoneo por enterocolitis. En la laparotomía hay necrosis de 8 cm de íleon con el resto viable. ¿Cuál es el procedimiento estándar?
++ Resección del segmento necrótico con enterostomía
+- Ileostomía proximal sin resecar la necrosis
+- Cierre primario de la perforación con epiplón
+- Hemicolectomía derecha profiláctica
+= La resección con estoma controla el foco de sepsis y conserva longitud. La anastomosis primaria es opción en casos seleccionados con enfermedad localizada y paciente estable.
+
+@4 3 WALLDEF,PURI
+RN con onfalocele cuya membrana se rompe durante el parto, con hígado e intestino expuestos. ¿Cómo debe manejarse?
++ Cobertura estéril inmediata y silo con reducción gradual
+- Aplicar sulfadiazina argéntica sobre las vísceras
+- Suturar la membrana y esperar la epitelización
+- Reducir todo a presión y cerrar la piel
+= Al perder el saco se comporta como gastrosquisis: hay pérdida de calor, líquidos y riesgo de infección. Se cubre y se coloca silo, con cuidado de no torcer las venas hepáticas al reducir el hígado.
+
+@4 3 HOLCOMB,MALROTAPSA
+RN de 5 días con vómito biliar. El ultrasonido Doppler muestra la vena mesentérica superior enrollada en sentido horario alrededor de la arteria. ¿Qué procede?
++ Laparotomía urgente
+- Serie gastrointestinal a las 24 horas
+- Sonda gástrica y alimentación trófica
+- Repetir el ultrasonido en 12 horas
+= El signo del remolino indica vólvulo de intestino medio y basta para operar. Retrasar la cirugía aumenta el riesgo de necrosis intestinal.
+
+@4 4 ELSO20,CDHEURO
+RN de 38 semanas, 3,100 g, con hernia diafragmática. Con presión media de la vía aérea de 18 cmH₂O, FiO₂ de 1.0 y óxido nítrico mantiene PaO₂ posductal de 35 mmHg durante 4 horas. No tiene hemorragia intracraneal. ¿Cuál es la interpretación?
++ Índice de oxigenación de 51: valorar ECMO
+- Índice de oxigenación de 20: continuar igual
+- Índice de oxigenación de 10: iniciar el destete
+- Índice no calculable sin la PaCO₂
+= IO = presión media × FiO₂ × 100 / PaO₂ = 18 × 1.0 × 100 / 35 = 51. Un valor sostenido mayor de 40 es criterio clásico para considerar ECMO en un RN sin contraindicaciones.
+
+@4 3 HOLCOMB,PURI
+RN de 8 días con eritema periumbilical que en 6 horas se extiende a la pared abdominal, con piel violácea, crepitación, acidosis y choque. ¿Cuál es el tratamiento decisivo?
++ Desbridamiento quirúrgico amplio urgente
+- Mupirocina tópica y curaciones con alcohol
+- Oxígeno hiperbárico como única medida
+- Drenaje percutáneo de la base del cordón
+= La onfalitis puede progresar a fascitis necrosante, con mortalidad muy alta. Requiere reanimación, antibióticos de amplio espectro y desbridamiento inmediato que incluya el tejido necrótico y los vasos umbilicales afectados.
+
+@4 4 HOLCOMB,PURI
+Prematuro ventilado con presiones altas y enfisema intersticial que presenta neumomediastino y aire libre abdominal. El abdomen es blando, no hay sepsis ni neumatosis y la paracentesis no obtiene líquido. ¿Qué conducta es más razonable?
++ Sospechar origen torácico y descartar perforación con contraste hidrosoluble
+- Laparotomía inmediata, porque el aire libre siempre indica perforación
+- Drenaje peritoneal definitivo sin más estudios
+- Toracotomía para cerrar el bronquio lesionado
+= El aire puede disecar desde el tórax hasta el peritoneo. La coexistencia de fuga aérea torácica con abdomen benigno y punción seca orienta a este origen y evita una laparotomía innecesaria.
+
+@4 3 HOLCOMB,PURI
+Prematuro de 4 días con distensión súbita, dificultad respiratoria y bradicardia. Se muestra la radiografía en decúbito supino. ¿Cuál es el primer paso para mejorar la ventilación?
+!cir neumoperitoneo
++ Descompresión abdominal con aguja
+- Enema con medio hidrosoluble
+- Colocación de sonda rectal
+- Cambio a alta frecuencia y observación
+= La gran área radiolúcida ovalada con el ligamento falciforme visible (signo del balón de futbol americano) indica neumoperitoneo masivo. La punción alivia la presión sobre el diafragma mientras se prepara la laparotomía.
+
+@4 4 HOLCOMB,PURI
+Feto de 36 semanas con masa cervical gigante que desplaza la tráquea y polihidramnios. ¿Cuál es el plan de nacimiento más seguro?
++ Procedimiento EXIT para asegurar la vía aérea
+- Parto vaginal y traqueostomía tras pinzar el cordón
+- Cesárea habitual con intubación en la cuna
+- Drenaje de la masa al nacer sin control de la vía aérea
+= El EXIT mantiene la circulación uteroplacentaria mientras se logra la intubación, broncoscopia o traqueostomía. Está indicado cuando se prevé obstrucción de la vía aérea, como en teratoma o malformación linfática cervical.
+
+@4 3 HOLCOMB,PURI
+Dos horas después de un enema con diatrizoato hiperosmolar por íleo meconial, un RN presenta taquicardia, hipotensión y anuria, sin aire libre. ¿Cuál es la causa más probable?
++ Hipovolemia por paso de líquido a la luz intestinal
+- Anafilaxia al medio de contraste
+- Insuficiencia suprarrenal aguda por el estrés del estudio
+- Embolia aérea venosa
+= El contraste hiperosmolar arrastra agua hacia el intestino. Se previene con hidratación antes y durante el procedimiento (1.5–2 veces el mantenimiento) y vigilancia de perforación tardía.
+
+@4 4 SPITZ07,HOLCOMB
+RN en el segundo día posoperatorio de atresia de esófago con deterioro súbito, hidroneumotórax a tensión y saliva abundante por el drenaje. Tras drenar el tórax se estabiliza. ¿Qué indica este cuadro?
++ Dehiscencia mayor temprana que puede requerir reexploración
+- Fuga menor que permite iniciar la alimentación por vía oral
+- Quilotórax que se trata con dieta modificada
+- Atelectasia que se trata con fisioterapia
+= La salida de saliva con neumotórax a tensión en las primeras 48–72 horas sugiere disrupción amplia. Si el tejido lo permite se repara de forma temprana; si no, se drena bien o se deriva.
+
+@4 2 HOLCOMB,NELSON
+RN de 2 días con vómito biliar y distensión en un hospital sin cirujano pediatra. ¿Qué medida es indispensable antes del traslado?
++ Sonda orogástrica a succión y líquidos intravenosos
+- Estimulación rectal y observación en casa
+- Dieta fraccionada con fórmula hidrolizada
+- Metoclopramida intravenosa cada 8 horas
+= El vómito biliar en un RN se considera obstrucción quirúrgica hasta demostrar lo contrario. La descompresión gástrica y la reanimación previenen broncoaspiración y choque durante el traslado urgente.
+
+@5 3 SPITZ94,SPITZ07
+Según la clasificación de Spitz, ¿qué combinación define al grupo con peor pronóstico en la atresia de esófago?
++ Peso menor de 1,500 g y cardiopatía mayor
+- Separación de cabos mayor de 3 cm y prematurez
+- Neumonía y Apgar menor de 7 a los 5 minutos
+- Diagnóstico tardío y fístula proximal
+= El grupo I (sin factores) tuvo supervivencia cercana a 97 %, el grupo II (uno de los dos factores) 59 % y el grupo III (ambos) 22 % en la serie original de 1994; los resultados actuales son mejores, pero el orden se conserva.
+
+@5 2 VACTERL,HOLCOMB
+RN de 2 días con atresia de esófago y ano imperforado. Además del ecocardiograma, ¿qué estudios completan la búsqueda de la asociación VACTERL?
++ Ultrasonido renal y de médula, y radiografías de columna y extremidades
+- Tomografía craneal, electroencefalograma y fondo de ojo con dilatación
+- Biopsia muscular y potenciales evocados
+- Resonancia cardiaca y cistoscopia
+= VACTERL incluye anomalías vertebrales, anorrectales, cardiacas, traqueoesofágicas, renales y de extremidades; se requieren al menos tres. El ultrasonido medular detecta médula anclada mientras la osificación lo permite.
+
+@5 3 HOLCOMB,PURI
+Lactante de 2 meses con cianosis al alimentarse, distensión gaseosa y neumonía recurrente. El esofagograma en prono demuestra una fístula traqueoesofágica en H. ¿Cuál es el abordaje habitual?
++ Cervicotomía derecha
+- Toracotomía izquierda
+- Esternotomía media
+- Laparotomía media
+= La mayoría de las fístulas en H se localiza entre C7 y T2 y se aborda por el cuello. Canularla por broncoscopia facilita identificarla; debe protegerse el nervio laríngeo recurrente.
+
+@5 2 EAESPGHAN,ERNICAEA
+¿Cuál es el tratamiento de primera línea de la estenosis sintomática de la anastomosis esofágica tras reparar una atresia de esófago?
++ Dilatación endoscópica o con balón
+- Resección y nueva anastomosis
+- Prótesis esofágica permanente
+- Sustitución esofágica con colon
+= La mayoría responde a dilataciones cuando hay síntomas. Si es refractaria se busca reflujo y se consideran esteroide intralesional, mitomicina o prótesis temporal antes de resecar.
+
+@5 3 TOTAL
+En el ensayo TOTAL de hernia diafragmática izquierda grave, la oclusión traqueal fetoscópica a las 27–29 semanas se asoció con:
++ Mayor supervivencia y mayor riesgo de parto pretérmino
+- Igual supervivencia y menor riesgo de parto pretérmino
+- Menor supervivencia por daño traqueal
+- Supervivencia sin necesidad de cirugía posnatal
+= La supervivencia al egreso fue 40 % con oclusión y 15 % con manejo expectante. Aumentaron la rotura prematura de membranas y el parto pretérmino, y hubo complicaciones al retirar el balón.
+
+@5 3 CCDH,HOLCOMB
+Niño de 14 meses operado de hernia diafragmática al nacer. Tiene vómito intermitente y la radiografía muestra asas en el hemitórax izquierdo. ¿Cuál es el principal factor de riesgo de esta complicación?
++ Defecto grande reparado con parche
+- Sexo femenino
+- Reparación después de las 48 horas
+- Uso previo de óxido nítrico
+= La recurrencia es más frecuente en defectos grandes que requieren parche, porque el material no crece con el paciente, y en reparaciones toracoscópicas. Justifica seguimiento con radiografías.
+
+@5 2 WALLDEF
+¿Cuál es el factor materno asociado de forma más constante con la gastrosquisis?
++ Edad menor de 20 años
+- Edad mayor de 40 años
+- Diabetes gestacional
+- Multiparidad
+= La edad materna joven es la asociación epidemiológica más sólida. La edad avanzada se relaciona con onfalocele por su vínculo con aneuploidías.
+
+@5 3 WALLDEF
+Embarazo de 37 semanas con feto con gastrosquisis, sin dilatación intestinal ni restricción grave del crecimiento. ¿Qué afirmación sobre la vía de nacimiento es correcta?
++ La cesárea se reserva para indicaciones obstétricas
+- La cesárea programada mejora la supervivencia
+- El parto vaginal está contraindicado
+- Debe interrumpirse antes de la semana 34
+= No se ha demostrado beneficio de la cesárea sistemática. Lo importante es el nacimiento en un centro con cirugía y cuidados intensivos neonatales; la prematurez electiva empeora el resultado.
+
+@5 3 WALLDEF
+¿Qué determina principalmente el pronóstico de un RN con onfalocele?
++ Las anomalías asociadas y la hipoplasia pulmonar
+- El diámetro del cordón umbilical
+- El momento en que se desprende la membrana
+- La técnica elegida para cerrar la piel
+= Las cardiopatías, cromosomopatías y la insuficiencia respiratoria de los defectos gigantes explican la mayor parte de la mortalidad, más que la técnica de cierre.
+
+@5 2 HOLCOMB,ZIEGLER
+Durante la cirugía de una obstrucción duodenal neonatal se encuentra páncreas anular. ¿Qué debe hacerse?
++ Derivación duodenoduodenal sin seccionar el páncreas
+- Sección del anillo pancreático por su cara anterior
+- Pancreatoduodenectomía
+- Dilatación transluminal del anillo
+= Dividir el anillo expone a fístula pancreática y no resuelve la estenosis duodenal intrínseca que suele acompañarlo. Se deriva por delante del páncreas.
+
+@5 3 HOLCOMB,ZIEGLER
+RN con heterotaxia operado por obstrucción duodenal. Una vena gruesa cruza por delante de la segunda porción del duodeno. ¿Qué estructura es y cómo se procede?
++ Vena porta preduodenal; se respeta y se hace una derivación
+- Vena gonadal derecha; puede ligarse
+- Vena renal izquierda; se reimplanta
+- Vena cólica media; se secciona sin consecuencias
+= La vena porta preduodenal se asocia con malrotación, heterotaxia y atresia biliar sindrómica. Rara vez es la causa de la obstrucción, pero lesionarla es catastrófico.
+
+@5 3 GROSFELD,HOLCOMB
+RN con atresia yeyunal a 10 cm del ligamento de Treitz, cabo proximal de 5 cm de diámetro y longitud intestinal limitada. ¿Qué maniobra mejora el vaciamiento sin sacrificar longitud?
++ Enteroplastia de reducción en el borde antimesentérico
+- Resección de los primeros 20 cm de yeyuno proximal
+- Yeyunostomía terminal definitiva
+- Anastomosis laterolateral con asa ciega
+= El segmento muy dilatado tiene peristalsis ineficaz. Cuando no puede resecarse por su cercanía al Treitz o por intestino corto, se reduce su calibre (o se pliega).
+
+@5 2 WALSH86,BELL78
+Prematuro de 30 semanas con distensión, sangre en heces, abdomen doloroso sin ruidos, neumatosis, acidosis metabólica leve y trombocitopenia leve. No hay aire libre ni hipotensión. ¿Qué estadio de Bell modificado le corresponde?
++ IIB
+- IB
+- IIA
+- IIIB
+= El estadio IIA es enfermedad definida con paciente poco grave; IIB agrega acidosis y trombocitopenia leves con signos abdominales; IIIA implica enfermedad avanzada con choque e intestino íntegro, y IIIB, perforación.
+
+@5 2 HOLCOMB,WALSH86
+Prematuro con enterocolitis tratada sin cirugía que a las 6 semanas presenta distensión, estreñimiento y sangrado escaso. ¿Cuál es la complicación más probable y su sitio habitual?
++ Estenosis del colon, sobre todo izquierdo
+- Intususcepción ileoileal
+- Divertículo de Meckel inflamado
+- Aganglionosis adquirida del recto
+= Las estenosis aparecen en 10–35 % de los sobrevivientes, en su mayoría en el colon. Se confirman con enema contrastado antes de reiniciar la vía oral plena o cerrar un estoma.
+
+@5 1 HOLCOMB,WALSH86
+¿Qué segmentos afecta con más frecuencia la enterocolitis necrosante?
++ Íleon terminal y colon
+- Duodeno y yeyuno proximal
+- Estómago y duodeno
+- Recto y conducto anal
+= El íleon terminal y el colon proximal son los sitios más afectados; en la mitad de los casos participan ambos. La forma panintestinal (totalis) tiene la mayor mortalidad.
+
+@5 3 HOLCOMB,MALROTAPSA
+Lactante de 5 semanas con vómito verde intermitente. Se muestra la serie esofagogastroduodenal. ¿Cuál es el tratamiento?
+!cir sacacorchos
++ Procedimiento de Ladd urgente
+- Piloromiotomía extramucosa
+- Duodenoduodenostomía electiva
+- Tratamiento médico del reflujo
+= El duodeno en sacacorchos a la derecha de la columna indica malrotación con vólvulo. Es una urgencia aunque el paciente luzca estable.
+
+@5 2 HOLCOMB,PURI
+RN hijo de madre con diabetes, distendido y sin evacuar a las 48 horas. El enema muestra colon izquierdo de calibre pequeño hasta el ángulo esplénico y después evacúa. ¿Cuál es el diagnóstico?
++ Síndrome de colon izquierdo pequeño
+- Atresia de colon
+- Íleo meconial
+- Aganglionosis colónica total
+= Es una obstrucción funcional transitoria asociada con diabetes materna y magnesio. El enema es diagnóstico y terapéutico; si persisten los síntomas se realiza biopsia rectal para descartar Hirschsprung.
+
+@5 3 HOLCOMB,PURI
+RN de 5 días con quiste ovárico de 6 cm. El ultrasonido muestra un nivel líquido-detritus en su interior. ¿Qué sugiere este aspecto?
++ Torsión o hemorragia intraquística
+- Quiste folicular simple en regresión
+- Duplicación intestinal no complicada
+- Tumor de células germinales maligno
+= Los quistes simples son anecoicos y los menores de 4–5 cm se vigilan. El aspecto complejo indica torsión, muchas veces prenatal; la cirugía busca conservar tejido ovárico.
+
+@5 3 HOLCOMB,PURI
+RN con vómito no biliar, burbuja gástrica única en la radiografía y ampollas cutáneas. ¿Qué asociación debe sospecharse?
++ Atresia pilórica con epidermólisis bulosa
+- Estenosis hipertrófica del píloro con ictiosis
+- Atresia duodenal con trisomía 18
+- Duplicación antral con mastocitosis
+= La atresia pilórica se asocia con epidermólisis bulosa por variantes en la integrina α6β4. El manejo de la piel y de la vía aérea condiciona el pronóstico.
+
+@5 4 HOLCOMB,PURI
+Prematuro de 900 g con sonda orogástrica de colocación difícil, sangre en la sonda y punta en el hemitórax derecho. Se refiere como atresia de esófago. ¿Cuál es el diagnóstico y el manejo inicial?
++ Perforación esofágica iatrógena; ayuno y antibióticos
+- Atresia tipo C; toracotomía y ligadura urgente de la fístula
+- Fístula en H; cervicotomía derecha
+- Duplicación esofágica; resección electiva
+= La perforación por sonda en el prematuro simula atresia. Suele resolverse con tratamiento conservador, retiro de la sonda y drenaje si hay colección; una toracotomía por error es evitable.
+
+@5 3 HOLCOMB,ERNICAEA
+¿Qué aporta la broncoscopia preoperatoria en un RN con atresia de esófago?
++ Localiza la fístula distal y detecta fístulas proximales
+- Sustituye al ecocardiograma para definir el arco aórtico
+- Permite dilatar el bolsón superior
+- Evita la ligadura de la fístula
+= Define la altura de la fístula, detecta una fístula proximal no sospechada, hendidura laríngea y traqueomalacia, y puede cambiar el plan quirúrgico.
+
+@5 3 CCDH,CDHEURO
+Feto de 28 semanas con hernia diafragmática izquierda. ¿Qué combinación indica peor pronóstico?
++ Relación pulmón-cabeza observada/esperada menor de 25 % e hígado en tórax
+- Relación observada/esperada de 60 % con hígado en posición abdominal
+- Polihidramnios leve con estómago abdominal
+- Relación observada/esperada de 50 % sin cardiopatía
+= La relación observada/esperada menor de 25 % con hígado herniado define enfermedad grave. Orienta la consejería, el sitio de nacimiento y la posible oclusión traqueal fetal.
+
+@6 4 ELSO20
+RN con hernia diafragmática e hipoxemia refractaria. ¿Cuál de estas condiciones contraindica habitualmente el ECMO neonatal?
++ Hemorragia intraventricular grado III con peso de 1,500 g
+- Hígado herniado con relación pulmón-cabeza baja
+- pH de 7.15 con PaCO₂ de 80 mmHg refractarios
+- Cortocircuito de derecha a izquierda por el conducto
+= El sangrado intracraneal significativo, el peso menor de 2 kg y la edad gestacional menor de 34 semanas son contraindicaciones habituales. Las otras opciones describen la gravedad que motiva el soporte.
+
+@6 3 CCDH,HOLCOMB
+¿Qué secuela exige valoración periódica en pacientes con hernia diafragmática que requirieron ECMO, aunque el tamiz neonatal sea normal?
++ Hipoacusia neurosensorial progresiva
+- Glaucoma congénito
+- Diabetes insípida
+- Hipoparatiroidismo primario persistente
+= La pérdida auditiva puede ser tardía y progresiva. El seguimiento también incluye neumopatía, hipertensión pulmonar, reflujo, falla de crecimiento, escoliosis y neurodesarrollo.
+
+@6 4 HOLCOMB,ERNICAEA
+En la atresia de esófago de brecha larga, ¿en qué consiste el principio de la técnica de Foker?
++ Inducir crecimiento de los cabos con suturas de tracción
+- Alargar el bolsón con esofagostomías cutáneas sucesivas
+- Interponer un segmento pediculado de yeyuno
+- Tubulizar la curvatura mayor del estómago
+= La tracción externa progresiva estimula el crecimiento y permite una anastomosis primaria diferida. Las esofagostomías sucesivas corresponden a la técnica de Kimura.
+
+@6 4 HOLCOMB,PURI
+Lactante de 7 meses operado de atresia de esófago con disfagia al iniciar sólidos. Hay una estenosis corta del tercio inferior que no cede a tres dilataciones y la ecoendoscopia muestra cartílago en la pared. ¿Cuál es el tratamiento?
++ Resección segmentaria con anastomosis
+- Dilataciones semanales durante un año
+- Miotomía de Heller
+- Funduplicatura de Nissen aislada
+= La estenosis congénita por restos traqueobronquiales contiene cartílago y no responde a dilatación, que además puede perforar. Es una asociación conocida de la atresia de esófago.
+
+@6 4 HOLCOMB,PURI
+RN con estridor y aspiración con cada toma. La broncoscopia muestra una hendidura posterior que atraviesa por completo el cricoides y llega a la tráquea cervical. ¿Qué tipo de Benjamin e Inglis es?
++ Tipo III
+- Tipo I
+- Tipo II
+- Tipo IV
+= El tipo I es supraglótico interaritenoideo; el II llega al cricoides en forma parcial; el III lo atraviesa por completo con o sin tráquea cervical, y el IV se extiende a la tráquea torácica.
+
+@6 4 ERNICAEA,HOLCOMB
+RN con atresia de esófago y abdomen sin gas. En la endoscopia, el bolsón superior burbujea con cada ventilación. ¿Qué variante explica mejor estos hallazgos?
++ Atresia con fístula proximal (tipo B)
+- Atresia sin fístula (tipo A)
+- Atresia con fístula distal (tipo C)
+- Fístula sin atresia (tipo E)
+= El abdomen sin gas descarta una fístula distal permeable y el burbujeo revela comunicación del bolsón con la tráquea. Si no se reconoce, persisten la aspiración y la fuga tras la reparación.
+
+@6 3 PURI,HOLCOMB
+RN con onfalocele epigástrico, hendidura esternal distal, defecto diafragmático anterior, defecto pericárdico y cardiopatía. ¿Cuál es el diagnóstico?
++ Pentalogía de Cantrell
+- Síndrome de Beckwith-Wiedemann
+- Complejo OEIS
+- Síndrome de Poland
+= Los cinco defectos de la línea media definen la pentalogía. El pronóstico depende de la cardiopatía y de la ectopia cordis. El complejo OEIS incluye onfalocele, extrofia, ano imperforado y defectos espinales.
+
+@6 4 HOLCOMB,PURI
+Feto de 25 semanas con teratoma sacrococcígeo sólido de crecimiento rápido, cardiomegalia, gasto cardiaco combinado alto, placentomegalia y ascitis incipiente. ¿Qué opción se considera en centros especializados?
++ Cirugía fetal para interrumpir el robo vascular del tumor
+- Observación hasta el término y parto vaginal instrumentado
+- Quimioterapia materna con platino
+- Amniorreducción como tratamiento definitivo
+= La hidropesía por gasto alto antes de la viabilidad es casi siempre letal sin intervención. Después de las 28–30 semanas se prefiere el nacimiento temprano con control del tumor.
+
+@6 3 MOMS
+En el ensayo MOMS, la reparación prenatal del mielomeningocele antes de la semana 26 redujo:
++ La necesidad de derivación ventriculoperitoneal a los 12 meses
+- La frecuencia de rotura de membranas y parto pretérmino
+- La dehiscencia de la cicatriz uterina
+- La mortalidad perinatal a cero
+= La derivación se colocó en 40 % con cirugía prenatal y 82 % con cirugía posnatal, y mejoró la función motora a los 30 meses. El costo fue más prematurez y dehiscencia uterina.
+
+@6 4 NEST
+¿Cuál fue el hallazgo principal del ensayo NEST, que comparó laparotomía y drenaje peritoneal iniciales en prematuros extremos?
++ Sin diferencia global; probable beneficio de la laparotomía en enterocolitis
+- Menor mortalidad con drenaje en todos los diagnósticos
+- Beneficio de la laparotomía solo en perforación espontánea
+- Mayor discapacidad con laparotomía sin importar el diagnóstico
+= Muerte o alteración del neurodesarrollo a los 18–22 meses fue similar en el conjunto (69 y 70 %). En el subgrupo con diagnóstico preoperatorio de enterocolitis el resultado favoreció a la laparotomía (69 contra 85 %).
+
+@6 4 REES08,MOSS06
+¿Qué mostró el ensayo de Rees sobre el drenaje peritoneal en prematuros con perforación intestinal?
++ La mayoría de los drenados requirió laparotomía posterior
+- El drenaje fue el tratamiento definitivo en más de 90 %
+- La mortalidad con drenaje fue nula
+- El drenaje evitó las estenosis tardías
+= Cerca de tres cuartas partes del grupo con drenaje necesitó laparotomía y el drenaje fue tratamiento definitivo en una minoría. No hubo ventaja de supervivencia demostrable frente a la laparotomía.
+
+@6 4 TTC7A13
+Dos hermanos presentan atresias intestinales múltiples desde el píloro hasta el recto e inmunodeficiencia combinada. ¿Qué gen debe estudiarse?
++ TTC7A
+- RET
+- CFTR
+- PHOX2B
+= Las variantes bialélicas en TTC7A causan atresia intestinal múltiple hereditaria con inmunodeficiencia. La recurrencia tras la resección y el mal pronóstico cambian la consejería y el plan quirúrgico.
+
+@6 4 MALROTAPSA
+Niña de 9 años con heterotaxia y rotación intestinal anormal descubierta de forma incidental, sin síntomas. Según la revisión de la APSA, ¿qué postura es la más apegada a la evidencia?
++ Individualizar; la observación es una opción razonable
+- Procedimiento de Ladd obligatorio en todos los casos
+- Resección intestinal segmentaria profiláctica
+- Apendicectomía aislada como tratamiento suficiente
+= El riesgo de vólvulo disminuye con la edad y la evidencia en asintomáticos es de bajo nivel. Se pondera la anchura del mesenterio, la edad, la cardiopatía y la decisión informada de la familia.
+
+@6 4 HOLCOMB,PURI
+Adolescente de 13 años operada de atresia duodenal al nacer, con plenitud, vómito y peso estacionario. La serie muestra duodeno proximal muy dilatado con anastomosis permeable. ¿Cuál es el diagnóstico y su tratamiento?
++ Megaduodeno; duodenoplastia de reducción
+- Estenosis de la anastomosis; dilatación única
+- Síndrome de Wilkie; dieta hipercalórica
+- Membrana ileal residual; ileostomía
+= El megaduodeno con mala propulsión puede manifestarse años después. Si la anastomosis es permeable, el problema es la dismotilidad del segmento dilatado y se reduce su calibre.
+
+@6 4 HOLCOMB,ZIEGLER
+En un íleo meconial que no cede con enema se decide una enterostomía de Bishop-Koop. ¿En qué consiste?
++ Cabo proximal anastomosado al lado del distal, con el distal como estoma
+- Cabo distal anastomosado al lado del proximal, con el proximal como estoma
+- Estoma en doble cañón con aplastamiento de la espuela
+- Enterotomía con irrigación y cierre primario
+= El Bishop-Koop permite el paso distal y la irrigación por el estoma. La segunda opción describe la enterostomía de Santulli y la tercera, la de Mikulicz.
+
+@6 4 SILO08,WALLDEF
+¿Qué mostró el ensayo aleatorizado que comparó el silo preformado sistemático con el intento de cierre primario en gastrosquisis?
++ Resultados similares en días de ventilación y estancia
+- El doble de mortalidad con el silo
+- Eliminación de la sepsis con el cierre primario
+- Menos atresias intestinales con el silo
+= El uso sistemático del silo fue seguro y tuvo resultados semejantes al cierre primario. La elección se individualiza según la relación entre contenido y continente y las presiones.
+
+@6 3 SANDLER,WALLDEF
+¿Cuáles son la ventaja y la desventaja principales del cierre sin sutura con el cordón umbilical en la gastrosquisis?
++ Evita anestesia general; aumenta la hernia umbilical
+- Elimina el íleo; aumenta la atresia intestinal
+- Acorta la nutrición parenteral; aumenta la mortalidad
+- Evita la hernia umbilical; prolonga la ventilación
+= El cierre con cordón y apósito puede hacerse en la cuna, con menos ventilación y anestesia. La hernia umbilical es más frecuente, pero muchas cierran solas.
+
+@6 4 PURI,HOLCOMB
+En gemelos unidos por el tórax, ¿qué hallazgo limita más la posibilidad de separación?
++ Fusión ventricular cardiaca
+- Fusión hepática parcial
+- Puente cutáneo extenso
+- Fusión del intestino delgado distal
+= La unión ventricular es prácticamente incompatible con la separación exitosa de ambos. La fusión hepática e intestinal suele poder dividirse con planeación por imagen.
+
+@6 4 PURI,HOLCOMB
+Feto de 24 semanas con pulmones hiperecogénicos muy grandes, diafragma invertido, tráquea dilatada, ascitis y corazón pequeño. ¿Cuál es el diagnóstico y el plan al nacer?
++ Obstrucción alta congénita de la vía aérea; EXIT con traqueostomía
+- Malformación microquística bilateral; lobectomía temprana
+- Secuestro pulmonar bilateral; observación posnatal
+- Quilotórax congénito; toracocentesis en la cuna
+= Es el síndrome CHAOS, por atresia laríngea o traqueal. El líquido pulmonar retenido distiende la vía aérea; sin EXIT y traqueostomía el RN no puede ventilarse.
+
+@6 3 HOLCOMB,PURI
+RN de 10 días con ascitis. La paracentesis obtiene líquido lechoso con 1,200 células/µL, 90 % linfocitos y triglicéridos de 450 mg/dL. ¿Cuál es el manejo inicial?
++ Nutrición parenteral o fórmula con triglicéridos de cadena media
+- Laparotomía exploradora inmediata
+- Derivación peritoneovenosa colocada de primera intención
+- Antibióticos intravenosos por 21 días
+= Es ascitis quilosa congénita. La mayoría responde a reposo intestinal o dieta con triglicéridos de cadena media, con octreótido si persiste; la cirugía se reserva para falla de 4–6 semanas.
+
+@6 4 CDHEURO
+Según el consenso europeo para hernia diafragmática, ¿qué objetivo ventilatorio es correcto en la fase inicial?
++ PaCO₂ de 50–70 mmHg con PIP de 25 cmH₂O o menos
+- PaCO₂ de 30–40 mmHg con PIP sin límite
+- SpO₂ posductal mayor de 95 % con FiO₂ de 1.0
+- pH mayor de 7.45 con infusión de bicarbonato
+= La ventilación suave con hipercapnia permisiva reduce el barotrauma. Se acepta SpO₂ preductal de 80–95 % con pH mayor de 7.2 mientras la perfusión sea adecuada.

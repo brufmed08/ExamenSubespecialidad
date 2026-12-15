@@ -176,11 +176,12 @@ export default async function handler(req) {
 
   const action = String(m.action || '');
   const token = (req.headers.get('authorization') || '').replace(/^Bearer\s+/i, '');
-  /* Módulo de exámenes para residentes (acciones «res.*»). */
-  if (action.startsWith('res.')) {
+  /* Exámenes para residentes: «res.*» es Neonatología y «cir.*», Cirugía Pediátrica (mismo motor, datos separados). */
+  const area = { 'res.': 'neo', 'cir.': 'cir' }[action.slice(0, 4)];
+  if (area) {
     try {
       const mod = createResidentes({ store: sqlStore(pool()), sha256: s => crypto.createHash('sha256').update(s, 'utf8').digest('hex'),
-        rand: n => crypto.randomBytes(n).toString('hex'), now: () => Date.now(),
+        rand: n => crypto.randomBytes(n).toString('hex'), now: () => Date.now(), area,
         pdf: PDF, mail: { configured: smtpConfigured, send: sendMail } });
       return json(await mod.handle(action.slice(4), m.params || {}, token));
     } catch (e) {

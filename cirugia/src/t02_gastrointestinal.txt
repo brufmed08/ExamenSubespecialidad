@@ -1,0 +1,842 @@
+@1 1 HOLCOMB,NELSON
+¿Qué alteración metabólica es característica de la estenosis hipertrófica del píloro con vómito prolongado?
++ Alcalosis metabólica hipoclorémica e hipopotasémica
+- Acidosis metabólica hiperclorémica con potasio alto
+- Acidosis respiratoria con cloro normal
+- Alcalosis respiratoria con hipernatremia
+= Se pierden hidrógeno y cloro por el vómito gástrico. El riñón conserva sodio a cambio de potasio e hidrógeno, lo que produce aciduria paradójica en fases avanzadas.
+
+@1 2 HOLCOMB,NELSON
+Lactante de 5 semanas con vómito no biliar en proyectil. Se muestra el ultrasonido con sus mediciones. ¿Cuál es el diagnóstico?
+!cir piloro
++ Estenosis hipertrófica del píloro
+- Espasmo pilórico transitorio
+- Membrana antral
+- Duplicación gástrica
+= Un grosor muscular de 3–4 mm o más con un canal de 15–17 mm o más confirma el diagnóstico en el contexto clínico adecuado. En el espasmo las medidas cambian durante el estudio.
+
+@1 2 HOLCOMB,NELSON
+Lactante de 5 semanas con estenosis pilórica. ¿Qué valores permiten programar la piloromiotomía con seguridad?
++ Cloro de 102 mEq/L y bicarbonato de 25 mEq/L
+- Cloro de 84 mEq/L y bicarbonato de 36 mEq/L
+- Cloro de 90 mEq/L y bicarbonato de 34 mEq/L
+- Cloro de 95 mEq/L y potasio de 2.6 mEq/L
+= La piloromiotomía no es una urgencia. Se opera con cloro de 100 mEq/L o más, bicarbonato menor de 30 y potasio normal, porque la alcalosis deprime la respiración y favorece apnea posoperatoria.
+
+@1 1 INTUSAPSA,HOLCOMB
+¿Cuál es la causa más frecuente de invaginación intestinal entre los 3 meses y los 3 años?
++ Hiperplasia linfoide del íleon terminal sin lesión anatómica
+- Divertículo de Meckel invertido que actúa como punto guía
+- Linfoma de Burkitt ileocecal
+- Duplicación intestinal del ciego
+= Más de 90 % es ileocólica e idiopática, atribuida a hiperplasia de las placas de Peyer tras infección viral. Los puntos guía anatómicos son más comunes fuera de esta edad.
+
+@1 2 INTUSAPSA,HOLCOMB
+Lactante de 9 meses, estable, con cólico intermitente y letargo. Se muestra el corte transversal del ultrasonido. ¿Cuál es el tratamiento de primera línea?
+!cir diana
++ Reducción con enema neumático o hidrostático
+- Laparotomía con resección ileocecal
+- Antibiótico y observación por 24 horas
+- Colonoscopia con reducción instrumentada
+= La imagen en diana indica invaginación. Sin peritonitis, perforación ni choque persistente, el enema guiado por fluoroscopia o ultrasonido logra la reducción en 80–90 %.
+
+@1 2 HOLCOMB,WSES
+En la escala pediátrica de apendicitis (PAS), ¿qué dato aporta 2 puntos?
++ Dolor en la fosa iliaca derecha con la tos, el salto o la percusión
+- Migración del dolor desde el epigastrio a la fosa iliaca derecha
+- Temperatura de 38 °C o más
+- Leucocitosis mayor de 10,000/µL
+= Valen 2 puntos el dolor a la palpación en la fosa iliaca derecha y el dolor con tos, salto o percusión. Migración, anorexia, náusea, fiebre, leucocitosis y neutrofilia valen 1 punto cada una.
+
+@1 1 HOLCOMB,MECKEL
+¿Por qué sangra un divertículo de Meckel?
++ Por úlcera del íleon secundaria a mucosa gástrica ectópica
+- Por angiodisplasia de la base del divertículo
+- Por várices de la vena onfalomesentérica
+- Por invasión de parásitos en la punta del divertículo
+= El ácido de la mucosa gástrica ectópica ulcera el íleon adyacente y causa sangrado indoloro. El gammagrama con pertecnetato de tecnecio 99m detecta esa mucosa.
+
+@1 1 HOLCOMB,HERNIAAAP
+¿Cuál es la causa de la hernia inguinal en la mayoría de los niños?
++ Persistencia del proceso vaginal
+- Debilidad de la fascia transversalis
+- Aumento de la presión por estreñimiento
+- Defecto de la aponeurosis del oblicuo mayor
+= Casi todas son indirectas. Son más frecuentes del lado derecho (60 %), en varones y en prematuros. Por eso basta la ligadura alta del saco, sin reparar la pared posterior.
+
+@1 1 UMBIL17,HOLCOMB
+Niña de 2 años con hernia umbilical asintomática de 1 cm. ¿Cuál es la conducta recomendada?
++ Observar hasta los 4–5 años
+- Operar de inmediato por riesgo de estrangulación
+- Fajar el abdomen con una moneda
+- Solicitar tomografía de pared abdominal
+= La mayoría cierra sola antes de los 5 años y la incarceración es rara. La cirugía se considera si persiste, si el defecto es grande (mayor de 1.5–2 cm) o si hay síntomas.
+
+@1 2 BATT21,FB15
+Preescolar de 2 años que deglutió una pila de botón hace una hora; la radiografía la muestra en el esófago. ¿Cuál es la conducta?
++ Extracción endoscópica de urgencia, idealmente en menos de 2 horas
+- Observación y radiografía a las 24 horas
+- Inducir el vómito con jarabe de ipecacuana
+- Empujarla al estómago con alimento sólido y repetir la radiografía
+= La corriente genera hidróxido en el polo negativo y causa necrosis en 2 horas. A diferencia de una moneda en un niño asintomático, no puede esperar.
+
+@1 2 HOLCOMB,ZIEGLER
+Niño de 4 años con nódulo de 8 mm en la línea media entre xifoides y ombligo, doloroso al ejercicio. ¿Qué afirmación es correcta?
++ Es una hernia epigástrica y no cierra sola
+- Es una hernia umbilical y cerrará a los 5 años
+- Es un lipoma y no requiere seguimiento
+- Es una diástasis de rectos y requiere malla
+= La hernia epigástrica contiene grasa preperitoneal que pasa por un defecto de la línea alba. No involuciona; si causa síntomas se cierra el defecto, que conviene marcar antes de la anestesia.
+
+@1 1 GERD18,NELSON
+Lactante de 3 meses que regurgita después de cada toma, gana peso y está contento. ¿Cuál es el manejo inicial?
++ Orientar a la familia y evitar la sobrealimentación
+- Omeprazol durante 12 semanas
+- Funduplicatura laparoscópica
+- Serie esofagogastroduodenal seguida de endoscopia
+= Es reflujo fisiológico, que mejora entre los 6 y 12 meses. Los inhibidores de bomba no disminuyen la regurgitación ni el llanto en lactantes sanos y aumentan el riesgo de infecciones.
+
+@1 2 FB15,HOLCOMB
+Niño de 4 años asintomático; la radiografía muestra una moneda en el estómago. ¿Cuál es la conducta?
++ Observación y extracción si no avanza en 2 a 4 semanas
+- Endoscopia inmediata en menos de 2 horas
+- Laparotomía con gastrotomía
+- Laxante estimulante y tomografía de abdomen cada día
+= Más de 80–90 % de los objetos romos que llegan al estómago se expulsa. Se extraen si hay síntomas, si permanecen semanas o si por su tamaño no pasarán el píloro.
+
+@1 2 HOLCOMB,WYLLIE
+Escolar de 5 años con sangrado rectal rojo, indoloro y escaso al final de la evacuación. ¿Cuál es la causa tumoral más probable?
++ Pólipo juvenil solitario
+- Adenocarcinoma de recto
+- Adenoma velloso
+- Leiomioma de colon
+= Es un hamartoma inflamatorio, casi siempre rectosigmoideo y sin potencial maligno cuando es único. Se trata con polipectomía endoscópica.
+
+@1 2 HOLCOMB,PURI
+¿Cuál es el sitio más frecuente de las duplicaciones del tubo digestivo y su relación con el intestino?
++ Íleon, en el borde mesentérico
+- Duodeno, en el borde antimesentérico
+- Recto, en su cara anterior
+- Estómago, en la curvatura menor
+= Comparten pared muscular e irrigación con el intestino adyacente, por lo que suelen resecarse juntos. La mucosa gástrica ectópica puede sangrar o perforarse.
+
+@2 3 HOLCOMB,ZIEGLER
+Durante una piloromiotomía se abre la mucosa en el extremo duodenal. ¿Cuál es la conducta más segura?
++ Cerrar la mucosa y el músculo y hacer otra miotomía en un sitio rotado
+- Cubrir con epiplón y terminar la miotomía
+- Colocar un drenaje sin cerrar e iniciar la vía oral a las 6 horas
+- Convertir a gastroyeyunostomía
+= La perforación ocurre en alrededor de 1 % y lo grave es no reconocerla. Se puede cerrar la mucosa con parche de epiplón o suturar todo el espesor y repetir la miotomía a 90–180 grados.
+
+@2 2 HOLCOMB,PYLRCT
+Lactante que vomita dos veces en las primeras 12 horas después de una piloromiotomía. Está hidratado y con abdomen blando. ¿Qué procede?
++ Continuar la alimentación y observar
+- Reoperar por miotomía incompleta
+- Solicitar serie esofagogastroduodenal urgente
+- Iniciar nutrición parenteral
+= El vómito temprano por edema y gastroparesia es común y cede en 24–48 horas. La miotomía incompleta se sospecha si persiste después de 1–2 semanas; la imagen temprana no ayuda porque el músculo sigue engrosado.
+
+@2 2 INTUSAPSA,HOLCOMB
+¿Cuál es contraindicación para la reducción con enema en la invaginación intestinal?
++ Peritonitis
+- Evolución de 24 horas
+- Sangre en las heces
+- Edad de 4 meses
+= Las contraindicaciones son peritonitis, perforación y choque que no responde a la reanimación. La evolución larga y la sangre reducen el éxito, pero no impiden intentarlo.
+
+@2 2 INTUSAPSA,HOLCOMB
+Lactante de 10 meses con invaginación reducida con enema hace 20 horas; reaparecen los síntomas y el ultrasonido confirma recurrencia. Está estable. ¿Qué se recomienda?
++ Repetir la reducción con enema
+- Laparotomía por punto guía seguro
+- Resección ileocecal profiláctica
+- Observación sin tratamiento
+= La recurrencia ronda 10 % y suele volver a reducirse sin cirugía. El punto guía se busca si hay recurrencias múltiples, edad atípica o imagen sospechosa.
+
+@2 2 CEFMET,HOLCOMB
+Escolar de 8 años operado por apendicitis perforada. Según el ensayo aleatorizado en niños, ¿qué esquema simplificado es equivalente al triple tradicional?
++ Ceftriaxona con metronidazol una vez al día
+- Cefalexina oral cada 6 horas por 10 días
+- Amikacina una vez al día
+- Vancomicina con fluconazol
+= El esquema de dosis única diaria tuvo la misma tasa de absceso que ampicilina, gentamicina y clindamicina, con menos dosis y menor costo.
+
+@2 3 WSES,HOLCOMB
+Niña de 10 años con 6 días de dolor, masa palpable y absceso apendicular de 6 cm bien delimitado. Está estable, sin peritonitis generalizada. ¿Cuál es el manejo inicial más aceptado?
++ Antibióticos y drenaje percutáneo
+- Hemicolectomía derecha de urgencia
+- Alta con antibiótico oral sin vigilancia
+- Laparotomía media con ileostomía
+= En la masa o absceso establecido, operar de inmediato aumenta la morbilidad y el riesgo de resección ileocecal. Se drena la colección accesible y después se decide apendicectomía de intervalo u observación.
+
+@2 3 HERNIAAAP,HOLCOMB
+Niño de 3 años con hernia inguinal derecha. Los padres preguntan por la exploración abierta rutinaria del lado izquierdo. ¿Cuál es la mejor respuesta?
++ No es necesaria; el riesgo de hernia contralateral ronda 7 %
+- Es obligatoria antes de los 5 años
+- Se requiere porque más de 60 % desarrollará hernia
+- Solo se omite si el testículo es retráctil
+= La hernia metacrónica ocurre en cerca de 7 % y la exploración abierta expone al conducto deferente. La visión laparoscópica permite ver el anillo contralateral sin disecarlo.
+
+@2 2 HOLCOMB,HERNIAAAP
+Lactante de 4 meses con hernia inguinal incarcerada reducida de forma manual en urgencias, sin datos de isquemia. ¿Cuándo debe repararse?
++ En las siguientes 24–48 horas, al ceder el edema
+- De inmediato, sobre el tejido edematoso
+- Al cumplir 12 meses de edad
+- Solo si vuelve a incarcerarse
+= El riesgo de una nueva incarceración es alto. Esperar uno o dos días reduce el edema del saco y la lesión de vasos y conducto deferente.
+
+@2 3 HERNIAAAP,HOLCOMB
+Niña de 3 meses con masa inguinal no reducible, móvil y no dolorosa. El ultrasonido muestra un ovario en el saco con flujo normal. ¿Cuál es la conducta?
++ Reparación pronta por riesgo de torsión
+- Reducción forzada bajo sedación
+- Observación hasta el año de edad
+- Ooforectomía preventiva
+= El ovario en el saco no suele reducirse y puede torcerse. Se repara en días, sin maniobras forzadas. En niñas con hernia bilateral conviene descartar insensibilidad a andrógenos.
+
+@2 3 MECKEL,HOLCOMB
+Durante una cirugía por otra causa se encuentra un divertículo de Meckel asintomático. ¿Qué característica apoya su resección?
++ Longitud mayor de 2 cm con tejido anormal palpable
+- Base ancha con pared delgada y blanda
+- Edad mayor de 50 años
+- Localización a 60 cm de la válvula ileocecal
+= En la serie de la Clínica Mayo los factores asociados con síntomas fueron edad menor de 50 años, sexo masculino, longitud mayor de 2 cm y tejido anormal. Con uno o más se sugiere resecar.
+
+@2 3 HOLCOMB,MATTEI
+Niño de 9 años operado de apendicitis hace un año, con oclusión parcial por adherencias. Está estable y sin irritación peritoneal. ¿Cuál es la conducta inicial?
++ Descompresión, líquidos y reto con contraste hidrosoluble
+- Laparotomía inmediata
+- Enema evacuante cada 4 horas y dieta con fibra
+- Procinéticos por vía intravenosa
+= La mayoría de las oclusiones parciales responde en 24–48 horas. El paso de contraste al colon predice resolución. Peritonitis, isquemia o falta de progreso obligan a operar.
+
+@2 3 GERD18,HOLCOMB
+Niña de 4 años con parálisis cerebral que requiere gastrostomía por disfagia. No tiene datos clínicos de enfermedad por reflujo. ¿Qué se recomienda respecto a la funduplicatura?
++ No hacerla de rutina; colocar solo la gastrostomía
+- Realizarla siempre en el mismo tiempo quirúrgico
+- Sustituirla por piloroplastia
+- Hacer disociación esofagogástrica
+= No hay evidencia que respalde el procedimiento antirreflujo profiláctico. Se reserva para enfermedad demostrada y refractaria; la alimentación transpilórica es otra alternativa.
+
+@2 3 FB15,HOLCOMB
+Niña de 3 años que deglutió cinco imanes de neodimio hace 4 horas, asintomática; la radiografía los muestra en el estómago. ¿Cuál es la conducta?
++ Extracción endoscópica urgente
+- Observación con radiografía semanal
+- Laxante osmótico y alta
+- Laparotomía inmediata
+= Dos o más imanes pueden atraerse a través de asas y causar necrosis, fístula o vólvulo. Si están al alcance del endoscopio deben retirarse antes de que avancen.
+
+@2 2 HOLCOMB,MATTEI
+Adolescente de 14 años con úlcera duodenal anterior perforada de 6 mm, 5 horas de evolución y estabilidad. ¿Cuál es el tratamiento quirúrgico de elección?
++ Cierre con parche de epiplón y estudio de H. pylori
+- Vagotomía troncular con antrectomía
+- Gastrectomía subtotal con reconstrucción en Y de Roux
+- Drenaje sin cierre de la perforación
+= El parche de Graham, abierto o laparoscópico, resuelve la urgencia. La erradicación de Helicobacter pylori y la suspensión de antiinflamatorios previenen la recurrencia.
+
+@2 3 GERD18,HOLCOMB
+Niño de 2 años operado de funduplicatura con diaforesis, palidez y diarrea 30 minutos después de comer; la glucosa es alta al inicio y baja a las 2 horas. ¿Cuál es la causa?
++ Síndrome de vaciamiento rápido
+- Estenosis de la funduplicatura
+- Insulinoma pancreático
+- Oclusión por adherencias
+= El fondo pierde capacidad de acomodación y el alimento llega pronto al intestino. Se trata con tomas pequeñas o continuas, carbohidratos complejos (almidón de maíz) y, si es grave, acarbosa.
+
+@3 3 INTUSAPSA,HOLCOMB
+Niño de 8 años con tres semanas de dolor abdominal, pérdida de peso e invaginación ileocólica que recurre dos veces tras la reducción. ¿Cuál es la explicación más probable?
++ Punto guía por linfoma de Burkitt
+- Hiperplasia linfoide posviral
+- Parasitosis por Enterobius
+- Duplicación gástrica
+= Fuera de la edad típica, con síntomas prolongados y recurrencia, debe buscarse un punto guía. En mayores de 5–6 años el linfoma no Hodgkin es causa relevante y requiere cirugía para diagnóstico.
+
+@3 3 HOLCOMB,NELSON
+Niño de 6 años con púrpura palpable en las piernas, artralgia y dolor abdominal intenso. El ultrasonido muestra invaginación en el intestino delgado medio. ¿Qué características tiene esta invaginación?
++ Ileoileal, por hematoma de pared; el enema no la alcanza
+- Ileocólica, idiopática; cede con enema en 90 %
+- Colocólica, por pólipo; requiere colonoscopia
+- Gastroduodenal, por bezoar; requiere gastrotomía
+= En la vasculitis por IgA el hematoma submucoso actúa como punto guía en intestino delgado. Muchas se reducen solas; se opera si persiste, mide más de 3 cm o hay datos de isquemia.
+
+@3 4 SBS17,HOLCOMB
+Lactante de 5 meses con 30 cm de yeyuno remanente y válvula ileocecal intacta tras un vólvulo. ¿Qué dato de laboratorio predice mejor la autonomía enteral?
++ Citrulina plasmática mayor de 20 µmol/L
+- Albúmina mayor de 3.5 g/dL
+- Grasa fecal menor de 10 g al día
+- Gastrina sérica mayor de 200 pg/mL
+= La citrulina la producen los enterocitos y refleja masa absortiva funcional. Con la longitud residual ajustada a la edad, la presencia de íleon y la válvula, es el mejor predictor de destete parenteral.
+
+@3 4 STEP03,SBS17
+Niño de 2 años con síndrome de intestino corto, yeyuno de 6 cm de diámetro, sobrecrecimiento bacteriano y estancamiento en el avance enteral pese a tratamiento óptimo. ¿Qué intervención es apropiada?
++ Enteroplastia transversa seriada (STEP)
+- Resección del segmento dilatado
+- Ileostomía definitiva
+- Interposición de colon en todo paciente
+= La STEP aplica grapas transversales alternas y convierte dilatación en longitud, con una luz de 2 cm, sin disecar el mesenterio. Resecar intestino dilatado elimina superficie útil.
+
+@3 3 CROHNSURG,HOLCOMB
+Adolescente de 15 años con enfermedad de Crohn, estenosis fibrótica única de 12 cm en íleon terminal y síntomas oclusivos pese a anti-TNF. ¿Cuál es la cirugía indicada?
++ Resección ileocecal limitada con márgenes macroscópicos
+- Proctocolectomía con reservorio ileal
+- Derivación ileocólica sin resección
+- Resección con márgenes de 10 cm libres en microscopía
+= Se conserva longitud: basta un margen macroscópico de unos 2 cm, porque la enfermedad microscópica no cambia la recurrencia. La derivación simple deja tejido enfermo con riesgo de absceso y cáncer.
+
+@3 4 ASUC18,HOLCOMB
+Niña de 12 años con colitis ulcerosa aguda grave, índice PUCAI de 75 al quinto día de esteroide intravenoso, sin megacolon ni infección. ¿Qué procede?
++ Iniciar rescate con infliximab y valoración quirúrgica conjunta
+- Duplicar el esteroide durante 2 semanas y repetir la colonoscopia
+- Cambiar a mesalazina oral y dar de alta
+- Proctocolectomía con reservorio en un tiempo
+= Un PUCAI mayor de 45 al tercer día obliga a planear el rescate y mayor de 65–70 al quinto día, a iniciarlo. Si falla, se hace colectomía subtotal con ileostomía, no un reservorio de urgencia.
+
+@3 3 HOLCOMB,WYLLIE
+Adolescente de 16 años con poliposis adenomatosa familiar, más de 1,000 pólipos en colon y 25 en recto. ¿Cuál es la cirugía recomendada?
++ Proctocolectomía con reservorio ileoanal
+- Polipectomía endoscópica semestral
+- Hemicolectomía derecha
+- Sigmoidectomía con anastomosis primaria
+= Con afección colónica profusa y más de 20 pólipos rectales se retira también el recto. La colectomía con anastomosis ileorrectal se reserva para poca afección rectal y exige vigilancia del muñón.
+
+@3 3 HOLCOMB,WYLLIE
+Niña de 11 años con manchas pigmentadas en labios, anemia y episodios repetidos de oclusión por invaginación de intestino delgado. ¿Cuál es el gen y la naturaleza de las lesiones?
++ STK11; pólipos hamartomatosos
+- APC; pólipos adenomatosos
+- RET; ganglioneuromas
+- MLH1; cáncer sin poliposis
+= Es el síndrome de Peutz-Jeghers. Se recomienda vigilancia con cápsula o enterorresonancia y retirar pólipos mayores de 15–20 mm para evitar la invaginación y resecciones repetidas.
+
+@3 3 HOLCOMB,MATTEI
+Niño de 7 años con fístula enterocutánea de 600 mL al día, una semana después de una laparotomía. Tiene fiebre y edema. ¿Cuál es el orden de prioridades?
++ Controlar sepsis y líquidos, nutrir y definir la anatomía
+- Operar en 24 horas para cerrar la fístula
+- Iniciar dieta completa y esperar el cierre
+- Solicitar fistulograma y tomografía antes de reanimar
+= La mortalidad se relaciona con sepsis, desnutrición y desequilibrio hidroelectrolítico. El cierre espontáneo ocurre en 4–6 semanas si no hay obstrucción distal, absceso, epitelización, cuerpo extraño ni enfermedad del intestino.
+
+@3 3 HOLCOMB,WYLLIE
+Niña de 13 años con disfagia a sólidos y líquidos, regurgitación nocturna y esofagograma en pico de ave. La manometría muestra relajación incompleta del esfínter sin peristalsis. ¿Cuál es el tratamiento más duradero?
++ Miotomía de Heller con funduplicatura parcial
+- Toxina botulínica cada 6 meses
+- Nifedipino sublingual prolongado
+- Funduplicatura de Nissen de 360 grados
+= La miotomía, quirúrgica o endoscópica, es más duradera que dilatar o inyectar toxina. La envoltura debe ser parcial, porque una de 360 grados obstruye un esófago sin peristalsis.
+
+@3 3 CAUSTIC,HOLCOMB
+Niño de 3 años que ingirió sosa cáustica hace 18 horas. La endoscopia muestra úlceras profundas circunferenciales en el esófago medio (Zargar 2B). ¿Cuál es la complicación tardía más probable?
++ Estenosis esofágica
+- Esófago de Barrett en 3 meses
+- Divertículo de Zenker
+- Acalasia secundaria
+= Las lesiones 2B y 3 evolucionan a estenosis en más de 70 %. La endoscopia se realiza en las primeras 24–48 horas; después el riesgo de perforación aumenta.
+
+@3 3 HOLCOMB,PCC
+Niña de 7 años con leucemia, neutrófilos de 80/µL, fiebre y dolor en fosa iliaca derecha. La tomografía muestra engrosamiento del ciego sin aire libre. ¿Cuál es el tratamiento inicial?
++ Antibióticos de amplio espectro y reposo intestinal
+- Hemicolectomía derecha inmediata
+- Enema con contraste para confirmar y colonoscopia
+- Apendicectomía laparoscópica urgente
+= Es tiflitis (enterocolitis neutropénica). La cirugía se reserva para perforación, hemorragia no controlada o deterioro pese a tratamiento; el enema y la colonoscopia pueden perforar.
+
+@3 4 HOLCOMB,LYMPH12
+Niño de 4 años con dolor súbito, vómito y masa abdominal móvil. La tomografía muestra una lesión quística multilocular del mesenterio del íleon con remolino vascular. ¿Cuál es el diagnóstico y tratamiento?
++ Malformación linfática mesentérica con vólvulo; resección con el intestino
+- Quiste de colédoco roto; derivación biliar
+- Duplicación duodenal; marsupialización hacia la luz intestinal
+- Hidronefrosis gigante; nefrostomía
+= Las malformaciones linfáticas mesentéricas pueden causar vólvulo segmentario. Se resecan con el segmento intestinal adherido porque comparten irrigación; las del epiplón se extirpan sin resecar intestino.
+
+@4 3 SSC20,WSES
+Escolar de 7 años con apendicitis perforada, presión arterial de 70/35 mmHg, llenado capilar de 5 segundos y lactato de 6 mmol/L. ¿Cuál es la secuencia correcta?
++ Líquidos, antibióticos en la primera hora y control del foco al estabilizar
+- Apendicectomía inmediata antes de reanimar
+- Tomografía, hemocultivos y antibiótico al conocer el germen a las 48 horas
+- Drenaje percutáneo sin antibiótico
+= En choque séptico los antibióticos se inician en la primera hora y el control del foco se hace en cuanto sea factible tras la reanimación. Inducir anestesia en choque no corregido puede causar paro.
+
+@4 4 BATT21,HOLCOMB
+Niña de 2 años a quien se retiró una pila del esófago hace 9 días. Presenta un episodio breve de hematemesis con recuperación aparente. ¿Cuál es la conducta?
++ Hospitalizar y hacer angiotomografía por riesgo de fístula aortoesofágica
+- Alta con inhibidor de bomba de protones y cita en 2 semanas
+- Endoscopia ambulatoria en una semana
+- Colocar sonda nasogástrica y reiniciar la dieta
+= El sangrado centinela antecede a la hemorragia masiva por fístula aortoesofágica, que puede aparecer hasta semanas después de la extracción. Requiere equipo cardiovascular disponible antes de manipular el esófago.
+
+@4 3 BATT21
+Niño de 3 años que deglutió una pila hace 3 horas, alojada en el esófago. El traslado al centro con endoscopia tomará 2 horas; no hay datos de perforación. ¿Qué medida temporal es aceptable?
++ Miel o sucralfato en dosis pequeñas repetidas
+- Carbón activado en dosis única
+- Vinagre diluido cada 30 minutos hasta llegar
+- Inducción del vómito
+= Miel (mayores de 1 año) o sucralfato recubren y neutralizan de forma parcial la lesión alcalina si la ingestión es menor de 12 horas, sin retrasar la extracción. El carbón y el vómito empeoran el riesgo.
+
+@4 3 FB15,HOLCOMB
+Niño de 5 años con antecedente de ingestión de imanes, vómito biliar, fiebre y defensa abdominal. La radiografía muestra tres imanes unidos en la fosa iliaca derecha con asas dilatadas. ¿Qué procede?
++ Exploración quirúrgica urgente
+- Polietilenglicol y radiografía en 12 horas
+- Endoscopia alta
+- Enema hidrosoluble
+= Con síntomas, los imanes detenidos significan intestino atrapado entre ellos con riesgo de perforación o fístula. Deben retirarse y revisar todo el trayecto en busca de varias lesiones.
+
+@4 3 HOLCOMB,MECKEL
+Niño de 2 años con evacuaciones abundantes color vino, indoloras, hemoglobina de 5.8 g/dL y taquicardia. El gammagrama capta en la fosa iliaca derecha. Tras transfundir se estabiliza. ¿Qué sigue?
++ Resección del divertículo que incluya el íleon ulcerado
+- Colonoscopia con escleroterapia
+- Embolización selectiva de la arteria mesentérica superior
+- Inhibidor de bomba por 8 semanas
+= La captación indica mucosa gástrica ectópica. El sangrado proviene de la úlcera en el íleon adyacente, por lo que se verifica que la úlcera quede incluida en la resección.
+
+@4 2 INTUSAPSA,HOLCOMB
+Lactante de 8 meses con 3 días de vómito y sangre en heces. Tiene rigidez abdominal, fiebre y presión arterial baja pese a 40 mL/kg de cristaloide. El ultrasonido muestra invaginación. ¿Cuál es la conducta?
++ Laparotomía urgente
+- Enema neumático inmediato
+- Enema hidrostático con bario
+- Observación con antibióticos
+= La peritonitis y el choque persistente contraindican el enema. En la cirugía se reduce por expresión distal y se reseca si hay necrosis o punto guía.
+
+@4 3 INTUSAPSA,HOLCOMB
+Durante una reducción neumática, el abdomen de un lactante se pone tenso de forma súbita, con desaturación y bradicardia. La fluoroscopia muestra aire libre. ¿Cuál es la primera maniobra?
++ Punción descompresiva del abdomen
+- Aumentar la presión del enema
+- Intubar y solicitar tomografía
+- Retirar la sonda y esperar
+= Es un neumoperitoneo a tensión. Se descomprime con un catéter de grueso calibre y después se opera. Por ello un cirujano y el material de punción deben estar presentes en toda reducción.
+
+@4 2 HERNIAAAP,HOLCOMB
+Lactante de 2 meses con masa inguinal dura de 16 horas, piel eritematosa, vómito biliar, distensión y acidosis. ¿Cuál es la conducta?
++ Cirugía urgente sin intentar reducción
+- Reducción manual con sedación profunda
+- Hielo local y posición de Trendelenburg
+- Ultrasonido y reevaluación en 6 horas
+= Los datos de estrangulación contraindican la reducción, que podría regresar intestino necrótico al abdomen. Se reanima y se explora de inmediato.
+
+@4 3 HOLCOMB,MATTEI
+Niño de 4 años sin cirugías previas, con oclusión intestinal, dolor continuo, taquicardia y lactato de 5 mmol/L. El ultrasonido descarta invaginación. ¿Qué causa es más probable y qué procede?
++ Banda de Meckel o hernia interna; laparotomía
+- Adherencias; tratamiento conservador 48 horas
+- Estreñimiento; enema evacuante
+- Gastroenteritis; hidratación oral
+= En un abdomen sin cirugías, la oclusión suele deberse a banda onfalomesentérica, hernia interna, malrotación o punto guía. El dolor continuo con lactato alto sugiere isquemia.
+
+@4 3 HOLCOMB,NELSON
+Niña de 4 años de zona rural con oclusión intestinal parcial. La radiografía y el ultrasonido muestran un ovillo de áscaris en íleon; está estable y sin irritación peritoneal. ¿Cuál es el manejo inicial?
++ Ayuno, sonda gástrica, líquidos y vigilancia
+- Laparotomía con enterotomía inmediata
+- Albendazol en dosis alta de inmediato
+- Endoscopia superior terapéutica
+= La mayoría de las oclusiones parciales por áscaris cede con tratamiento conservador. El antiparasitario se da al resolver la oclusión; se opera si hay peritonitis, isquemia, vólvulo o falta de mejoría en 48 horas.
+
+@4 4 CAUSTIC,HOLCOMB
+Adolescente de 15 años que ingirió sosa concentrada hace 8 horas. Tiene enfisema subcutáneo cervical, dolor epigástrico con rigidez, pH de 7.1 y neumomediastino. ¿Cuál es la conducta?
++ Cirugía urgente para resecar el órgano necrosado
+- Endoscopia y sonda nasogástrica
+- Neutralizar con ácido diluido
+- Esteroide, antibiótico y observación en piso
+= La necrosis transmural con perforación y acidosis exige esofagectomía o gastrectomía, yeyunostomía y reconstrucción diferida. La neutralización produce calor y la endoscopia puede ampliar la perforación.
+
+@4 4 HOLCOMB,MATTEI
+Niño de 3 años con asplenia y hernia hiatal que presenta dolor epigástrico súbito, arcadas sin vómito y es imposible pasar la sonda gástrica. ¿Cuál es el diagnóstico?
++ Vólvulo gástrico agudo
+- Estenosis pilórica tardía
+- Pancreatitis necrosante
+- Impacto alimentario esofágico
+= Es la tríada de Borchardt. El vólvulo gástrico se asocia con falta de fijación ligamentaria, hernia diafragmática y asplenia. Requiere descompresión y cirugía urgente con gastropexia y corrección del defecto.
+
+@4 3 HOLCOMB,MATTEI
+Niño de 2 años cuya gastrostomía endoscópica, colocada hace 5 días, se sale de forma accidental. ¿Cuál es la conducta más segura?
++ No recolocar a ciegas; antibiótico y valoración quirúrgica
+- Introducir la misma sonda y alimentar de inmediato
+- Pasar una sonda Foley y alimentar sin verificar
+- Cubrir con gasa y dar alta
+= El trayecto no madura antes de 4–6 semanas y el estómago puede separarse de la pared. Una sonda a ciegas puede quedar en el peritoneo y causar peritonitis; se repone con control endoscópico, laparoscópico o con contraste.
+
+@4 3 HOLCOMB,ZIEGLER
+Lactante con ileostomía que presenta prolapso de 12 cm, irreductible, con mucosa negra y dolor. ¿Qué procede?
++ Revisión quirúrgica urgente del segmento isquémico
+- Azúcar granulada y compresión en casa
+- Cambio de bolsa y cita en una semana
+- Reducción manual y fijación con puntos a la piel
+= El prolapso con isquemia es una urgencia. La reducción con azúcar o presión suave solo es válida cuando la mucosa es viable.
+
+@4 4 HOLCOMB,MATTEI
+Niña de 6 años con funduplicatura de Nissen, hoy con dolor, distensión progresiva y arcadas sin poder vomitar. La radiografía muestra estómago gigante y asas dilatadas. ¿Cuál es la prioridad?
++ Descompresión gástrica inmediata y buscar oclusión distal
+- Antiemético y dieta líquida
+- Dilatación endoscópica de la funduplicatura y alta
+- Alta con procinético
+= Como no puede vomitar, una oclusión por adherencias se convierte en asa cerrada con riesgo de necrosis o perforación gástrica. Se descomprime de inmediato y se opera si hay datos de isquemia.
+
+@4 2 FB15,HOLCOMB
+Niño de 2 años con una moneda en el esfínter cricofaríngeo, sialorrea, estridor y dificultad respiratoria. ¿Cuándo debe extraerse?
++ De inmediato, en menos de 2 horas
+- En las siguientes 24 horas
+- Después de 48 horas de observación
+- Solo si no avanza en una semana
+= La imposibilidad de deglutir saliva o el compromiso respiratorio convierten la extracción en emergente. En pacientes asintomáticos la moneda esofágica puede esperar hasta 24 horas, por si pasa sola.
+
+@4 4 ASUC18,HOLCOMB
+Adolescente de 14 años con colitis ulcerosa, fiebre de 39.5 °C, taquicardia, hipotensión y colon transverso de 7 cm en la radiografía. Tras 24 horas de tratamiento intensivo empeora. ¿Cuál es la cirugía indicada?
++ Colectomía subtotal con ileostomía terminal
+- Proctocolectomía con reservorio ileoanal
+- Colostomía transversa en asa
+- Sigmoidectomía con anastomosis
+= Es megacolon tóxico refractario. La colectomía subtotal retira el foco sin disecar la pelvis; el reservorio se construye meses después, con el paciente recuperado.
+
+@4 3 HOLCOMB,WSES
+Niña de 9 años, 7 días después de apendicectomía por perforación, con fiebre, tenesmo y diarrea. El ultrasonido muestra una colección pélvica de 7 cm. ¿Cuál es el tratamiento?
++ Antibióticos y drenaje guiado por imagen
+- Laparotomía media con lavado
+- Solo antitérmico y observación en casa
+- Colonoscopia descompresiva
+= El absceso ocurre en cerca de 20 % tras la perforación. Las colecciones mayores de 3–4 cm se drenan por vía percutánea o transrectal; las menores suelen responder a antibióticos.
+
+@4 3 HOLCOMB,MATTEI
+Niño de 5 años operado de Ladd al nacer, con oclusión intestinal, fiebre, defensa y leucocitos de 22,000/µL. Lleva 10 horas con sonda gástrica. ¿Cuál es la conducta?
++ Laparotomía urgente
+- Continuar la sonda 48 horas más
+- Contraste hidrosoluble y esperar
+- Colonoscopia descompresiva
+= Fiebre, irritación peritoneal y leucocitosis indican estrangulación. El tratamiento conservador solo es válido en la oclusión sin datos de isquemia.
+
+@4 3 HOLCOMB,WYLLIE
+Adolescente de 13 años con hematemesis y hemoglobina de 6.5 g/dL. Tras la reanimación, la endoscopia muestra una úlcera duodenal con sangrado en chorro. ¿Cuál es el tratamiento de elección?
++ Hemostasia endoscópica combinada e inhibidor de bomba intravenoso
+- Vagotomía troncular con piloroplastia en la primera hora
+- Solo adrenalina inyectada
+- Lavado gástrico con solución fría
+= La terapia combinada (adrenalina más clip o termocoagulación) controla mejor que la inyección sola. La embolización o la cirugía quedan para el sangrado que persiste o recurre.
+
+@5 2 HOLCOMB,NELSON
+¿Qué exposición en las primeras dos semanas de vida se asocia con estenosis hipertrófica del píloro?
++ Eritromicina
+- Amoxicilina
+- Paracetamol
+- Ranitidina
+= Los macrólidos, sobre todo la eritromicina en las primeras dos semanas, aumentan el riesgo. Otros factores son sexo masculino, primogénito, antecedente familiar y alimentación con fórmula.
+
+@5 3 PYLRCT
+En el ensayo doble ciego multicéntrico que comparó piloromiotomía abierta y laparoscópica, ¿qué ventaja tuvo la laparoscópica?
++ Menor tiempo para alcanzar la vía oral completa y menor estancia
+- Menor mortalidad operatoria
+- Ausencia de miotomías incompletas
+- Menor necesidad de corregir electrólitos antes de la cirugía
+= La recuperación fue algunas horas más rápida, con complicaciones similares. Ambas son seguras; la laparoscópica requiere experiencia para evitar la miotomía incompleta.
+
+@5 3 MINNECI,WSES
+Escolar de 10 años con apendicitis no complicada cuyos padres prefieren antibióticos sin cirugía. ¿Qué hallazgo desaconseja esta opción por mayor riesgo de fracaso?
++ Apendicolito en el ultrasonido
+- Diámetro apendicular de 8 mm
+- Evolución de 18 horas
+- Leucocitos de 13,000/µL
+= El apendicolito se asocia con falla y perforación, por lo que suele excluirse del tratamiento no operatorio. Los otros datos son compatibles con los criterios usados en los estudios.
+
+@5 2 HOLCOMB,WSES
+¿Qué hallazgo del ultrasonido apoya más el diagnóstico de apendicitis aguda?
++ Estructura tubular no compresible mayor de 6 mm
+- Ganglios mesentéricos de 4 mm
+- Asa de íleon compresible con peristalsis activa
+- Líquido pélvico escaso aislado
+= El apéndice no compresible con diámetro mayor de 6 mm, hiperemia y grasa hiperecogénica alrededor es el criterio principal. Los otros hallazgos son inespecíficos.
+
+@5 3 HOLCOMB,HERNIAAAP
+Niña de 8 años operada dos veces por «hernia inguinal recurrente». El abultamiento está por debajo del ligamento inguinal. ¿Qué diagnóstico se omitió?
++ Hernia femoral
+- Hernia de Spiegel
+- Hernia obturatriz
+- Quiste de Nuck
+= La hernia femoral es rara en niños y a menudo se confunde con una inguinal. Debe sospecharse ante recurrencia temprana o ausencia de saco indirecto; se cierra el anillo femoral.
+
+@5 2 HERNIAAAP,HOLCOMB
+Lactante con abultamiento inguinal intermitente referido por la madre; hoy la exploración es normal, pero el cordón se palpa engrosado y desliza. ¿Cómo se llama este signo y qué implica?
++ Guante de seda; apoya la hernia inguinal
+- Blumberg; indica peritonitis
+- Prehn; indica epididimitis
+- Punto azul; indica torsión de apéndice
+= El roce de las hojas del saco vacío da la sensación de seda. Con una historia típica o una fotografía de los padres basta para indicar la reparación.
+
+@5 3 HOLCOMB,WYLLIE
+Adolescente atópico de 14 años con impacto alimentario repetido. La endoscopia muestra anillos y surcos longitudinales. ¿Qué confirma el diagnóstico?
++ 15 o más eosinófilos por campo de alto poder
+- Manometría con aperistalsis del esófago
+- pH-metría con reflujo ácido
+- Serología positiva para H. pylori
+= La esofagitis eosinofílica requiere biopsias en varios niveles con 15 o más eosinófilos por campo. Se trata con dieta, inhibidor de bomba, esteroide tópico o biológico, y dilatación si hay estenosis.
+
+@5 3 HOLCOMB,MATTEI
+Niña de 12 años con alopecia en parches, masa epigástrica y vómito. La tomografía muestra un molde gástrico que se extiende al yeyuno. ¿Cuál es el tratamiento?
++ Gastrotomía para extraer el tricobezoar y apoyo psiquiátrico
+- Bebida de cola y enzimas proteolíticas durante 4 semanas
+- Gastrectomía subtotal
+- Inhibidor de bomba y observación
+= El cabello no se disuelve y el síndrome de Rapunzel (extensión al intestino) impide la extracción endoscópica. Se revisa el intestino en busca de fragmentos y se trata la tricotilomanía.
+
+@5 3 HOLCOMB,MATTEI
+Adolescente de 15 años que perdió 12 kg tras cirugía de escoliosis, con vómito biliar posprandial que mejora en decúbito ventral. El ángulo aortomesentérico es de 14 grados. ¿Cuál es el tratamiento inicial?
++ Nutrición para recuperar peso, con sonda pospilórica
+- Gastroyeyunostomía inmediata
+- Reimplante de la arteria mesentérica superior
+- Procedimiento de Ladd con apendicectomía
+= En el síndrome de la arteria mesentérica superior el duodeno queda comprimido al perder la grasa (ángulo menor de 25 grados, distancia menor de 8 mm). Si falla el soporte, se hace duodenoyeyunostomía.
+
+@5 3 HOLCOMB,PURI
+Lactante de 11 meses con melena. El ultrasonido muestra un quiste ileal con doble capa (mucosa interna y muscular externa). ¿Cuál es el tratamiento?
++ Resección del quiste con el íleon adyacente
+- Aspiración percutánea
+- Escleroterapia con doxiciclina
+- Vigilancia con ultrasonido cada año
+= El doble contorno es característico de la duplicación. La melena indica mucosa gástrica ectópica; como comparten irrigación, se reseca en bloque con anastomosis primaria.
+
+@5 3 HOLCOMB,WYLLIE
+Niño de 9 años con siete pólipos juveniles en colon. ¿Qué implica este número?
++ Síndrome de poliposis juvenil; vigilancia y estudio genético
+- Pólipos solitarios; no requiere seguimiento
+- Poliposis adenomatosa familiar; colectomía inmediata
+- Colitis ulcerosa; mesalazina
+= Cinco o más pólipos juveniles colorrectales definen el síndrome, con variantes en SMAD4 o BMPR1A y riesgo de cáncer. Requiere colonoscopias periódicas y estudio familiar.
+
+@5 3 SBS17,HOLCOMB
+Niño con resección de 80 cm de íleon terminal y válvula ileocecal. ¿Qué deficiencia debe vigilarse a largo plazo?
++ Vitamina B12
+- Vitamina C
+- Yodo
+- Tiamina
+= El íleon terminal absorbe vitamina B12 y sales biliares. Su pérdida causa además diarrea colerética, litiasis biliar y, con colon en continuidad, hiperoxaluria.
+
+@5 3 SBS17,WYLLIE
+Niña con intestino corto y asas dilatadas que presenta distensión, diarrea fétida, confusión y acidosis con anión gap alto y lactato sérico habitual normal. ¿Cuál es la causa?
++ Acidosis por D-lactato por sobrecrecimiento bacteriano
+- Cetoacidosis diabética de inicio reciente
+- Acidosis tubular distal
+- Intoxicación por salicilatos de aplicación tópica
+= Las bacterias fermentan carbohidratos a D-lactato, que el ensayo habitual no detecta. Se trata con restricción de carbohidratos, bicarbonato y antibióticos entéricos.
+
+@5 2 HOLCOMB,NELSON
+Lactante de 3 semanas con tejido rosado húmedo de 4 mm en la base del ombligo tras la caída del cordón. ¿Cuál es el tratamiento inicial?
++ Nitrato de plata o sal de mesa tópicos
+- Resección en quirófano
+- Antibiótico intravenoso por 7 días
+- Fistulograma urgente
+= Es un granuloma umbilical. Si no cede tras varias aplicaciones o drena orina o intestino, debe pensarse en pólipo, uraco o conducto onfalomesentérico persistente.
+
+@5 2 HOLCOMB,MATTEI
+Niño con gastrostomía durante 3 años; se retiró hace 2 meses y sigue drenando contenido gástrico. ¿Qué procede?
++ Cierre quirúrgico de la fístula gastrocutánea
+- Recolocar la sonda de forma permanente
+- Nitrato de plata semanal por un año
+- Antibiótico profiláctico
+= Cuando la sonda permaneció más de 6–8 meses, el trayecto epitelizado suele persistir. Si no cierra en 4–6 semanas se reseca el trayecto y se cierra el estómago.
+
+@5 3 CROHNMED,CROHNSURG
+Adolescente de 14 años con Crohn y absceso perianal con fístula transesfinteriana. ¿Cuál es el manejo inicial correcto?
++ Drenaje, sedal laxo y anti-TNF tras controlar la sepsis
+- Fistulotomía amplia en el mismo acto
+- Colgajo de avance con absceso activo
+- Proctectomía con colostomía definitiva temprana
+= Se drena el absceso bajo anestesia y se deja un sedal sin tensión que protege el esfínter; luego se inicia el biológico. La fistulotomía transesfinteriana en Crohn causa incontinencia.
+
+@5 2 BATT21,FB15
+Preescolar de 2 años con sialorrea de 2 horas. Se muestra la radiografía de tórax. ¿Qué identifica al objeto?
+!cir pila
++ Pila de botón, por el doble halo
+- Moneda, por el borde único
+- Botón de ropa, por sus orificios
+- Imán, por su forma esférica
+= El doble contorno frontal y el escalón en la proyección lateral distinguen a la pila de una moneda. Confundirlas retrasa una extracción que debe hacerse en menos de 2 horas.
+
+@5 1 HOLCOMB,NELSON
+Lactante de 4 meses con abultamiento fusiforme entre el xifoides y el ombligo al llorar, sin defecto palpable. ¿Cuál es la conducta?
++ Explicar que es una diástasis de rectos y no requiere cirugía
+- Cerrar la línea alba con sutura continua antes del año
+- Colocar malla preperitoneal
+- Solicitar resonancia de pared
+= La línea alba es ancha, pero íntegra. Se corrige con el crecimiento. Se diferencia de la hernia epigástrica, que tiene un orificio palpable.
+
+@5 2 GERD18,NELSON
+Lactante de 8 meses con episodios de arqueo del tronco y torsión del cuello después de comer, con electroencefalograma normal. ¿Qué síndrome describe este cuadro?
++ Sandifer
+- West
+- Dravet
+- Alagille
+= El síndrome de Sandifer es una postura distónica asociada con reflujo gastroesofágico. Reconocerlo evita anticonvulsivos innecesarios.
+
+@5 2 CAUSTIC,HOLCOMB
+¿Qué tipo de necrosis producen los álcalis en el esófago y por qué es más peligrosa?
++ Por licuefacción, que penetra hasta la pared profunda
+- Por coagulación, que limita la penetración a la mucosa
+- Caseosa, que forma granulomas
+- Grasa, que saponifica el mediastino
+= El álcali disuelve proteínas y saponifica lípidos, por lo que avanza en minutos. El ácido produce una escara por coagulación y lesiona más el estómago.
+
+@5 3 HOLCOMB,MATTEI
+Niño de 3 años, 5 días después de resecar un neuroblastoma suprarrenal, con residuo biliar creciente y distensión sin fiebre. ¿Qué causa debe buscarse con ultrasonido?
++ Invaginación ileoileal posoperatoria
+- Vólvulo de sigmoides
+- Estenosis pilórica
+- Colecistitis alitiásica posoperatoria
+= La invaginación posoperatoria aparece en los primeros 5–10 días tras cirugía retroperitoneal o abdominal amplia y se confunde con íleo. No responde al enema y requiere reducción quirúrgica.
+
+@6 4 SBS17,WYLLIE
+Lactante con falla intestinal, nutrición parenteral con lípidos de soya a 3 g/kg/día y bilirrubina directa de 5 mg/dL. ¿Qué ajuste tiene mejor respaldo?
++ Reducir el lípido de soya o cambiar a una emulsión con aceite de pescado
+- Aumentar la dextrosa a 18 mg/kg/min
+- Suspender todos los lípidos parenterales de forma indefinida
+- Agregar aminoácidos hasta 6 g/kg/día
+= Los fitoesteroles y los omega-6 del aceite de soya contribuyen a la colestasis. Limitar a 1 g/kg/día o usar aceite de pescado la revierte en muchos casos; suspender todo lípido causa deficiencia de ácidos grasos.
+
+@6 4 SBS17,WYLLIE
+¿Cuál es el mecanismo de acción de la teduglutida en el síndrome de intestino corto?
++ Análogo de GLP-2 que aumenta la superficie y la absorción
+- Antagonista de somatostatina que acelera el tránsito
+- Inhibidor de la bomba de protones de acción prolongada
+- Agonista opioide periférico que reduce la diarrea
+= Estimula el crecimiento de las vellosidades y reduce las necesidades parenterales. Requiere vigilar pólipos y está contraindicada ante neoplasia activa.
+
+@6 4 STEP03,HOLCOMB
+¿Qué diferencia técnica distingue al alargamiento longitudinal de Bianchi de la enteroplastia transversa seriada?
++ Bianchi separa las dos hojas del mesenterio para crear dos tubos
+- Bianchi aplica grapas transversales en sentidos alternos
+- Bianchi requiere interponer colon
+- Bianchi invierte un segmento antiperistáltico
+= En la técnica de Bianchi se divide el intestino a lo largo, cada mitad con su irrigación, y se anastomosan en serie. Es más demandante y arriesga el riego; la STEP puede repetirse y usarse en dilatación asimétrica.
+
+@6 4 SBS17,WYLLIE
+Niño de 3 años con falla intestinal. ¿Qué situación es indicación aceptada para valorar trasplante intestinal?
++ Pérdida de accesos venosos centrales con enfermedad hepática progresiva
+- Intestino remanente de 60 cm con avance enteral sostenido
+- Un episodio de infección del catéter
+- Necesidad parenteral por 3 meses
+= Se valora cuando hay enfermedad hepática avanzada, pérdida de accesos centrales, sepsis repetida con riesgo vital o neoplasia invasora. Los programas de rehabilitación intestinal han reducido esta necesidad.
+
+@6 4 SBS17,OGRADY11
+Niña con intestino corto y cuatro bacteriemias por catéter en un año. Además de reforzar la técnica aséptica, ¿qué medida reduce las infecciones?
++ Sello del catéter con etanol o taurolidina
+- Vancomicina intravenosa continua
+- Cambio programado del catéter cada 30 días
+- Antibiótico oral de por vida
+= Los sellos antimicrobianos disminuyen las bacteriemias. El cambio programado del catéter no las previene y consume accesos venosos; el antibiótico sistémico prolongado selecciona resistencia.
+
+@6 4 APPY
+En el ensayo internacional de 2025 que comparó antibióticos y apendicectomía en apendicitis no complicada infantil, ¿cuál fue la conclusión?
++ Los antibióticos no cumplieron el criterio de no inferioridad
+- Los antibióticos fueron superiores a la apendicectomía
+- Ambos tuvieron igual fracaso al año
+- La cirugía tuvo más fracasos al año
+= El fracaso a 12 meses fue cercano a 34 % con antibióticos y 7 % con apendicectomía, diferencia mayor que el margen preestablecido. Aun así, dos tercios evitaron la cirugía, dato útil para la decisión compartida.
+
+@6 4 HIP24
+Prematuro de 29 semanas con hernia inguinal, próximo a egresar de la unidad neonatal. Según el ensayo aleatorizado de 2024, ¿qué ventaja tiene diferir la reparación hasta después de 55 semanas de edad posmenstrual?
++ Menos eventos adversos graves
+- Menor tasa de recurrencia
+- Menor costo del material
+- Cierre espontáneo en la mayoría
+= Los eventos adversos graves ocurrieron en 18 % con reparación tardía y 28 % con reparación temprana. Se pondera la facilidad de acceso a urgencias, por el riesgo de incarceración durante la espera.
+
+@6 4 CHINA17
+Tras tratar sin cirugía una masa apendicular en un niño asintomático, ¿qué mostró el ensayo que comparó apendicectomía de intervalo con observación activa?
++ Cerca de 12 % de los observados recurrió en el primer año
+- Más de 60 % de los observados recurrió en 3 meses
+- La apendicectomía de intervalo no tuvo complicaciones
+- La observación aumentó la mortalidad
+= La mayoría no recurre a corto plazo, por lo que la apendicectomía de intervalo no es obligatoria. La presencia de apendicolito y la preferencia familiar inclinan la decisión.
+
+@6 4 IRRIG12
+En apendicitis perforada tratada por laparoscopia, ¿qué mostró el ensayo que comparó irrigación y aspiración contra aspiración sola?
++ Ninguna diferencia en la tasa de absceso
+- Mitad de abscesos con irrigación
+- El doble de oclusiones con aspiración sola
+- Menor estancia con irrigación
+= La tasa de absceso fue cercana a 18–19 % en ambos grupos. La irrigación abundante no previene colecciones y puede diseminar la contaminación; es preferible la aspiración dirigida.
+
+@6 4 MINNECI
+En el estudio multicéntrico estadounidense de apendicitis no complicada tratada con antibióticos, ¿cuál fue la tasa aproximada de éxito a un año?
++ 67 %
+- 25 %
+- 45 %
+- 95 %
+= Dos tercios permanecieron sin apendicectomía a un año y tuvieron menos días de discapacidad que el grupo quirúrgico. El estudio no fue aleatorizado: la familia eligió el tratamiento.
+
+@6 4 CROHNSURG,HOLCOMB
+Adolescente con Crohn y tres estenosis yeyunales fibróticas de 4 cm, separadas entre sí, con una resección extensa previa. ¿Qué técnica es preferible?
++ Estricturoplastias de Heineke-Mikulicz
+- Resección en bloque de los tres segmentos
+- Derivación yeyunocólica
+- Estricturoplastia isoperistáltica de 40 cm
+= La técnica de Heineke-Mikulicz es útil en estenosis de hasta unos 10 cm y conserva longitud. La de Finney se usa para 10–20 cm y la isoperistáltica para segmentos más largos. No se hace sobre absceso o sospecha de cáncer.
+
+@6 4 HOLCOMB,WYLLIE
+Según la clasificación de Chicago, ¿qué tipo de acalasia responde mejor al tratamiento?
++ Tipo II, con presurización panesofágica
+- Tipo I, sin presurización ni peristalsis
+- Tipo III, espástica
+- Todas responden igual
+= El tipo II tiene éxito mayor de 90 % con cualquier modalidad. El tipo III responde peor y puede beneficiarse de una miotomía más larga, como la endoscópica.
+
+@6 4 HOLCOMB,ZIEGLER
+En un ascenso gástrico por estenosis cáustica extensa, ¿qué vasos deben conservarse para irrigar el estómago?
++ Gastroepiploica derecha y gástrica derecha
+- Gástricos cortos y gástrica izquierda
+- Gastroepiploica izquierda y esplénica
+- Gástrica izquierda y frénica inferior
+= El estómago asciende a expensas de las arterias derechas; se ligan la gástrica izquierda, los vasos cortos y la gastroepiploica izquierda. La interposición de colon suele basarse en la cólica izquierda.
+
+@6 3 CAUSTIC,HOLCOMB
+Paciente de 17 años con estenosis cáustica desde los 3 años. ¿Qué riesgo a largo plazo justifica vigilancia endoscópica?
++ Carcinoma epidermoide de esófago
+- Linfoma gástrico tipo MALT
+- Esófago hipercontráctil
+- Tumor carcinoide
+= El riesgo de carcinoma es muy superior al de la población general, con latencia de 15–40 años. Por ello algunos grupos resecan el esófago lesionado durante la sustitución.
+
+@6 4 INTUSAPSA,HOLCOMB
+Lactante estable con invaginación reducida con enema de forma parcial hasta la válvula ileocecal. ¿Qué estrategia aumenta el éxito sin cirugía?
++ Repetir el enema después de 30 minutos a pocas horas
+- Duplicar la presión en el mismo intento
+- Administrar glucagón y vigilar en casa por 24 horas
+- Colonoscopia terapéutica
+= Los intentos diferidos logran la reducción en cerca de la mitad de los casos si hubo avance parcial y el paciente sigue estable. La irritación peritoneal o el deterioro obligan a operar.
+
+@6 4 HOLCOMB,PURI
+Niña de 5 años con pancreatitis recurrente y un quiste en la pared medial de la segunda porción del duodeno, con doble capa, contiguo a la ampolla. ¿Cuál es el tratamiento más prudente?
++ Resección parcial con destechamiento hacia la luz duodenal
+- Pancreatoduodenectomía con preservación pilórica
+- Aspiración con aguja fina repetida
+- Derivación del quiste a la piel
+= La duplicación duodenal yuxtaampular comparte pared con la vía biliopancreática. Se marsupializa hacia la luz o se reseca en parte con mucosectomía, tras definir los conductos por colangiorresonancia.
+
+@6 4 WYLLIE,HOLCOMB
+Niño de 6 años con oclusión intestinal recurrente sin causa mecánica, megavejiga y manometría antroduodenal anormal. Ha tenido tres laparotomías negativas. ¿Qué diagnóstico explica el cuadro y qué conducta quirúrgica conviene?
++ Seudoobstrucción crónica; descompresión por estoma
+- Adherencias posquirúrgicas; adhesiólisis amplia
+- Hirschsprung ultracorto; miectomía
+- Porfiria; resección intestinal
+= La seudoobstrucción crónica puede incluir vejiga hipotónica (variantes en ACTG2). Cada cirugía agrega adherencias y confusión diagnóstica; la gastrostomía y la ileostomía descompresivas alivian síntomas.
+
+@6 3 HOLCOMB,ASUC18
+Adolescente con reservorio ileoanal por colitis ulcerosa que presenta urgencia, 12 evacuaciones al día y sangrado. La endoscopia muestra inflamación del reservorio. ¿Cuál es el tratamiento inicial?
++ Metronidazol o ciprofloxacino
+- Resección inmediata del reservorio
+- Infliximab de por vida
+- Dilatación anal diaria
+= La reservoritis es la complicación tardía más frecuente y responde a antibióticos. Si es refractaria debe reconsiderarse enfermedad de Crohn, infección por Clostridioides o citomegalovirus.
+
+@6 3 HOLCOMB,HERNIAAAP
+Niño de 4 años con tercera recurrencia de hernia inguinal, rasgos toscos, opacidad corneal y hepatomegalia. ¿Qué debe investigarse?
++ Mucopolisacaridosis
+- Fibrosis quística
+- Insensibilidad a andrógenos
+- Síndrome nefrótico
+= Los trastornos del tejido conectivo (mucopolisacaridosis, Ehlers-Danlos, Marfan) causan hernias múltiples y recurrentes. Identificarlos permite tratamiento específico y previene riesgos anestésicos de la vía aérea.
+
+@6 4 WYLLIE,HOLCOMB
+Niño con poliposis juvenil y variante en SMAD4. ¿Qué otra condición debe buscarse?
++ Telangiectasia hemorrágica hereditaria
+- Neurofibromatosis tipo 1
+- Enfermedad de Von Hippel-Lindau
+- Esclerosis tuberosa
+= Las variantes en SMAD4 pueden combinar poliposis juvenil y telangiectasia hemorrágica, con malformaciones arteriovenosas pulmonares y cerebrales que deben tamizarse antes de procedimientos.
+
+@6 4 WYLLIE,HOLCOMB
+Adolescente con úlceras duodenales y yeyunales múltiples, diarrea y gastrina de 1,200 pg/mL con pH gástrico de 1.5. ¿Qué síndrome hereditario debe descartarse?
++ Neoplasia endocrina múltiple tipo 1
+- Neoplasia endocrina múltiple tipo 2B
+- Síndrome de Li-Fraumeni
+- Síndrome de Peutz-Jeghers
+= Una gastrina mayor de 1,000 pg/mL con estómago ácido confirma gastrinoma (Zollinger-Ellison). Cerca de una cuarta parte tiene neoplasia endocrina múltiple tipo 1, por lo que se miden calcio y paratohormona.
