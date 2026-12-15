@@ -543,6 +543,21 @@ export function createResidentes(ctx) {
     await audit({ tipo: 'residentes_nivel_grado', grado, nivel: N(p.nivel), corto: !!p.corto, residentes: n, usuario: u.usuario });
     return { actualizados: n };
   };
+  /* Activa de una vez todos los módulos en espera de un residente (p.id) o de todos los residentes activos.
+     Equivale a «Permitir ya» en cada módulo: vale para un intento y no cambia los módulos ya disponibles ni los que están en curso. */
+  A['adm.activarTodos'] = async (p, t) => {
+    const u = await staffWrite(t), uno = p.id ? await getRes(p.id) : null;
+    const rs = uno ? [uno] : (await S.list('res_residents')).filter(r => r.activo !== false), ats = await S.list('res_attempts');
+    let residentes = 0, modulos = 0;
+    for (const r of rs) {
+      const mine = ats.filter(a => a.residentId === r.id), espera = Object.keys(BANK).filter(id => statusFor(r, mine, id).disponibleDesde);
+      if (!espera.length) continue;
+      r.permitirAntes = Object.assign(r.permitirAntes || {}, Object.fromEntries(espera.map(id => [id, now()])));
+      await S.put('res_residents', r); residentes++; modulos += espera.length;
+    }
+    if (modulos) await audit({ tipo: 'residente_reintento', objetivo: (uno ? uno.nombre : 'Residentes: ' + residentes) + ' · módulos activados: ' + modulos, usuario: u.usuario });
+    return { residentes, modulos };
+  };
   A['adm.delete'] = async (p, t) => {
     const u = await staffWrite(t);
     if (u.rol !== 'admin') throw uerr('Solo el coordinador puede borrar residentes.', 'FORBIDDEN');
