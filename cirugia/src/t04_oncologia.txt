@@ -1,0 +1,559 @@
+@1 1 PIZZO,PDQW
+¿Cuál es el tumor renal maligno más frecuente en la infancia?
++ Tumor de Wilms
+- Sarcoma de células claras
+- Carcinoma de células renales
+- Tumor rabdoide
+= El tumor de Wilms (nefroblastoma) representa más de 90 % de los tumores renales pediátricos, con edad media de 3 a 4 años. Suele manifestarse como masa abdominal asintomática.
+
+@1 1 PIZZO,PDQNB
+Ante la sospecha de neuroblastoma, ¿qué estudio de orina debe solicitarse?
++ Ácidos vanililmandélico y homovanílico
+- Cortisol libre de 24 horas
+- 17-cetosteroides y pregnanotriol
+- Beta-2-microglobulina
+= Los catabolitos de catecolaminas están elevados en cerca de 90 % de los neuroblastomas. Sirven para el diagnóstico y el seguimiento.
+
+@1 1 PIZZO,CHIC17
+¿Qué marcador sérico es más útil para el diagnóstico y seguimiento del hepatoblastoma?
++ Alfafetoproteína
+- Antígeno carcinoembrionario
+- CA 19-9
+- Enolasa neuronal específica
+= Está elevada en más de 90 % de los casos y su descenso refleja respuesta. Debe interpretarse con los valores normales por edad, porque es alta de manera fisiológica en el lactante.
+
+@1 2 ALTMAN,HOLCOMB
+En la resección de un teratoma sacrococcígeo neonatal, ¿qué estructura debe resecarse siempre?
++ El cóccix
+- El sacro completo
+- El músculo elevador
+- El recto inferior
+= Dejar el cóccix se asocia con recurrencia de hasta 35–40 %. Primero se controla la arteria sacra media y se conservan recto y músculos del piso pélvico.
+
+@1 2 HEMANG19,ISSVA15
+Lactante de 6 semanas con hemangioma infantil periocular que ocluye el eje visual. ¿Cuál es el tratamiento de primera línea?
++ Propranolol oral
+- Resección quirúrgica
+- Interferón alfa
+- Embolización
+= El propranolol (2–3 mg/kg/día) se inicia pronto en lesiones con riesgo funcional, ulceración, desfiguro o afección de vía aérea. Se vigilan bradicardia, hipotensión e hipoglucemia.
+
+@1 2 PIZZO,PDQW
+Niño con tumor de Wilms, aniridia, anomalías genitourinarias y discapacidad intelectual. ¿Qué síndrome presenta?
++ WAGR
+- Denys-Drash
+- Beckwith-Wiedemann
+- Li-Fraumeni
+= El WAGR se debe a deleción de 11p13 que incluye WT1 y PAX6. Denys-Drash combina nefropatía temprana y trastorno del desarrollo sexual; Beckwith-Wiedemann, sobrecrecimiento y macroglosia.
+
+@1 1 HOLCOMB,PIZZO
+¿Qué tipo de tumor predomina en el mediastino posterior de los niños?
++ Neurogénico
+- Linfoide
+- De células germinales
+- Epitelial tímico
+= Neuroblastoma, ganglioneuroblastoma y ganglioneuroma surgen de la cadena simpática paravertebral. El linfoma y el teratoma son más frecuentes en el mediastino anterior.
+
+@1 2 HOLCOMB,PIZZO
+¿Qué característica de una adenopatía cervical obliga a biopsia escisional temprana?
++ Localización supraclavicular
+- Dolor con eritema de 3 días
+- Tamaño de 1 cm en región yugular
+- Aparición después de una faringitis
+= Las adenopatías supraclaviculares tienen alta probabilidad de malignidad. También justifican biopsia el crecimiento progresivo, la consistencia dura, la persistencia más de 4–6 semanas y los síntomas B.
+
+@1 2 HOLCOMB,OVARY14
+¿Cuál es la neoplasia ovárica más frecuente en niñas y adolescentes?
++ Teratoma maduro
+- Disgerminoma
+- Tumor del seno endodérmico
+- Cistoadenocarcinoma seroso
+= Es benigno, con calcificación, grasa y componente quístico. Si los marcadores son negativos y hay plano de disección se prefiere la quistectomía con conservación del ovario.
+
+@1 2 PIZZO,RMS21
+¿Cuáles son los sitios primarios más frecuentes del rabdomiosarcoma infantil?
++ Cabeza y cuello, y tracto genitourinario
+- Hígado, vía biliar y páncreas
+- Pulmón, mediastino y pared torácica
+- Colon y recto
+= Entre ambos suman más de la mitad de los casos. La variante embrionaria predomina en menores de 10 años y en estos sitios; la alveolar, en extremidades de adolescentes.
+
+@2 3 PDQW,WILMS15
+Niña de 3 años con masa renal unilateral compatible con tumor de Wilms, resecable, sin metástasis ni trombo, tratada con protocolo del Children's Oncology Group. ¿Cuál es el abordaje?
++ Nefrectomía radical primaria con muestreo ganglionar
+- Biopsia sistemática antes de cualquier tratamiento
+- Nefrectomía parcial sin muestreo de ganglios
+- Radioterapia preoperatoria del flanco
+= El enfoque estadounidense opera primero para estadificar sin modificar la histología. Omitir el muestreo ganglionar subestadifica y aumenta la recaída. La SIOP utiliza de forma habitual quimioterapia preoperatoria.
+
+@2 3 WILMSSPILL,PDQW
+Durante una nefrectomía por tumor de Wilms se rompe la cápsula con derrame local. ¿Qué implica para el estadio y el tratamiento en el sistema del Children's Oncology Group?
++ Pasa a estadio III y requiere radioterapia
+- Permanece en estadio I sin cambios
+- Pasa a estadio II sin tratamiento adicional
+- Pasa a estadio IV con quimioterapia de rescate
+= El derrame, la biopsia previa, los ganglios positivos y el residuo macroscópico definen el estadio III local. El derrame aumenta la recurrencia abdominal, por lo que la manipulación cuidadosa es decisiva.
+
+@2 3 INRG09
+Según el sistema de estadificación del INRG para neuroblastoma, ¿qué diferencia al estadio L2 del L1?
++ La presencia de factores de riesgo definidos por imagen
+- La resección incompleta con residuo macroscópico
+- La afección de médula ósea menor de 10 %
+- La edad mayor de 18 meses al diagnóstico
+= El sistema se asigna antes del tratamiento. L1 es localizado sin factores de riesgo por imagen, L2 localizado con uno o más, M metastásico y MS metástasis especiales en menores de 18 meses.
+
+@2 2 PDQNB,COGNB21
+¿Qué alteración genética del neuroblastoma define por sí sola un comportamiento de alto riesgo en la mayoría de los casos?
++ Amplificación de MYCN
+- Hiperdiploidía del ADN
+- Ganancia de 17q aislada
+- Expresión alta de TRKA
+= La amplificación de MYCN ocurre en cerca de 20 % y se asocia con enfermedad avanzada. La hiperdiploidía en lactantes y la expresión de TRKA son favorables.
+
+@2 3 PRETEXT17
+Un hepatoblastoma ocupa las secciones anterior y posterior derechas; las secciones medial y lateral izquierdas están libres. ¿Cuál es el grupo PRETEXT?
++ II
+- I
+- III
+- IV
+= El PRETEXT cuenta las secciones contiguas libres: I, tres libres; II, dos contiguas libres; III, una libre, y IV, ninguna. Se agregan letras por compromiso vascular, extrahepático, rotura y metástasis.
+
+@2 2 PIZZO,EAU
+Niño de 18 meses con masa testicular sólida, indolora y alfafetoproteína de 4,200 ng/mL. ¿Cuál es el procedimiento inicial?
++ Orquiectomía radical por vía inguinal
+- Biopsia por punción transescrotal
+- Orquiectomía por vía escrotal
+- Linfadenectomía retroperitoneal primaria
+= El cuadro corresponde a tumor del saco vitelino. Se pinza el cordón en el anillo interno y se reseca en bloque. La mayoría está en estadio I y se vigila con alfafetoproteína.
+
+@2 3 PIZZO,HOLCOMB
+Niño de 6 años con masa abdominal extensa de crecimiento rápido, ascitis y sospecha de linfoma de Burkitt. ¿Qué papel tiene la cirugía?
++ Obtener diagnóstico con el procedimiento menos invasivo
+- Citorreducción máxima antes de la quimioterapia
+- Resección multivisceral en bloque con márgenes
+- Trasplante hepático si hay infiltración
+= La enfermedad extensa responde a quimioterapia y la citorreducción la retrasa. El diagnóstico puede hacerse con citología de ascitis o médula ósea. La resección completa solo se justifica en enfermedad localizada.
+
+@2 2 LYMPH12,ISSVA15
+Niña de 1 año con malformación linfática macroquística cervical sin compromiso de la vía aérea. ¿Cuál es una opción de primera línea?
++ Escleroterapia percutánea
+- Radioterapia externa
+- Propranolol a dosis alta
+- Antibiótico profiláctico continuo
+= Las lesiones macroquísticas responden a doxiciclina, bleomicina u OK-432. La resección es alternativa si es completa y segura. Las microquísticas extensas pueden tratarse con sirolimus.
+
+@2 2 OVTOR18,ACOG783
+Niña de 11 años con torsión ovárica; al destorcer, el ovario sigue violáceo después de 10 minutos. ¿Cuál es la conducta?
++ Conservar el ovario y vigilar con ultrasonido
+- Ooforectomía por riesgo de embolia
+- Salpingooforectomía con pexia contralateral
+- Biopsia en cuña de ambos ovarios
+= El aspecto no predice la viabilidad: la mayoría conserva folículos en el seguimiento. El riesgo de tromboembolia es excepcional y la neoplasia maligna, rara.
+
+@2 3 THYROID15
+¿Qué diferencia a los nódulos tiroideos en niños respecto de los adultos?
++ Son malignos con mayor frecuencia, cerca de 22–26 %
+- Son más frecuentes, en casi 60 % de los niños
+- Nunca requieren punción con aguja fina
+- Su tamaño predice por sí solo la malignidad
+= Son menos comunes, pero con mayor proporción de cáncer que en adultos (5–10 %). La indicación de punción se basa en características del ultrasonido y contexto clínico, no solo en el tamaño.
+
+@2 3 HOLCOMB,REDBOOK24
+Niña de 3 años con adenopatía submandibular de 8 semanas, piel violácea adelgazada, sin fiebre y con tuberculina de 8 mm. ¿Cuál es el tratamiento con mejor tasa de curación?
++ Escisión completa de los ganglios afectados
+- Incisión y drenaje con curaciones
+- Dicloxacilina oral durante 4 a 6 semanas
+- Aspiraciones repetidas con aguja
+= La linfadenitis por micobacterias no tuberculosas se cura con escisión completa. El drenaje simple deja una fístula crónica. Debe descartarse tuberculosis y protegerse la rama marginal del nervio facial.
+
+@3 4 BILWILMS,PDQW
+Niña de 2 años con tumor de Wilms bilateral sincrónico. ¿Qué estrategia se apoya en el estudio AREN0534?
++ Quimioterapia de tres fármacos y cirugía conservadora antes de 12 semanas
+- Nefrectomía bilateral con diálisis y trasplante a los 2 años
+- Biopsia abierta bilateral y observación por 6 meses
+- Nefrectomía del lado mayor y radioterapia del contralateral
+= El tratamiento preoperatorio sin biopsia inicial, con evaluación a las 6 semanas y cirugía a más tardar a las 12, logró supervivencia global cercana a 95 % y 39 % conservó parénquima en ambos riñones. Prolongarlo favorece resistencia y anaplasia.
+
+@3 4 PDQW,WILMS15
+Niño de 4 años con tumor de Wilms derecho y trombo que alcanza la aurícula derecha, estable. ¿Cuál es el siguiente paso?
++ Quimioterapia preoperatoria para reducir el trombo
+- Nefrectomía inmediata con trombectomía auricular
+- Filtro de vena cava y anticoagulación aislada
+- Embolización de la arteria renal y alta
+= La extensión por arriba de las venas hepáticas es indicación de quimioterapia preoperatoria, que disminuye el trombo y las complicaciones. La cirugía primaria con circulación extracorpórea tiene mayor morbilidad.
+
+@3 3 PIZZO,PDQNB
+Niña de 20 meses con movimientos oculares caóticos, mioclonías y ataxia. La resonancia craneal es normal. ¿Qué debe buscarse?
++ Neuroblastoma oculto
+- Glioma del nervio óptico
+- Feocromocitoma maligno
+- Hepatoblastoma
+= El síndrome opsoclono-mioclono es paraneoplásico y acompaña a neuroblastomas de biología favorable. La supervivencia oncológica es buena, pero las secuelas neurológicas son frecuentes.
+
+@3 4 PIZZO,PDQNB
+Lactante de 11 meses con neuroblastoma torácico en reloj de arena y paraparesia leve de 24 horas. ¿Cuál es el tratamiento inicial preferido?
++ Quimioterapia urgente con vigilancia neurológica
+- Laminectomía de seis niveles
+- Radioterapia de todo el neuroeje
+- Resección torácica inmediata del componente mayor
+= La quimioterapia descomprime con eficacia similar y evita la inestabilidad vertebral de la laminectomía en menores. La descompresión quirúrgica se considera si el déficit es grave o progresa con rapidez.
+
+@3 4 PDQNB,COGNB21
+RN de 3 semanas con nódulos subcutáneos, masa suprarrenal, hepatomegalia masiva y dificultad respiratoria progresiva. No hay amplificación de MYCN. ¿Qué tratamiento procede?
++ Quimioterapia en dosis bajas por compromiso respiratorio
+- Observación sin tratamiento, porque siempre involuciona
+- Hepatectomía derecha de urgencia
+- Trasplante autólogo de médula ósea
+= El estadio MS puede involucionar, pero la hepatomegalia con insuficiencia respiratoria, renal o compresión de cava en menores de 2 meses es letal. Se trata con quimioterapia y, en casos extremos, radioterapia o silo abdominal.
+
+@3 3 HOLCOMB,ALTMAN
+Niño de 14 meses operado de teratoma sacrococcígeo al nacer, con estreñimiento y alfafetoproteína de 9,000 ng/mL en ascenso. ¿Cuál es la explicación más probable?
++ Recurrencia maligna como tumor del saco vitelino
+- Elevación fisiológica de la alfafetoproteína
+- Hepatitis viral con regeneración hepática
+- Fecaloma por lesión del plexo sacro
+= A los 14 meses la alfafetoproteína debe ser casi normal. Se vigila cada 3 meses con tacto rectal hasta los 3 años. La recurrencia se trata con quimioterapia basada en platino y resección.
+
+@3 4 CHIC17,PRETEXT17
+Niño de 2 años con hepatoblastoma multifocal en las cuatro secciones; después de la quimioterapia persiste como POSTTEXT IV, sin enfermedad extrahepática. ¿Cuál es el tratamiento con intención curativa?
++ Trasplante hepático
+- Hepatectomías atípicas múltiples
+- Quimioembolización como único tratamiento
+- Radioterapia hepática total
+= El trasplante primario ofrece mejor supervivencia que el de rescate. Debe consultarse con un centro de trasplante desde el diagnóstico en PRETEXT IV o III con invasión vascular central. Las metástasis pulmonares resueltas no lo contraindican.
+
+@3 4 RMS21,RMS12
+Adolescente de 12 años con rabdomiosarcoma paratesticular resecado por orquiectomía inguinal; la tomografía de retroperitoneo es normal. ¿Qué recomienda el Children's Oncology Group?
++ Linfadenectomía retroperitoneal ipsilateral
+- Vigilancia sin tratamiento adicional
+- Hemiescrotectomía sistemática
+- Linfadenectomía bilateral con radioterapia
+= A partir de los 10 años la afección ganglionar es frecuente y la imagen la subestima. La estadificación quirúrgica define quién requiere radioterapia. La hemiescrotectomía se reserva para violación escrotal.
+
+@3 4 KHE13,ISSVA15
+Lactante de 2 meses con masa violácea indurada en el muslo, plaquetas de 8,000/µL y fibrinógeno de 60 mg/dL, sin sangrado activo. ¿Cuál es el tratamiento más adecuado?
++ Sirolimus o vincristina con esteroide
+- Transfusión diaria de plaquetas
+- Propranolol como monoterapia
+- Amputación de la extremidad
+= Es un hemangioendotelioma kaposiforme con fenómeno de Kasabach-Merritt. Las plaquetas transfundidas se atrapan y aumentan la lesión, por lo que se reservan para sangrado o cirugía. No es un hemangioma infantil.
+
+@3 4 MTC15
+Lactante con neoplasia endocrina múltiple tipo 2B y variante M918T de RET. ¿Cuándo se recomienda la tiroidectomía total profiláctica?
++ En el primer año de vida
+- Entre los 5 y 6 años
+- Al iniciar la pubertad
+- Cuando se eleve la calcitonina
+= La variante M918T es de riesgo máximo, con carcinoma medular metastásico desde los primeros meses. En las de riesgo alto (codón 634) se realiza a los 5 años o antes, según la calcitonina.
+
+@3 3 HOLCOMB,PIZZO
+Adolescente de 13 años con crisis de cefalea, diaforesis, hipertensión y masa suprarrenal de 5 cm con metanefrinas muy altas. ¿Qué preparación es indispensable antes de operar?
++ Bloqueo alfa y expansión de volumen
+- Bloqueo beta como primer fármaco
+- Diurético de asa en dosis altas
+- Biopsia percutánea de la masa
+= Se inicia bloqueo alfa 10–14 días antes, con líquidos y sal; el betabloqueador solo se agrega después, porque usado primero desencadena crisis hipertensiva. La biopsia está contraindicada.
+
+@3 3 OVARY14,HOLCOMB
+Niña de 10 años con masa ovárica sólida de 12 cm y alfafetoproteína de 8,000 ng/mL. ¿Qué debe incluir la cirugía de estadificación?
++ Resección íntegra, citología peritoneal y revisión de epiplón y ganglios
+- Quistectomía por punción y biopsia del ovario sano
+- Histerectomía con salpingooforectomía bilateral
+- Resección laparoscópica con morcelación y extracción sin bolsa
+= La masa se extirpa sin romperla, con toma de líquido o lavado y biopsia solo de lesiones sospechosas. El derrame aumenta el estadio; el ovario contralateral normal no se biopsia y se conserva la fertilidad.
+
+@3 3 PIZZO,HOLCOMB
+Niña de 3 años con vello púbico, hipertensión y cara de luna. La tomografía muestra masa suprarrenal izquierda heterogénea de 9 cm. ¿Cuál es el abordaje quirúrgico recomendado?
++ Adrenalectomía abierta en bloque, sin romper la cápsula
+- Biopsia percutánea antes de la resección
+- Adrenalectomía laparoscópica con fragmentación
+- Enucleación con conservación de la glándula
+= El cuadro sugiere carcinoma adrenocortical. La rotura tumoral empeora la supervivencia, por lo que se evita la biopsia y se prefiere la vía abierta. Se administra hidrocortisona perioperatoria.
+
+@4 4 MEDMASS,HOLCOMB
+Adolescente de 14 años con ortopnea, edema facial y masa mediastinal anterior que reduce el área traqueal a 40 %. Hay una adenopatía supraclavicular palpable. ¿Cuál es la forma más segura de obtener el diagnóstico?
++ Biopsia de la adenopatía con anestesia local
+- Toracoscopia con anestesia general y relajación
+- Mediastinostomía anterior con tubo de doble luz
+- Esternotomía con resección del tumor
+= La pérdida del tono y la presión negativa puede colapsar la vía aérea y el corazón. Con ortopnea, área traqueal o flujo espiratorio menores de 50 % se evita la anestesia general; a veces se inicia esteroide antes de la biopsia.
+
+@4 3 PIZZO,PCC
+Niño de 7 años con linfoma de Burkitt abdominal que, antes de la quimioterapia, presenta potasio de 6.9 mEq/L, fósforo de 9 mg/dL, ácido úrico de 14 mg/dL y calcio de 7.4 mg/dL, sin síntomas. ¿Qué tratamiento procede?
++ Hiperhidratación y rasburicasa
+- Alcalinización urinaria y calcio intravenoso
+- Laparotomía para reducir el tumor
+- Restricción de líquidos y furosemida
+= Es un síndrome de lisis tumoral. El calcio se reserva para síntomas o arritmia, porque precipita con el fósforo, y la alcalinización ya no se recomienda. La diálisis se indica si persisten hiperpotasemia u oliguria.
+
+@4 4 PDQW,WILMSSPILL
+Niño de 3 años con masa renal que, tras una caída, presenta choque hemorrágico. La tomografía muestra tumor roto con hemoperitoneo y sangrado activo. ¿Cuál es la conducta?
++ Reanimar y hacer nefrectomía o embolización de urgencia
+- Iniciar quimioterapia y operar a las 6 semanas
+- Biopsia percutánea y vigilancia en piso
+- Antibióticos y drenaje percutáneo
+= La rotura con sangrado no controlado es de las pocas indicaciones de urgencia en el tumor de Wilms. Se clasifica como estadio III y requiere radioterapia abdominal. Si se estabiliza, la quimioterapia inicial es preferible.
+
+@4 4 PIZZO,HOLCOMB
+Lactante de 15 meses con hepatoblastoma roto, hemoglobina de 4.8 g/dL y sangrado que continúa tras la transfusión. ¿Cuál es la intervención inicial preferida?
++ Embolización selectiva de la arteria hepática
+- Hepatectomía mayor inmediata
+- Trasplante hepático de urgencia
+- Biopsia abierta con empaquetamiento prolongado
+= La embolización controla el sangrado con menos riesgo que una resección mayor en choque y permite dar quimioterapia. La rotura se registra como factor de riesgo en la estadificación.
+
+@5 3 SIOP16,WILMS15
+¿Cuál es la principal diferencia entre los enfoques de la SIOP y del Children's Oncology Group en el tumor de Wilms unilateral?
++ La SIOP da quimioterapia preoperatoria y después opera
+- La SIOP opera primero y omite la quimioterapia
+- El grupo estadounidense exige biopsia en todos los casos
+- El grupo estadounidense evita el muestreo ganglionar
+= La SIOP busca reducir el derrame y el estadio; el grupo estadounidense prefiere histología y estadificación sin tratamiento previo. La supervivencia global es similar, cercana a 90 %.
+
+@5 3 PDQW,PIZZO
+¿Qué hallazgo histológico define al tumor de Wilms de histología desfavorable?
++ Anaplasia con mitosis multipolares y núcleos gigantes
+- Predominio de componente blastemal sin tratamiento
+- Presencia de músculo estriado en el estroma
+- Necrosis extensa posterior a quimioterapia
+= La anaplasia, sobre todo difusa, se relaciona con variantes de TP53 y resistencia a la quimioterapia. Es más frecuente en mayores de 5 años.
+
+@5 2 PDQNB,INRG09
+¿Qué estudio funcional se prefiere para estadificar las metástasis del neuroblastoma?
++ Gammagrama con metayodobencilguanidina
+- Gammagrama con galio
+- Tomografía con contraste oral
+- Centellografía con azufre coloidal
+= Cerca de 90 % de los tumores capta el trazador, que localiza hueso, médula y tejidos blandos. En los no captadores se usa tomografía por emisión de positrones con fluorodesoxiglucosa.
+
+@5 4 NBOBS12
+RN de 10 días con masa suprarrenal sólida de 2.5 cm detectada de forma prenatal, sin metástasis. ¿Qué conducta apoya el estudio del Children's Oncology Group?
++ Observación con ultrasonido y catecolaminas urinarias
+- Adrenalectomía en la primera semana
+- Biopsia percutánea seguida de quimioterapia
+- Radioterapia en dosis bajas
+= En menores de 6 meses con masas sólidas pequeñas (hasta 3.1 cm) o quísticas (hasta 5 cm), la observación evitó la cirugía en cerca de 80 %, con supervivencia global de 100 % a 3 años.
+
+@5 3 STS18,PIZZO
+El cisplatino es la base del tratamiento del hepatoblastoma. ¿Qué fármaco reduce su ototoxicidad si se administra 6 horas después?
++ Tiosulfato de sodio
+- Mesna
+- Ácido folínico oral
+- Dexrazoxano
+= En hepatoblastoma de riesgo estándar disminuyó la pérdida auditiva de 63 a 33 % sin afectar la supervivencia. El mesna protege la vejiga de la ifosfamida y el dexrazoxano, el corazón de las antraciclinas.
+
+@5 3 HEMANG19,ISSVA15
+Lactante de 2 meses con hemangiomas hepáticos difusos, insuficiencia cardiaca e hipotonía. ¿Qué alteración endocrina debe buscarse?
++ Hipotiroidismo por consumo
+- Hiperinsulinismo congénito
+- Hiperaldosteronismo primario
+- Hipoparatiroidismo
+= El tumor expresa desyodasa tipo 3, que inactiva las hormonas tiroideas. Se tratan el hemangioma con propranolol y el hipotiroidismo con dosis altas de levotiroxina.
+
+@5 2 ALTMAN,HOLCOMB
+Teratoma sacrococcígeo completamente presacro, sin componente externo. ¿Cuál es su tipo de Altman y su implicación?
++ Tipo IV; se diagnostica tarde y es maligno con más frecuencia
+- Tipo I; se detecta al nacer y casi siempre es benigno
+- Tipo II; solo requiere vigilancia con ultrasonido
+- Tipo III; no necesita resección del cóccix
+= El tipo I es casi todo externo; el II externo con componente pélvico; el III de predominio interno, y el IV solo interno. El retraso diagnóstico explica la mayor proporción de malignidad.
+
+@5 3 RMS21,RMS12
+Niño de 7 años operado de un «lipoma» del antebrazo cuya patología informa rabdomiosarcoma con margen positivo, sin enfermedad a distancia. ¿Qué cirugía se considera antes de la quimioterapia?
++ Reescisión previa al tratamiento con márgenes amplios
+- Amputación por arriba del codo
+- Linfadenectomía axilar radical de rutina y radioterapia
+- Ninguna, porque la cirugía no influye
+= La reescisión primaria mejora el grupo clínico si puede hacerse sin pérdida funcional mayor. En extremidades se estadifican los ganglios con biopsia de ganglio centinela, no con vaciamiento radical.
+
+@5 3 PIZZO,HOLCOMB
+Adolescente con osteosarcoma de fémur controlado y tres nódulos en un pulmón y dos en el otro. ¿Qué abordaje de las metástasis se recomienda?
++ Resección completa de todos los nódulos con palpación pulmonar
+- Radioterapia pulmonar total sin cirugía
+- Biopsia del nódulo mayor y cuidados paliativos exclusivos
+- Lobectomía bilateral en un solo tiempo
+= La metastasectomía completa es el principal determinante de supervivencia. La tomografía subestima las lesiones, por lo que muchos grupos prefieren toracotomía con palpación, por etapas.
+
+@5 3 HOLCOMB,PIZZO
+En una apendicectomía por apendicitis, la patología reporta tumor neuroendocrino de 0.8 cm en la punta, con bordes libres. ¿Qué tratamiento adicional requiere?
++ Ninguno
+- Hemicolectomía derecha
+- Quimioterapia con estreptozocina
+- Octreótido mensual
+= En niños los tumores neuroendocrinos del apéndice tienen pronóstico excelente. Por debajo de 1–2 cm con resección completa basta la apendicectomía.
+
+@5 3 THYROID15
+Niña de 12 años con carcinoma papilar de tiroides de 2 cm. ¿Cuál es la cirugía recomendada para la mayoría de los niños?
++ Tiroidectomía total
+- Enucleación del nódulo
+- Lobectomía con istmectomía
+- Tiroidectomía subtotal bilateral
+= La enfermedad bilateral y multifocal es frecuente y la tiroidectomía total reduce la recurrencia. El vaciamiento central se realiza si hay evidencia de afección ganglionar y debe hacerlo un cirujano con alto volumen.
+
+@5 3 HEMANG19
+Lactante de 7 semanas con hemangioma segmentario en mentón, mandíbula y labio inferior. ¿Qué complicación debe descartarse de forma activa?
++ Hemangioma subglótico
+- Malformación de Chiari
+- Atresia de coanas
+- Hemangioma renal
+= La distribución «en barba» se asocia con afección de la vía aérea. El estridor bifásico progresivo entre las 6 y 12 semanas exige laringoscopia y propranolol.
+
+@5 3 HEMANG19,ISSVA15
+RN con hemangioma segmentario facial extenso. ¿Qué estudios se indican por sospecha de síndrome PHACE?
++ Angiorresonancia de cabeza y cuello, y ecocardiograma
+- Ultrasonido renal y cistouretrografía
+- Cariotipo, tamiz metabólico ampliado y fondo de ojo
+- Serie ósea y biopsia de médula
+= PHACE incluye anomalías de fosa posterior, hemangioma, lesiones arteriales, cardiacas (coartación) y oculares. La vasculopatía cerebral obliga a usar con cautela el propranolol.
+
+@5 2 HOLCOMB,MATTEI
+Lactante con nódulo firme en la línea media del dorso nasal con un orificio y un pelo. ¿Qué estudio debe preceder a la resección?
++ Resonancia magnética de cráneo y cara
+- Biopsia con aguja gruesa
+- Radiografía de senos paranasales
+- Ninguno; se reseca en consultorio
+= Los quistes y senos dermoides de la línea media nasal pueden extenderse al endocráneo. Los del extremo lateral de la ceja rara vez lo hacen y no suelen requerir imagen.
+
+@5 2 HOLCOMB,PIZZO
+Lactante de 11 meses con masa blanda axilar de crecimiento rápido; la resonancia muestra grasa con tabiques y zonas mixoides. ¿Cuál es el diagnóstico más probable?
++ Lipoblastoma
+- Liposarcoma
+- Malformación venosa
+- Fibromatosis colli
+= El lipoblastoma es un tumor benigno de grasa inmadura en menores de 3 años, con reordenamiento de PLAG1. Se cura con resección completa; la recurrencia sigue a la resección parcial.
+
+@5 3 DESMOID20
+Adolescente de 14 años con fibromatosis desmoide de la pared abdominal de 4 cm, asintomática y estable en dos estudios. ¿Cuál es la estrategia inicial recomendada?
++ Vigilancia activa con resonancia
+- Resección radical inmediata con malla
+- Radioterapia de 60 Gy
+- Quimioterapia con platino
+= Una parte importante se estabiliza o involuciona sin tratamiento y la recurrencia tras la cirugía es alta. Si progresa se prefiere tratamiento sistémico (sorafenib, metotrexato con vinblastina). Debe descartarse poliposis adenomatosa.
+
+@6 4 PDQW,WILMS15
+En el tumor de Wilms de histología favorable, ¿qué hallazgo molecular motivó intensificar el tratamiento en los estudios recientes?
++ Pérdida de heterocigosidad combinada de 1p y 16q
+- Pérdida de impronta de IGF2 en el tejido sano
+- Variante activadora de CTNNB1
+- Amplificación de HER2
+= La pérdida combinada de 1p y 16q aumenta la recaída, y el tratamiento intensificado mejoró la supervivencia libre de evento. La ganancia de 1q es otro marcador adverso.
+
+@6 3 PIZZO,PDQW
+Lactante con síndrome de Beckwith-Wiedemann. ¿Qué vigilancia se recomienda para detectar tumores embrionarios?
++ Ultrasonido abdominal y alfafetoproteína cada 3 meses
+- Tomografía abdominal y de tórax cada 6 meses
+- Resonancia corporal total anual
+- Solo exploración física anual
+= El ultrasonido se mantiene hasta los 7–8 años por tumor de Wilms y la alfafetoproteína hasta los 4 años por hepatoblastoma. El riesgo depende del subgrupo molecular.
+
+@6 4 PDQW,PIZZO
+Niño de 1 año con riñones muy aumentados de tamaño y una corteza homogénea, hipodensa y periférica en ambos. ¿Cuál es el diagnóstico y su tratamiento?
++ Nefroblastomatosis perilobar difusa; quimioterapia y vigilancia
+- Wilms bilateral anaplásico; nefrectomía bilateral
+- Poliquistosis recesiva; trasplante inmediato
+- Pielonefritis bilateral; antibiótico prolongado y drenaje
+= Los restos nefrogénicos hiperplásicos forman una cáscara periférica. La quimioterapia reduce la masa y conserva función, pero persiste un riesgo alto de Wilms, a menudo anaplásico, que exige vigilancia estrecha.
+
+@6 3 PDQW,PIZZO
+RN de 2 semanas con masa renal sólida que infiltra el seno renal. ¿Cuál es el tumor más probable y su tratamiento?
++ Nefroma mesoblástico; nefrectomía radical
+- Tumor de Wilms; quimioterapia preoperatoria
+- Tumor rabdoide; radioterapia
+- Neuroblastoma renal; observación
+= Es el tumor renal más común en los primeros 3 meses. La variante celular comparte la fusión ETV6-NTRK3 con el fibrosarcoma infantil. La nefrectomía completa con muestreo ganglionar suele curar.
+
+@6 4 PDQW,PIZZO
+Lactante de 8 meses con tumor renal, hipercalcemia y una segunda masa en fosa posterior. ¿Qué gen está alterado?
++ SMARCB1
+- WT1
+- ETV6-NTRK3
+- MYCN
+= El tumor rabdoide maligno pierde la expresión de INI1 y puede coexistir con tumor teratoide rabdoide atípico del encéfalo, sobre todo con variante germinal. Su pronóstico es muy malo.
+
+@6 4 PDQW,PIZZO
+Adolescente de 15 años con hematuria y tumor renal de 5 cm cuya biopsia muestra fusión de TFE3. ¿Cuál es el diagnóstico y el tratamiento principal?
++ Carcinoma renal por translocación; resección completa con ganglios
+- Tumor de Wilms del adolescente; quimioterapia preoperatoria
+- Angiomiolipoma; embolización selectiva
+- Nefroma quístico; vigilancia con ultrasonido
+= El carcinoma renal de translocación MiT es el subtipo más común en niños y supera en frecuencia al Wilms después de los 12–15 años. Responde mal a la quimioterapia convencional.
+
+@6 4 NBRES17,PDQNB
+En el neuroblastoma de alto riesgo, ¿qué extensión de la resección del primario se busca después de la inducción?
++ 90 % o más, sin sacrificar órganos vitales
+- 100 %, aunque implique nefrectomía y resección vascular
+- 50 %, porque la cirugía no influye en el control local
+- Solo biopsia del tumor residual
+= La resección de 90 % o más mejoró la supervivencia libre de evento y redujo la recaída local. Lograr más a costa de vasos viscerales o del riñón retrasa el trasplante autólogo y no ha demostrado beneficio.
+
+@6 4 CHIC17
+Niño de 2 años con hepatoblastoma y alfafetoproteína de 45 ng/mL al diagnóstico. ¿Qué significa este valor?
++ Mal pronóstico, por tumor poco diferenciado
+- Buen pronóstico, por baja carga tumoral
+- Error de laboratorio sin importancia
+- Diagnóstico seguro de hemangioma
+= Una alfafetoproteína menor de 100 ng/mL identifica un grupo de riesgo alto en el análisis internacional CHIC. Debe descartarse tumor rabdoide hepático mediante INI1.
+
+@6 4 PIZZO,HOLCOMB
+Adolescente de 16 años sin cirrosis, con tumor hepático de 11 cm con cicatriz central calcificada y alfafetoproteína normal. ¿Qué alteración es característica?
++ Fusión DNAJB1-PRKACA
+- Variante de APC
+- Pérdida de SMARCB1
+- Fusión EWSR1-FLI1
+= Es el carcinoma hepatocelular fibrolamelar. El tratamiento es la resección completa con linfadenectomía, porque responde mal a la quimioterapia y recurre con frecuencia.
+
+@6 4 PIZZO,HOLCOMB
+Niña de 8 años con dolor, fiebre y masa hepática de 15 cm que parece quística en la tomografía y sólida en el ultrasonido, con alfafetoproteína normal. ¿Cuál es el diagnóstico más probable?
++ Sarcoma embrionario indiferenciado
+- Absceso hepático amebiano
+- Hepatoblastoma epitelial fetal
+- Quiste hidatídico
+= La discordancia entre tomografía y ultrasonido es clásica, por el estroma mixoide. Confundirlo con un quiste y puncionarlo causa siembra. Se trata con quimioterapia multimodal y resección.
+
+@6 4 PIZZO,HOLCOMB
+Lactante de 12 meses con masa hepática multiquística de 14 cm, asintomática, con alfafetoproteína levemente alta. Se planea resección completa. ¿Qué justifica no limitarse a drenarla?
++ Riesgo de recurrencia y de transformación a sarcoma
+- Riesgo de hidatidosis diseminada
+- Alta probabilidad de trombocitopenia por consumo
+- Posible hipoglucemia refractaria
+= Es un hamartoma mesenquimatoso. Es benigno, pero comparte alteraciones en 19q13 con el sarcoma embrionario indiferenciado. La marsupialización se reserva para lesiones irresecables.
+
+@6 4 OVARY14
+Adolescente con tumor del saco vitelino de ovario, estadio I, resecado sin ruptura. ¿Qué resultado mostró la vigilancia sin quimioterapia inicial?
++ Cerca de la mitad recayó, con rescate en casi todas
+- Ninguna recayó en 4 años
+- Más de 80 % falleció por enfermedad a los 4 años
+- La recaída fue solo cerebral
+= La supervivencia libre de evento a 4 años fue cercana a 52 % y la global 96 %. La estrategia exige estadificación completa y seguimiento estricto de alfafetoproteína.
+
+@6 4 RMS21,PIZZO
+¿Qué variable molecular sustituye a la histología alveolar en la estratificación de riesgo del rabdomiosarcoma?
++ Fusión de FOXO1 con PAX3 o PAX7
+- Amplificación de MDM2
+- Variante inactivadora de SMARCB1
+- Fusión de EWSR1 con WT1
+= Los tumores alveolares sin fusión se comportan como embrionarios. La presencia de la fusión determina mayor riesgo y tratamiento más intenso.
+
+@6 4 PIZZO,HOLCOMB
+Niño de 2 años con carcinoma adrenocortical. ¿Qué estudio genético debe ofrecerse a la familia, en especial con ascendencia del sur de Brasil?
++ TP53
+- MEN1
+- VHL
+- NF1
+= Más de la mitad de los carcinomas adrenocorticales infantiles se asocia con variantes germinales de TP53. La variante fundadora R337H explica su alta incidencia en el sur de Brasil; se vigila el espectro de Li-Fraumeni.
+
+@6 4 PIZZO
+RN con tumor voluminoso del pie que amenaza la extremidad; la biopsia muestra fusión ETV6-NTRK3. ¿Qué tratamiento inicial evita la amputación?
++ Larotrectinib
+- Imatinib
+- Vemurafenib
+- Crizotinib
+= El fibrosarcoma infantil responde en más de 90 % a inhibidores de TRK, que permiten una cirugía conservadora posterior. Antes se usaba vincristina con dactinomicina.
+
+@6 4 PIZZO,HOLCOMB
+Niña de 13 años con anemia, tumor gástrico multinodular del estroma y condroma pulmonar. ¿Qué característica tiene este tipo de tumor?
++ Deficiencia de succinato deshidrogenasa y poca respuesta a imatinib
+- Variante de KIT en el exón 11 y alta respuesta a imatinib
+- Fusión de ALK y respuesta a crizotinib
+- Variante de APC y poliposis colónica
+= Es la tríada de Carney: tumor del estroma gastrointestinal, condroma pulmonar y paraganglioma. Es indolente aun con metástasis, por lo que se prefieren resecciones limitadas y vigilancia de por vida.

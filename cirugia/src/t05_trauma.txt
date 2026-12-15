@@ -1,0 +1,559 @@
+@1 1 ATLS,HOLCOMB
+En un niño con trauma y hemorragia, ¿cuál suele ser el primer signo de choque?
++ Taquicardia con mala perfusión periférica
+- Hipotensión arterial sistólica
+- Bradicardia con pulsos amplios y piel seca
+- Anuria de 6 horas de evolución
+= El niño mantiene la presión con taquicardia y vasoconstricción hasta perder 30–45 % del volumen sanguíneo. La hipotensión es tardía y anuncia paro inminente.
+
+@1 2 ATLS,PCC
+¿Cuál es el límite inferior aceptable de la presión sistólica en un niño de 6 años?
++ 82 mmHg
+- 60 mmHg
+- 102 mmHg
+- 118 mmHg
+= De 1 a 10 años el límite inferior se calcula como 70 + (2 × edad en años): 70 + 12 = 82 mmHg. La presión sistólica esperada se estima como 90 + (2 × edad).
+
+@1 2 ATLS,PCC
+¿Qué tubo endotraqueal con globo corresponde a un niño de 4 años?
++ 4.5 mm
+- 3.0 mm
+- 6.0 mm
+- 7.0 mm
+= Con globo: (edad / 4) + 3.5 = 4.5 mm. Sin globo: (edad / 4) + 4 = 5.0 mm. Se preparan también medio número arriba y medio abajo.
+
+@1 1 ATLS,PCC
+Niño de 2 años en choque hemorrágico en quien no se logra acceso venoso periférico después de dos intentos. ¿Qué acceso debe usarse?
++ Intraóseo en tibia proximal
+- Catéter femoral tunelizado
+- Venodisección safena en primer lugar
+- Vía subcutánea interescapular
+= El acceso intraóseo se coloca en segundos y permite líquidos, sangre y fármacos. Se evita en una extremidad fracturada y se retira al lograr otro acceso.
+
+@1 2 HERNDON,ATLS
+¿Por qué la regla de los nueves del adulto no es exacta en un lactante quemado?
++ La cabeza representa cerca de 18 % y las piernas menos
+- La piel del lactante no pierde líquidos por evaporación
+- Las quemaduras de primer grado sí se cuentan
+- El tronco representa solo 18 % del total
+= La proporción corporal cambia con la edad. Se usa la gráfica de Lund y Browder o la palma con dedos del paciente (cerca de 1 %). Nunca se cuentan las zonas con solo eritema.
+
+@1 1 SOI19,HOLCOMB
+¿Cuáles son los órganos abdominales que se lesionan con más frecuencia en el trauma cerrado pediátrico?
++ Bazo e hígado
+- Páncreas y duodeno
+- Estómago y colon
+- Vejiga y uréteres
+= Los órganos sólidos son más grandes en proporción y están menos protegidos por costillas flexibles. Cerca de 95 % de estas lesiones se trata sin cirugía.
+
+@1 2 HERNDON,ATLS
+Al calcular líquidos para las primeras 24 horas en un niño quemado, ¿qué solución y distribución se recomiendan?
++ Ringer lactato, la mitad en las primeras 8 horas desde la quemadura
+- Glucosa al 5 %, todo el volumen de manera uniforme en 24 horas
+- Albúmina al 25 %, toda en las primeras 8 horas
+- Solución salina al 3 %, la mitad a las 12 horas
+= Se usan 3 mL/kg por porcentaje de superficie quemada y se ajusta por diuresis (1 mL/kg/h). En menores de 30 kg se agrega mantenimiento con dextrosa. El tiempo cuenta desde la quemadura, no desde el ingreso.
+
+@1 2 ATLS,HOLCOMB
+Niña de 5 años con radiografía cervical que muestra desplazamiento anterior de 3 mm de C2 sobre C3, con línea espinolaminar conservada y sin dolor. ¿Cuál es la interpretación?
++ Seudosubluxación fisiológica
+- Fractura del ahorcado
+- Luxación atlantoaxoidea
+- Espondilólisis cervical
+= Hasta 40 % de los menores de 7 años muestra este desplazamiento por laxitud ligamentaria. La línea espinolaminar de Swischuk alineada distingue la variante normal de una lesión verdadera.
+
+@2 2 SOI19,SOI23
+Escolar de 9 años con laceración esplénica grado IV tras caída, hemodinámicamente estable, con hemoglobina de 10.2 g/dL. ¿Cuál es el tratamiento?
++ No operatorio, con vigilancia clínica
+- Esplenectomía por el grado de la lesión
+- Embolización profiláctica
+- Laparoscopia diagnóstica
+= El estado hemodinámico, y no el grado, define la conducta. El tratamiento no operatorio tiene éxito mayor de 95 % y evita el riesgo de sepsis posesplenectomía.
+
+@2 3 HOLCOMB,ATLS
+Niño de 8 años que se golpeó el epigastrio con el manubrio de la bicicleta; al día siguiente inicia vómito biliar. La tomografía muestra engrosamiento de la pared duodenal sin aire ni fuga de contraste. ¿Cuál es el tratamiento?
++ Descompresión gástrica y nutrición parenteral
+- Duodenotomía para evacuar el hematoma
+- Pancreatoduodenectomía
+- Gastroyeyunostomía inmediata
+= El hematoma duodenal intramural se resuelve en 1–3 semanas. Debe buscarse lesión pancreática. La evacuación se considera si la oclusión persiste más de 2–3 semanas.
+
+@2 3 HOLCOMB,ATLS
+Niño de 7 años, pasajero con cinturón solo abdominal, con equimosis en banda en el abdomen y dolor lumbar. ¿Qué lesiones deben buscarse de forma dirigida?
++ Perforación intestinal y fractura de Chance
+- Rotura de aorta y fractura de esternón
+- Lesión renal y fractura de fémur
+- Rotura diafragmática y luxación cervical
+= La flexión sobre el cinturón comprime el intestino contra la columna y fractura el cuerpo vertebral en distracción. El dolor creciente o el líquido libre sin lesión de órgano sólido obligan a explorar.
+
+@2 2 PECARN
+Niña de 14 meses que cayó de 60 cm, con hematoma frontal, sin pérdida de conciencia, Glasgow de 15 y conducta normal. ¿Qué indica la regla PECARN?
++ No requiere tomografía
+- Tomografía inmediata
+- Resonancia con sedación
+- Radiografía simple de cráneo
+= En menores de 2 años con estado mental normal, sin fractura palpable, hematoma solo frontal, sin pérdida de conciencia de 5 segundos o más, mecanismo leve y conducta normal, el riesgo es menor de 0.02 %.
+
+@2 2 HOLCOMB,CAMPBELL
+Adolescente con fractura pélvica y hematuria macroscópica. La cistografía muestra contraste entre las asas intestinales. ¿Cuál es el tratamiento?
++ Reparación quirúrgica de la vejiga
+- Sonda vesical por 10 días
+- Cistostomía percutánea aislada
+- Observación con antibiótico
+= El contraste entre asas indica rotura intraperitoneal, que debe repararse. La rotura extraperitoneal, en forma de llama, se trata con sonda en la mayoría de los casos.
+
+@2 2 HERNDON
+Niña de 6 años con quemadura circunferencial de espesor total del antebrazo; la mano está fría y pierde la señal Doppler palmar. ¿Qué procede?
++ Escarotomía
+- Elevación y heparina
+- Injerto inmediato
+- Amputación temprana
+= La escara inextensible actúa como torniquete al aumentar el edema. La escarotomía medial y lateral restablece el flujo. En el tórax mejora la ventilación.
+
+@2 2 HOLCOMB,REDBOOK24
+Preescolar con mordedura de perro en la mejilla de 3 horas de evolución. Además de valorar el riesgo de rabia y tétanos, ¿cuál es la conducta?
++ Irrigación abundante, cierre primario y amoxicilina con clavulanato
+- Cierre por segunda intención, apósito húmedo y clindamicina sola
+- Sutura hermética sin irrigar y cefalexina
+- Injerto de piel inmediato sin antibiótico
+= La cara está bien vascularizada, por lo que el cierre primario tras lavar y desbridar da buen resultado. El antibiótico debe cubrir Pasteurella y anaerobios; la cefalexina y la clindamicina solas no cubren Pasteurella.
+
+@2 3 HOLCOMB,AAST18
+Niño de 10 años con hematuria macroscópica tras caída; la tomografía muestra laceración renal de 2 cm sin extravasación urinaria, estable. ¿Cuál es el manejo?
++ Conservador con vigilancia de hemoglobina y presión arterial
+- Nefrectomía parcial en las primeras 24 horas tras el ingreso
+- Exploración con control del pedículo
+- Catéter ureteral profiláctico
+= La mayoría de las lesiones renales sana sin cirugía. Se vigila hemorragia, urinoma, infección e hipertensión tardía. La exploración aumenta el riesgo de perder el riñón.
+
+@3 4 PANCTR17,HOLCOMB
+Niño de 9 años con sección del páncreas a la izquierda de los vasos mesentéricos con rotura del conducto principal, 14 horas después del trauma y sin otras lesiones. ¿Qué opción ofrece la resolución más rápida?
++ Pancreatectomía distal con conservación del bazo
+- Pancreatoduodenectomía
+- Drenaje externo y ayuno durante 6 semanas
+- Pancreatectomía total
+= La lesión distal con rotura ductal (grado III) puede tratarse sin cirugía, pero con más seudoquistes y nutrición parenteral prolongada. La resección distal temprana acorta la recuperación en centros con experiencia.
+
+@3 4 SOI19,HOLCOMB
+Niña de 11 años, 8 días después de una lesión hepática grado V tratada sin cirugía, con dolor, fiebre, distensión y bilirrubina elevada en el líquido aspirado. ¿Cuál es el tratamiento?
++ Drenaje percutáneo y prótesis biliar por endoscopia
+- Hepatectomía derecha de urgencia
+- Trasplante hepático
+- Antibióticos intravenosos por 6 semanas sin drenaje
+= El biloma o la peritonitis biliar complica las lesiones hepáticas de alto grado. El lavado o drenaje con descompresión endoscópica de la vía biliar resuelve la mayoría sin resección.
+
+@3 3 ABUSE15,HOLCOMB
+Niño de 2 años con vómito y abdomen agudo; los padres refieren caída del sofá. Hay neumoperitoneo por perforación de la tercera porción del duodeno y equimosis en distintas etapas. ¿Qué debe hacerse además de operarlo?
++ Estudio de maltrato con serie ósea y notificación
+- Alta temprana si la evolución es buena
+- Interrogar solo al niño antes de avisar a nadie
+- Tomografía de senos paranasales
+= La perforación duodenal por un mecanismo menor en menores de 4 años es muy sospechosa de maltrato. Se documenta, se notifica conforme a la ley y se buscan lesiones óseas, craneales y retinianas.
+
+@3 3 ATLS,HOLCOMB
+Niño de 6 años con paraparesia tras un choque vehicular; la radiografía y la tomografía de columna son normales. ¿Cuál es el siguiente estudio?
++ Resonancia magnética de columna
+- Electromiografía urgente
+- Punción lumbar diagnóstica
+- Radiografías dinámicas forzadas
+= La lesión medular sin anomalía radiológica se explica por la elasticidad de la columna infantil. La resonancia muestra la lesión medular o ligamentaria. Se mantiene la inmovilización.
+
+@3 3 HERNDON
+Adolescente de 14 años con quemadura eléctrica de alto voltaje, orina color té y creatina-cinasa de 48,000 U/L. ¿Qué meta de diuresis se busca?
++ 1 a 2 mL/kg/h hasta aclarar la orina
+- 0.3 mL/kg/h para evitar edema
+- 0.5 mL/kg/h en las primeras 24 horas
+- 5 mL/kg/h con furosemida continua
+= La mioglobina daña el túbulo. Se aumentan los líquidos sin depender del porcentaje de superficie quemada, que subestima el daño profundo, y se vigilan potasio, arritmias y síndrome compartimental.
+
+@3 4 HOLCOMB,ATLS
+Niño de 10 años con neumotórax que persiste con fuga aérea masiva pese a dos tubos pleurales; la radiografía muestra el pulmón caído hacia el hilio inferior. ¿Cuál es el siguiente paso?
++ Broncoscopia y reparación de la lesión bronquial
+- Tercer tubo pleural y fisioterapia
+- Pleurodesis química con talco
+- Ventilación con volúmenes altos y presión continua
+= Es una rotura traqueobronquial, por lo general a menos de 2.5 cm de la carina. Se asegura la ventilación del pulmón sano y se repara de forma primaria.
+
+@3 3 AAST18,CAMPBELL
+Niña de 12 años con lesión renal grado IV en tratamiento no operatorio. Al quinto día tiene fiebre, dolor e íleo, y la tomografía muestra un urinoma creciente. ¿Qué procede?
++ Catéter ureteral doble J
+- Nefrectomía de urgencia
+- Exploración y rafia renal
+- Embolización de la arteria renal
+= La mayoría de las extravasaciones cede sola. Si hay síntomas o crecimiento, el drenaje interno resuelve la fuga y evita la pérdida del riñón.
+
+@4 2 ATLS,HOLCOMB
+Niño de 7 años atropellado con disnea grave, hipotensión, ingurgitación yugular y ausencia de ruidos en el hemitórax izquierdo. ¿Cuál es la conducta inmediata?
++ Descompresión torácica inmediata
+- Radiografía de tórax portátil
+- Tomografía de tórax
+- Intubación y sedación profunda
+= El neumotórax a tensión se diagnostica por clínica. Se descomprime con aguja (en niños, segundo espacio intercostal en línea medioclavicular) o toracostomía digital, seguida de tubo pleural.
+
+@4 3 ATLS,HOLCOMB
+Adolescente con herida por arma blanca paraesternal izquierda, hipotensión, ruidos cardiacos apagados y ruidos respiratorios normales. El ultrasonido muestra líquido pericárdico. ¿Cuál es el tratamiento definitivo?
++ Toracotomía o esternotomía con reparación cardiaca
+- Pericardiocentesis repetida y vigilancia en piso
+- Tubo pleural bilateral
+- Diurético y vasopresor
+= El taponamiento penetrante requiere cirugía. La pericardiocentesis es solo una medida temporal si no hay cirujano disponible, porque la sangre suele estar coagulada.
+
+@4 3 ATLS,HOLCOMB
+Niño de 20 kg con trauma torácico; al colocar el tubo pleural drenan 450 mL de sangre y después 80 mL por hora. ¿Qué se indica?
++ Toracotomía
+- Segundo tubo y observación
+- Pinzar el tubo por 2 horas
+- Fibrinolítico intrapleural
+= En niños se considera toracotomía con drenaje inicial de 15–20 mL/kg o más, o sangrado continuo de 2–4 mL/kg/h. Aquí hubo 22 mL/kg y 4 mL/kg/h. Pinzar el tubo oculta el sangrado y provoca tensión.
+
+@4 2 ATLS
+Adolescente con herida torácica soplante de 4 cm y dificultad respiratoria. ¿Cuál es el tratamiento inicial en el sitio?
++ Apósito oclusivo fijo por tres lados
+- Taponamiento hermético con gasas
+- Sutura de la herida en urgencias
+- Ventilación con mascarilla sin cubrirla
+= El apósito deja salir el aire y evita que entre. Después se coloca un tubo pleural lejos de la herida y se cierra en quirófano. Un sello total puede producir neumotórax a tensión.
+
+@4 3 SOI23,SOI19
+Niña de 8 años con laceración esplénica que sigue con presión arterial de 72/38 mmHg después de recibir 40 mL/kg de sangre. ¿Qué procede?
++ Cirugía o angioembolización inmediata
+- Otros 40 mL/kg de cristaloide
+- Continuar en piso con reposo
+- Tomografía de control en 6 horas
+= La inestabilidad que persiste pese a transfundir alrededor de la mitad del volumen sanguíneo define la falla del tratamiento no operatorio. Se elige según la condición y los recursos inmediatos.
+
+@4 3 MTP15,ATLS
+Adolescente de 13 años en choque hemorrágico con protocolo de transfusión masiva. ¿Qué estrategia de hemoderivados es apropiada?
++ Plasma, plaquetas y eritrocitos en proporción cercana a 1:1:1
+- Solo eritrocitos hasta 80 mL/kg
+- Cristaloide a 60 mL/kg antes de usar cualquier hemoderivado
+- Crioprecipitado como primer producto
+= La reanimación hemostática limita la coagulopatía por dilución. En pediatría se propuso el umbral de 40 mL/kg en 24 horas para definir transfusión masiva. Se reponen además calcio y calor.
+
+@4 3 ATLS,PCC
+Niño de 6 años con choque hemorrágico por trauma ocurrido hace 70 minutos. Respecto al ácido tranexámico, ¿qué es correcto?
++ Administrar lo antes posible, dentro de las primeras 3 horas
+- Iniciar después de 6 horas si continúa el sangrado
+- Está contraindicado en menores de 12 años
+- Sustituye a la transfusión de eritrocitos
+= El beneficio se observa antes de 3 horas; después puede aumentar la mortalidad. La dosis pediátrica habitual es 15 mg/kg (máximo 1 g) seguida de infusión.
+
+@4 3 TBI19,ATLS
+Niña de 9 años con Glasgow de 6 que desarrolla midriasis derecha, bradicardia e hipertensión. Ya está intubada. ¿Cuál es la intervención inmediata?
++ Solución salina hipertónica en bolo
+- Dexametasona en dosis alta
+- Hipotermia de 32 °C
+- Nitroprusiato para bajar la presión
+= Son signos de herniación. Se da salina al 3 % (2–5 mL/kg) o manitol, se eleva la cabeza y se hiperventila de forma breve mientras se prepara la cirugía. El esteroide no sirve y bajar la presión reduce la perfusión cerebral.
+
+@4 3 TBI19
+Niño de 5 años con trauma craneoencefálico grave, presión arterial media de 62 mmHg y presión intracraneal de 27 mmHg. ¿Cuál es su presión de perfusión cerebral y cómo se interpreta?
++ 35 mmHg; está por debajo de la meta
+- 89 mmHg; está por arriba de la meta
+- 44 mmHg; es adecuada para la edad
+- 62 mmHg; no requiere cambios
+= Presión de perfusión = media − intracraneal = 62 − 27 = 35 mmHg. La guía pediátrica sugiere un mínimo de 40 mmHg y tratar la presión intracraneal que supera 20 mmHg.
+
+@4 3 ATLS,HOLCOMB
+Adolescente con herida por arma blanca en la zona II del cuello y hematoma expansivo pulsátil. ¿Cuál es la conducta?
++ Asegurar la vía aérea y explorar en quirófano
+- Angiotomografía y esperar el informe
+- Sondear la herida en urgencias
+- Compresión y alta con cita
+= El hematoma expansivo, el sangrado activo, el déficit neurológico, el soplo o el burbujeo son signos duros que obligan a explorar sin estudios. Los pacientes estables sin signos duros se estudian con angiotomografía.
+
+@4 2 ATLS,HOLCOMB
+Adolescente de 15 años con herida por proyectil en abdomen, hipotensión y defensa generalizada. ¿Qué procede?
++ Laparotomía inmediata
+- Tomografía con triple contraste
+- Lavado peritoneal diagnóstico
+- Observación con examen seriado
+= La inestabilidad, la peritonitis o la evisceración por herida penetrante son indicación de laparotomía. La tomografía se reserva para pacientes estables con trayecto dudoso.
+
+@4 4 ATLS,HOLCOMB
+¿En qué situación tiene mayor probabilidad de éxito la toracotomía de reanimación en un adolescente?
++ Herida penetrante de tórax con pérdida del pulso hace 3 minutos
+- Trauma cerrado sin signos de vida en la escena
+- Paro prehospitalario de 30 minutos por herida craneal
+- Trauma cerrado con asistolia y pupilas fijas
+= La supervivencia es mayor en lesiones cardiacas por arma blanca con signos de vida recientes. En el trauma cerrado sin signos de vida es casi nula, por lo que no se recomienda.
+
+@4 3 HERNDON,ATLS
+Niño de 4 años rescatado de un incendio en espacio cerrado, con quemadura facial, voz ronca, hollín en la boca y estridor incipiente. ¿Cuál es la prioridad?
++ Intubación temprana
+- Nebulización y observación
+- Radiografía de tórax urgente
+- Esteroide en dosis altas
+= El edema de la vía aérea progresa en horas y puede impedir la intubación. La ronquera y el estridor son signos de obstrucción próxima. La radiografía inicial suele ser normal.
+
+@4 3 HERNDON,PCC
+Niña de 7 años rescatada de un incendio, comatosa, con saturación de 99 % por oximetría, lactato de 12 mmol/L y carboxihemoglobina de 28 %. ¿Qué tratamiento falta agregar al oxígeno al 100 %?
++ Hidroxocobalamina por posible intoxicación con cianuro
+- Azul de metileno por probable metahemoglobinemia
+- N-acetilcisteína intravenosa
+- Bicarbonato en dosis única
+= El oxímetro no distingue la carboxihemoglobina. Un lactato mayor de 8–10 mmol/L con alteración neurológica en un incendio cerrado sugiere cianuro por combustión de plásticos.
+
+@4 3 HERNDON,ATLS
+Niño de 20 kg con quemadura de 30 % de la superficie corporal hace 2 horas. Con la fórmula de 3 mL/kg por porcentaje, ¿a qué velocidad se inicia el Ringer lactato de reanimación?
++ 150 mL/h
+- 75 mL/h
+- 225 mL/h
+- 300 mL/h
+= 3 × 20 × 30 = 1,800 mL en 24 horas; la mitad (900 mL) en las primeras 8 horas desde la quemadura. Quedan 6 horas: 150 mL/h, más el mantenimiento con dextrosa, y se ajusta por diuresis.
+
+@4 3 ATLS,PCC
+Niño de 5 años con trauma facial grave a quien no se logra intubar ni ventilar. ¿Cuál es el acceso de rescate recomendado a esta edad?
++ Cricotiroidotomía con aguja
+- Cricotiroidotomía quirúrgica amplia
+- Traqueostomía percutánea
+- Intubación nasal a ciegas
+= En menores de 10–12 años la membrana cricotiroidea es pequeña y la técnica quirúrgica causa estenosis subglótica. La aguja oxigena por un tiempo breve (30–45 minutos) mientras se obtiene una vía definitiva.
+
+@4 4 SOI23,SOI19
+Escolar con laceración hepática grado III; la tomografía muestra fuga de contraste, pero su presión, frecuencia cardiaca y hemoglobina son normales. ¿Qué recomienda la guía de la APSA?
++ Vigilancia; la fuga aislada no indica embolización
+- Embolización en la primera hora en todos los casos
+- Laparotomía con empaquetamiento
+- Transfusión profiláctica de 20 mL/kg
+= En niños, la extravasación de contraste sin datos clínicos de sangrado no obliga a intervenir. La embolización se reserva para sangrado que continúa pese a transfusión.
+
+@4 3 ATLS,HOLCOMB
+Adolescente atropellado con pelvis inestable, choque y ultrasonido abdominal negativo. ¿Cuál es la primera medida para limitar el sangrado?
++ Cincha pélvica a nivel de los trocánteres mayores
+- Laparotomía media exploradora con empaquetamiento
+- Tracción esquelética en piso
+- Sonda vesical de tres vías
+= Cerrar el anillo disminuye el volumen pélvico. Si el choque persiste se hace empaquetamiento preperitoneal, fijación externa y embolización. La cincha sobre las crestas iliacas abre más la pelvis.
+
+@4 2 ATLS,CAMPBELL
+Adolescente con fractura de ramas púbicas y sangre en el meato uretral. ¿Qué debe hacerse antes de colocar una sonda vesical?
++ Uretrografía retrógrada
+- Cistoscopia rígida
+- Urografía excretora
+- Tacto rectal y sonda a ciegas
+= La sangre en el meato, el hematoma perineal o la próstata alta sugieren lesión uretral. Una sonda a ciegas puede convertir un desgarro parcial en completo.
+
+@4 3 ATLS,HOLCOMB
+Niño de 8 años con una varilla metálica enclavada en el abdomen, estable. ¿Cómo debe manejarse el objeto?
++ Fijarlo, recortarlo si estorba y retirarlo en quirófano
+- Retirarlo en urgencias con sedación
+- Jalarlo con firmeza y aplicar presión directa
+- Girarlo para valorar la profundidad
+= El objeto puede estar taponando un vaso. Se inmoviliza, se planea la exposición con imagen si está estable y se extrae bajo visión directa con control vascular.
+
+@4 3 ATLS,HOLCOMB
+Niño de 11 años con trauma cerrado y dificultad respiratoria. La radiografía muestra la punta de la sonda gástrica en el hemitórax izquierdo. ¿Cuál es el tratamiento?
++ Laparotomía con reparación del diafragma
+- Tubo pleural y alta en 48 horas
+- Retiro de la sonda y observación
+- Toracocentesis con aguja
+= La posición intratorácica de la sonda es diagnóstica de rotura diafragmática. En fase aguda se aborda por abdomen para revisar lesiones asociadas. No cierra sola y puede estrangularse.
+
+@4 3 HOLCOMB,ATLS
+Niño de 6 años con fractura supracondílea desplazada, mano pálida y sin pulso. Tras reducir y fijar en quirófano, la mano sigue pálida y sin pulso. ¿Qué procede?
++ Exploración de la arteria braquial
+- Férula y reevaluación en 24 horas
+- Heparina y elevación
+- Angiografía ambulatoria
+= La mano pálida sin pulso después de la reducción indica atrapamiento o lesión arterial. Si la mano estuviera rosada y bien perfundida, podría observarse hospitalizado.
+
+@4 3 ATLS,HOLCOMB
+Niño de 12 años con fractura de tibia, dolor que aumenta pese a opioides y empeora con la extensión pasiva de los dedos. La presión compartimental es de 42 mmHg y la diastólica de 62 mmHg. ¿Qué procede?
++ Fasciotomía de los cuatro compartimentos
+- Elevar la pierna y aplicar hielo
+- Ajustar el yeso y dar más analgésico
+- Esperar a que desaparezca el pulso
+= La diferencia entre diastólica y compartimento es de 20 mmHg (menor de 30), lo que confirma síndrome compartimental. La ausencia de pulso es tardía. En niños la agitación y más necesidad de analgésico son pistas tempranas.
+
+@4 3 ATLS,PCC
+Niño atrapado 5 horas por una losa sobre ambas piernas. ¿Qué medida debe iniciarse antes de liberarlo?
++ Solución salina intravenosa abundante
+- Torniquete permanente en ambos muslos
+- Ringer lactato con potasio
+- Furosemida intravenosa
+= Al liberar la compresión entran potasio, fósforo y mioglobina a la circulación, con riesgo de paro y daño renal. Se hidrata antes y se prepara calcio, bicarbonato e insulina con glucosa.
+
+@4 2 ATLS,HOLCOMB
+Adolescente con herida por arma blanca en abdomen con salida de epiplón y un asa intestinal, estable. ¿Cuál es el manejo inicial de la víscera expuesta?
++ Cubrir con compresa estéril húmeda y operar
+- Reintroducir el asa en urgencias y suturar
+- Ligar el epiplón y suturar la piel
+- Dejar al aire hasta la cirugía
+= La evisceración se asocia con lesión intraabdominal en la mayoría de los casos y es indicación de exploración. Reducir el asa a ciegas contamina y puede ocultar una perforación.
+
+@5 3 PECABD
+Según la regla PECARN de trauma abdominal cerrado, ¿qué paciente tiene muy bajo riesgo de lesión que requiera intervención?
++ Glasgow de 15, sin dolor, vómito ni hallazgos
+- Glasgow de 15 con marca de cinturón
+- Glasgow de 12 sin dolor abdominal
+- Glasgow de 15 con hipersensibilidad abdominal
+= La ausencia de las siete variables (trauma de la pared abdominal, Glasgow menor de 14, hipersensibilidad, trauma torácico, dolor, ruidos respiratorios disminuidos y vómito) da un riesgo cercano a 0.1 % y permite evitar la tomografía.
+
+@5 3 SOI23
+En la actualización de la APSA sobre lesiones de hígado y bazo, ¿qué determina el ingreso a terapia intensiva?
++ Signos vitales anormales después de la reanimación inicial
+- Grado de la lesión y volumen de líquido en la tomografía
+- Edad menor de 5 años
+- Presencia de líquido libre en pelvis
+= La guía dejó atrás el manejo por grado. Tampoco recomienda reposo prolongado en cama ni hemoglobinas seriadas sin límite: se basa en la estabilidad, y la transfusión se indica con hemoglobina menor de 7 g/dL o inestabilidad.
+
+@5 2 ATLS,HOLCOMB
+¿Qué valor de la escala de trauma pediátrico (PTS) sugiere traslado a un centro de trauma?
++ 8 o menos
+- De 9 a 10
+- 11
+- 12
+= La escala va de −6 a 12 y valora peso, vía aérea, presión sistólica, estado neurológico, heridas y fracturas. Por debajo de 9 la mortalidad aumenta de forma progresiva.
+
+@5 2 HERNDON
+¿Cuál de estos pacientes debe referirse a una unidad de quemados?
++ Niño de 3 años con quemadura de espesor parcial en ambas manos
+- Niño de 12 años con eritema solar en la espalda
+- Adolescente con quemadura superficial de 1 % en el brazo
+- Niña de 9 años con ampolla única de 1 cm en el muslo
+= Se refieren quemaduras de cara, manos, pies, genitales, periné o articulaciones; de espesor total; de espesor parcial de 10 % o más; eléctricas, químicas o por inhalación, y las de niños sin atención especializada.
+
+@5 2 HERNDON
+Una quemadura es húmeda, rosada, con ampollas, muy dolorosa y palidece a la presión. ¿Qué profundidad tiene?
++ Espesor parcial superficial
+- Espesor total
+- Espesor parcial profundo
+- Epidérmica
+= Las de espesor parcial superficial cierran en 2–3 semanas sin injerto. Las profundas son moteadas, con menos dolor y llenado lento; las de espesor total son secas, blancas o cafés e indoloras.
+
+@5 3 SIPA15
+¿Cómo se calcula el índice de choque ajustado por edad (SIPA) y para qué sirve?
++ Frecuencia cardiaca entre presión sistólica; identifica lesión grave
+- Presión sistólica entre frecuencia respiratoria; predice infección
+- Presión media entre edad; define la dosis de sangre
+- Frecuencia cardiaca entre peso; estima el gasto
+= Los puntos de corte son mayores de 1.22 (4–6 años), 1.0 (7–12 años) y 0.9 (13–16 años). Detecta mejor que la hipotensión la necesidad de transfusión, cirugía y terapia intensiva.
+
+@5 2 ATLS,PECABD
+¿Cuál es la principal limitación del ultrasonido FAST en el trauma abdominal pediátrico?
++ Un estudio negativo no descarta lesión
+- Requiere sedación profunda
+- Expone a radiación ionizante
+- No puede repetirse antes de 24 horas
+= Hasta un tercio de las lesiones de órgano sólido no tiene líquido libre y la sensibilidad es moderada. Es más útil en el paciente inestable, donde un resultado positivo acelera la cirugía.
+
+@5 2 ATLS,HOLCOMB
+¿Por qué un niño puede tener contusión pulmonar grave sin fracturas costales?
++ Porque su caja torácica es elástica y transmite la energía
+- Porque sus costillas se regeneran en horas
+- Porque el parénquima es más rígido que en el adulto
+- Porque el mediastino está fijo
+= La ausencia de fracturas no descarta lesión interna. En cambio, una fractura costal en un niño pequeño implica alta energía o maltrato. El mediastino móvil favorece el neumotórax a tensión.
+
+@5 2 ABUSE15,HERNDON
+Niño de 18 meses con quemadura por agua caliente en ambos pies con borde nítido «en calcetín», sin salpicaduras. ¿Qué sugiere este patrón?
++ Inmersión forzada
+- Derrame accidental de una taza
+- Quemadura solar
+- Contacto con fricción
+= Los límites simétricos y uniformes, sin salpicadura y con respeto de pliegues, orientan a maltrato. Obliga a hospitalizar, documentar, estudiar otras lesiones y notificar.
+
+@5 3 SOI19,SOI23
+Niño de 10 años egresado por laceración esplénica grado III. ¿Cuánto tiempo debe restringir deportes de contacto según la recomendación habitual?
++ 5 semanas
+- 1 semana
+- 12 semanas
+- 6 meses
+= La regla práctica es el grado de la lesión más 2 semanas: 3 + 2 = 5 semanas. No se requiere imagen de control si está asintomático.
+
+@5 2 REDBOOK24,ATLS
+Niño de 6 años con herida sucia por clavo oxidado y esquema de vacunación desconocido. ¿Qué profilaxis antitetánica corresponde?
++ Vacuna e inmunoglobulina antitetánicas
+- Solo vacuna antitetánica
+- Solo penicilina benzatínica
+- Ninguna si la herida se lava bien
+= En heridas contaminadas con menos de tres dosis o esquema desconocido se aplican ambas, en sitios distintos. Con tres o más dosis y refuerzo en los últimos 5 años no se requiere ninguna.
+
+@6 4 HOLCOMB,SOI19
+Niña de 10 años, 3 semanas después de una lesión hepática grado IV, con cólico en hipocondrio derecho, ictericia y melena. ¿Cuál es el diagnóstico y el tratamiento?
++ Hemobilia por seudoaneurisma; embolización selectiva
+- Úlcera por estrés; inhibidor de bomba
+- Coledocolitiasis; colecistectomía
+- Hepatitis postransfusional; observación y antiviral
+= Es la tríada de Quincke. La angiografía confirma y trata el seudoaneurisma de la arteria hepática. La endoscopia sirve para ver la salida de sangre por la ampolla y descartar otras causas.
+
+@6 4 CAMPBELL,AAST18
+Adolescente con trauma de alta energía; la tomografía a las 9 horas muestra ausencia de realce del riñón izquierdo por trombosis de la arteria renal. El riñón derecho es normal. ¿Cuál es la conducta?
++ Conservadora, con vigilancia de la presión arterial
+- Revascularización quirúrgica inmediata
+- Trombólisis sistémica
+- Nefrectomía laparoscópica en las primeras 24 horas
+= Después de 4–6 horas de isquemia caliente la función rara vez se recupera. La revascularización tardía se reserva para riñón único o lesión bilateral. La nefrectomía se considera si hay hipertensión renovascular.
+
+@6 4 AAST18
+Según la actualización de 2018 de la AAST, una lesión esplénica con seudoaneurisma contenido dentro de la cápsula se clasifica como:
++ Grado IV
+- Grado II
+- Grado III
+- Grado V
+= Cualquier lesión vascular o sangrado activo confinado por la cápsula es grado IV. El sangrado que se extiende al peritoneo, o el bazo fragmentado, es grado V.
+
+@6 4 TBI19
+Según la guía pediátrica de trauma craneoencefálico grave, ¿qué medida NO se recomienda de forma rutinaria?
++ Hipotermia profiláctica para mejorar el desenlace
+- Salina hipertónica ante hipertensión intracraneal
+- Nutrición enteral en las primeras 72 horas
+- Profilaxis anticonvulsiva para crisis tempranas
+= Los ensayos en niños no mostraron beneficio de la hipotermia sobre el desenlace neurológico. También se evita la hiperventilación profiláctica con PaCO₂ menor de 30 mmHg en las primeras 48 horas y el uso de esteroides.
+
+@6 4 HERNDON
+Niño de 8 años con quemadura de 45 % y frecuencia cardiaca persistente de 160 por minuto, con pérdida de masa muscular. ¿Qué fármaco atenúa la respuesta hipermetabólica?
++ Propranolol
+- Prednisona
+- Furosemida
+- Levotiroxina
+= Titulado para reducir 15–20 % la frecuencia cardiaca, disminuye el consumo de energía y el catabolismo. Se combina con escisión temprana, ambiente térmico, nutrición enteral y, en algunos centros, oxandrolona.
+
+@6 4 ATLS,HOLCOMB
+Adolescente con fractura de base de cráneo y de C2 tras un choque; tiene hemiparesia que no explica la tomografía craneal. ¿Qué lesión debe buscarse?
++ Disección de la arteria carótida o vertebral
+- Trombosis del seno cavernoso
+- Hematoma epidural de la columna lumbar
+- Neuropatía del plexo braquial
+= El déficit no explicado por la imagen es criterio para angiotomografía de cuello. El tratamiento antitrombótico reduce el infarto si no hay contraindicación por sangrado.
+
+@6 4 CSPINE24
+Según la regla PECARN de columna cervical en trauma cerrado infantil, ¿qué hallazgo justifica tomografía como primer estudio?
++ Glasgow de 3 a 8
+- Dolor de cuello referido por el niño
+- Hipersensibilidad en la línea media
+- Glasgow de 14
+= El coma, la alteración de vía aérea, respiración o circulación y el déficit neurológico focal indican tomografía. Los otros hallazgos orientan a radiografía, y la ausencia de todos permite omitir la imagen.
+
+@6 4 PANCTR17
+En las lesiones pancreáticas de alto grado tratadas sin cirugía en niños, ¿cuál es la complicación más frecuente?
++ Seudoquiste o colección pancreática
+- Diabetes permanente
+- Trombosis de la vena porta y várices
+- Fístula aortoentérica
+= El estudio multicéntrico propuso un protocolo no operatorio con alimentación temprana según síntomas. El seudoquiste puede resolverse solo o requerir drenaje endoscópico o percutáneo.
+
+@6 4 SOI23,SOI19
+Niño asintomático un mes después de una laceración hepática grado IV tratada sin cirugía. ¿Qué recomienda la evidencia sobre la imagen de control?
++ No solicitarla de forma rutinaria
+- Tomografía a las 2, 6 y 12 semanas
+- Angiografía antes de volver a la escuela
+- Resonancia mensual por un año
+= La imagen de control en asintomáticos no cambia la conducta. Se reserva para dolor, ictericia, sangrado o fiebre, que pueden indicar seudoaneurisma, biloma o absceso.
+
+@6 3 HERNDON
+En una quemadura profunda de 35 % en un niño estable, ¿qué momento de escisión e injerto se asocia con menor pérdida sanguínea e infección?
++ En los primeros 1–3 días
+- Al separarse la escara, a las 3 semanas
+- Después de 6 semanas, con cicatriz madura
+- Solo cuando hay sepsis de la herida
+= La escisión temprana reduce la carga inflamatoria, la infección, la estancia y la mortalidad en quemaduras sin inhalación grave. Se hace por etapas, con control de temperatura y transfusión.
+
+@6 4 HOLCOMB,ATLS
+Niño de 6 años con trauma cerrado, Glasgow de 7 por lesión craneal. La tomografía muestra líquido libre moderado sin lesión de órgano sólido. ¿Cuál es la interpretación más segura?
++ Sospecha de lesión intestinal o mesentérica; explorar
+- Hallazgo fisiológico; alta del servicio de cirugía
+- Ascitis por reanimación; diurético
+- Orina retenida; sonda vesical
+= El líquido moderado o en más de un sitio sin lesión sólida se asocia con lesión de víscera hueca. Como el estado neurológico impide una exploración confiable, se justifica laparoscopia o laparotomía.

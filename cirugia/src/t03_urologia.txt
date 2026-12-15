@@ -1,0 +1,672 @@
+@1 1 CRIPTO14,EAU
+¿A qué edad se recomienda realizar la orquidopexia en un testículo no descendido?
++ Entre los 6 y 12 meses, a más tardar a los 18 meses
+- Entre los 2 y 4 años, antes de entrar al preescolar
+- Al inicio de la pubertad, si no desciende solo
+- En el primer mes de vida, en cuanto se detecta
+= El descenso espontáneo es raro después de los 6 meses de edad corregida. La cirugía temprana protege las células germinales y la fertilidad y facilita la exploración testicular.
+
+@1 2 CRIPTO14,EAU
+Niño de 5 años cuyo testículo se lleva con facilidad al escroto y permanece ahí unos segundos sin tensión. ¿Cuál es la conducta?
++ Vigilancia anual, porque es un testículo retráctil
+- Orquidopexia programada en las siguientes semanas
+- Gonadotropina coriónica por 3 meses
+- Ultrasonido y laparoscopia diagnóstica
+= El testículo retráctil es una variante normal por reflejo cremastérico activo. Se revisa cada año porque una parte puede ascender y requerir cirugía.
+
+@1 1 EAU,HOLCOMB
+Lactante de 3 meses con hidrocele que transilumina, sin hernia palpable. ¿Cuál es la conducta inicial?
++ Observar, porque la mayoría se resuelve en 12–24 meses
+- Punción con aguja y aplicación de esclerosante
+- Cirugía por vía escrotal en el primer mes
+- Tomografía de pelvis para descartar tumor
+= El proceso vaginal suele cerrarse en los primeros dos años. Se opera si persiste, si varía de tamaño por comunicación clara o si hay hernia; el abordaje es inguinal. La punción puede lesionar intestino.
+
+@1 1 EAU,NELSON
+Niño de 3 años con prepucio no retráctil, sin infecciones ni dificultad para orinar. ¿Cuál es la conducta?
++ Higiene y observación; es fimosis fisiológica
+- Circuncisión para prevenir cáncer de pene
+- Retracción forzada diaria por los padres
+- Antibiótico profiláctico por 6 meses
+= El prepucio se separa de forma gradual. Si hay síntomas, el esteroide tópico por 4–8 semanas resuelve la mayoría. La retracción forzada produce cicatriz y fimosis verdadera.
+
+@1 2 EAU,HOLCOMB
+RN con meato en la cara ventral del surco balanoprepucial y prepucio en capuchón dorsal. ¿Qué debe evitarse en el periodo neonatal?
++ Circuncisión
+- Ultrasonido renal
+- Vacunación contra hepatitis B
+- Registro civil del sexo masculino
+= El prepucio puede necesitarse para la reparación de la hipospadias, que se programa entre los 6 y 18 meses. Las formas distales con testículos descendidos no requieren estudio genético.
+
+@1 2 EAU,AUAVUR
+En una cistouretrografía, el medio de contraste llega a la pelvis renal con dilatación leve del uréter y de los cálices, y fórnices casi normales. ¿Qué grado de reflujo es?
++ Grado III
+- Grado I
+- Grado II
+- Grado V
+= En el grado I el reflujo llega solo al uréter; en el II alcanza la pelvis sin dilatar; en el III hay dilatación leve o moderada; en el IV se borran los fórnices, y en el V hay tortuosidad grave con pérdida de impresiones papilares.
+
+@1 1 EAU,UTD14
+¿Cuál es la causa obstructiva más frecuente de hidronefrosis detectada antes del nacimiento?
++ Obstrucción de la unión ureteropiélica
+- Valvas de uretra posterior
+- Ureterocele ectópico
+- Uréter retrocavo o circuncavo derecho
+= La hidronefrosis transitoria es la más común en general; entre las obstructivas, la unión ureteropiélica ocupa el primer lugar. La mayoría se vigila y solo una parte requiere pieloplastia.
+
+@1 2 EAU,HOLCOMB
+RN varón con chorro urinario débil y vejiga palpable. Se muestra la cistouretrografía miccional. ¿Cuál es el diagnóstico?
+!cir valvas
++ Valvas de uretra posterior
+- Estenosis del meato uretral
+- Vejiga neurogénica por mielomeningocele
+- Ureterocele intravesical
+= La uretra posterior dilatada y elongada con cambio brusco de calibre, la vejiga trabeculada y el reflujo son típicos. Es la causa más frecuente de uropatía obstructiva grave en el varón recién nacido.
+
+@1 1 EAU,TWIST13
+En la torsión testicular, ¿dentro de qué lapso se logra la mayor probabilidad de salvar el testículo?
++ Las primeras 6 horas
+- Las primeras 24 horas
+- Los primeros 2 días
+- La primera semana
+= La viabilidad es cercana a 90–100 % si se destuerce antes de 6 horas y baja a menos de 10 % después de 24 horas. Por eso la sospecha alta se explora sin esperar imagen.
+
+@1 2 EAU,HOLCOMB
+Lactante con riñón derecho formado por quistes múltiples que no se comunican, sin captación en el gammagrama, y riñón izquierdo normal. ¿Cuál es la conducta?
++ Vigilancia con ultrasonido
+- Nefrectomía antes del año
+- Pieloplastia derecha
+- Punción de los quistes
+= El riñón displásico multiquístico tiende a involucionar y el riesgo de hipertensión o tumor es muy bajo. Importa valorar el riñón contralateral, que puede tener reflujo u obstrucción.
+
+@1 2 UTI16
+Lactante de 8 meses con fiebre sin foco. ¿Qué muestra de orina confirma infección urinaria?
++ Cateterismo con piuria y 50,000 UFC/mL o más
+- Bolsa colectora con 10,000 UFC/mL
+- Bolsa colectora con nitritos negativos
+- Tira reactiva de una muestra del pañal
+= La guía de la Academia Americana de Pediatría exige piuria o bacteriuria y al menos 50,000 UFC/mL de un uropatógeno por cateterismo o punción suprapúbica. El cultivo de bolsa solo es útil si es negativo.
+
+@1 2 EAU,HOLCOMB
+Niña de 5 años que orina con normalidad, pero siempre está húmeda, de día y de noche. ¿Qué anomalía debe buscarse?
++ Uréter ectópico
+- Reflujo vesicoureteral grado I
+- Riñón en herradura
+- Enuresis monosintomática
+= El goteo continuo entre micciones normales sugiere un uréter que drena por debajo del esfínter, casi siempre del polo superior de un sistema doble. En varones no causa incontinencia porque drena por arriba del esfínter externo.
+
+@2 2 CRIPTO14,EAU
+Lactante de 10 meses con testículo izquierdo no palpable, ni bajo anestesia. ¿Cuál es el siguiente paso?
++ Laparoscopia diagnóstica y terapéutica
+- Resonancia magnética de abdomen
+- Ultrasonido inguinal y escrotal
+- Gonadotropina coriónica por 6 semanas
+= La laparoscopia localiza el testículo o demuestra vasos en fondo ciego. La imagen no descarta un testículo intraabdominal y retrasa el tratamiento, por lo que no se recomienda.
+
+@2 3 CRIPTO14,ZIEGLER
+En un testículo intraabdominal alto se planea la técnica de Fowler-Stephens en dos tiempos. Después de ligar los vasos espermáticos, ¿de qué depende la irrigación?
++ De las arterias deferencial y cremastérica
+- De la arteria epigástrica superficial
+- De la arteria pudenda externa
+- De colaterales de la vena gonadal
+= El primer tiempo liga los vasos testiculares y, unos 6 meses después, se desciende el testículo sobre el pedículo deferencial. Por eso no debe esqueletizarse el conducto ni seccionarse antes el gubernáculo.
+
+@2 2 EAU,HOLCOMB
+Adolescente de 14 años con varicocele izquierdo grado III. ¿Qué hallazgo apoya la cirugía?
++ Testículo izquierdo 25 % menor que el derecho
+- Varicocele visible sin síntomas ni asimetría
+- Preocupación estética del paciente
+- Reflujo venoso mayor de 1 segundo en Doppler
+= Se opera con hipotrofia persistente (diferencia mayor de 2 mL o 20 %), síntomas, varicocele bilateral palpable, alteración del semen o patología testicular contralateral. La mayoría solo requiere vigilancia.
+
+@2 2 TIP94,EAU
+¿Cuál es la técnica más utilizada para la hipospadias distal sin curvatura significativa?
++ Placa uretral tubularizada e incidida
+- Colgajo de mucosa vesical en dos tiempos
+- Injerto de mucosa oral en dos tiempos
+- Avance del meato con injerto de piel inguinal
+= La técnica descrita por Snodgrass incide la línea media de la placa para tubularizarla sin tensión y deja un meato de aspecto normal. Las técnicas por etapas se reservan para formas proximales con curvatura.
+
+@2 3 EAU,UTD14
+Lactante de 8 meses con hidronefrosis por obstrucción ureteropiélica en vigilancia. ¿Qué cambio indica pieloplastia?
++ Función diferencial que baja de 48 a 35 %
+- Diámetro de la pelvis estable de 14 mm
+- Función diferencial estable de 47 %
+- Ectasia de cálices centrales sin cambios
+= Son indicaciones la función diferencial menor de 40 %, su descenso mayor de 10 puntos, el aumento del diámetro anteroposterior, los síntomas y el drenaje deficiente con furosemida.
+
+@2 2 ANDERSON,HOLCOMB
+¿Cuál es el principio de la pieloplastia de Anderson-Hynes?
++ Resecar el segmento estenótico y anastomosar el uréter espatulado a la pelvis
+- Incidir el segmento estenótico y dejar un catéter para que cicatrice
+- Interponer un segmento de íleon entre la pelvis y la vejiga
+- Derivar la pelvis renal hacia el uréter contralateral
+= La pieloplastia desmembrada elimina el segmento adinámico, permite reducir la pelvis y trasponer el uréter por delante de un vaso cruzado. Su éxito supera 95 % por vía abierta o laparoscópica.
+
+@2 3 RIVUR,EAU
+¿Qué demostró el ensayo RIVUR sobre la profilaxis con trimetoprima-sulfametoxazol en niños con reflujo vesicoureteral?
++ Redujo a la mitad las infecciones sin cambiar las cicatrices
+- Redujo las cicatrices renales sin cambiar las infecciones
+- No modificó las infecciones ni las cicatrices renales
+- Aumentó la resolución espontánea del reflujo
+= Las recurrencias disminuyeron alrededor de 50 %, con la misma proporción de cicatrices nuevas a dos años y más resistencia bacteriana. El beneficio es mayor en reflujo de grado alto o con disfunción vesical.
+
+@2 3 EAU,HOLCOMB
+Según la ley de Weigert-Meyer, en un sistema colector doble completo, ¿qué comportamiento tiene el uréter del polo superior?
++ Desemboca más abajo y medial, y tiende a obstruirse
+- Desemboca más arriba y lateral, y tiende al reflujo
+- Desemboca en el mismo sitio que el inferior
+- Cruza la línea media y drena en el lado opuesto
+= El uréter del polo superior es ectópico y se asocia con ureterocele. El del polo inferior es lateral y alto, con túnel submucoso corto, por lo que refluye.
+
+@2 2 EAU,HOLCOMB
+RN con valvas de uretra posterior, creatinina de 2.8 mg/dL y potasio de 6.1 mEq/L. ¿Cuál es el primer paso?
++ Drenaje vesical con sonda y corrección metabólica
+- Resección endoscópica inmediata
+- Reimplante ureteral bilateral
+- Nefrostomías percutáneas bilaterales de inicio
+= Primero se drena la vejiga, se corrigen líquidos, electrólitos e infección y se vigila la diuresis posobstructiva. La ablación de las valvas se hace con el paciente estable; la vesicostomía es alternativa en prematuros.
+
+@2 2 EAU,HOLCOMB
+RN con extrofia vesical. ¿Cómo debe protegerse la placa vesical desde el nacimiento?
++ Con película plástica y ligadura del cordón con seda
+- Con gasa vaselinada y pinza plástica en el cordón
+- Con povidona yodada y apósito compresivo
+- Con gasa seca cambiada cada 8 horas
+= La película no adherente mantiene húmeda la mucosa y evita metaplasia. La pinza del cordón erosiona la placa, por lo que se sustituye por ligadura.
+
+@2 2 EAU,HOLCOMB
+Niño de 9 años con dolor escrotal de 2 días, reflejo cremastérico presente y un nódulo azulado en el polo superior del testículo. ¿Cuál es el tratamiento?
++ Analgésico y reposo
+- Exploración quirúrgica urgente
+- Antibiótico intravenoso
+- Orquiectomía por vía inguinal
+= El punto azul corresponde a torsión de un apéndice testicular, entidad autolimitada. Si no puede descartarse torsión del cordón, se explora.
+
+@2 3 UTD14
+Lactante de 2 meses con diámetro anteroposterior de la pelvis renal de 17 mm, dilatación de cálices periféricos, parénquima y vejiga normales. ¿Qué categoría de la clasificación de dilatación de la vía urinaria le corresponde?
++ P2, riesgo intermedio
+- P1, riesgo bajo
+- P3, riesgo alto
+- A1, riesgo prenatal bajo
+= P1 corresponde a 10–15 mm con cálices centrales; P2, a 15 mm o más, cálices periféricos o uréter dilatado; P3 exige alteración del parénquima o de la vejiga.
+
+@2 2 EAU,ICCS16
+RN con mielomeningocele operado que presenta vejiga de alta presión con disinergia del esfínter. ¿Cuál es la base del tratamiento?
++ Cateterismo limpio intermitente y anticolinérgico
+- Maniobra de Credé cada 3 horas
+- Sonda vesical permanente
+- Derivación urinaria temprana con conducto ileal
+= El vaciamiento a baja presión protege al riñón. Iniciarlo en el primer año reduce el deterioro renal y la necesidad de ampliación. La maniobra de Credé contra un esfínter cerrado aumenta la presión y el reflujo.
+
+@3 4 EAU,HOLCOMB
+Lactante de 5 meses con antecedente de valvas, reflujo izquierdo grado V y riñón izquierdo sin función; la creatinina es normal y el riñón derecho no tiene dilatación. ¿Cómo se interpreta?
++ Mecanismo de protección que descargó la presión y preservó el otro riñón
+- Fracaso de la ablación que exige nefroureterectomía inmediata
+- Síndrome nefrótico congénito unilateral
+- Doble sistema colector con ureterocele obstructivo
+= Es el síndrome de valvas, reflujo unilateral y displasia. El sistema dilatado actúa como válvula de escape; ese uréter puede servir después para ampliar la vejiga, por lo que no conviene resecarlo de rutina.
+
+@3 3 DSD06,CAH18
+RN con hipospadias penoescrotal y ambos testículos no palpables. ¿Qué estudio es prioritario?
++ Cariotipo con 17-hidroxiprogesterona y electrólitos
+- Laparoscopia diagnóstica al cumplir 12 meses
+- Prueba de estímulo con testosterona
+- Cistoscopia con biopsia de vejiga
+= Debe descartarse hiperplasia suprarrenal congénita en una niña 46,XX virilizada, que puede sufrir crisis perdedora de sal en las primeras semanas. Es una urgencia diagnóstica antes de asignar sexo.
+
+@3 3 CAH18
+RN 46,XX con virilización, 12 días de vida, vómito, hipotensión, sodio de 118 mEq/L, potasio de 7.4 mEq/L y glucosa de 38 mg/dL. ¿Cuál es el tratamiento inmediato?
++ Solución salina con dextrosa e hidrocortisona intravenosa
+- Fludrocortisona oral como único tratamiento inicial
+- Gluconato de calcio y restricción de líquidos
+- Cirugía genital feminizante urgente
+= Es una crisis suprarrenal por deficiencia de 21-hidroxilasa. Se repone volumen y glucosa y se administra hidrocortisona 50–100 mg/m². El mineralocorticoide se agrega al iniciar la vía oral.
+
+@3 3 EAU,HOLCOMB
+Escolar de 10 años con dolor intermitente en el flanco izquierdo y vómito. El ultrasonido solo muestra hidronefrosis durante las crisis y el Doppler detecta un vaso que cruza el polo inferior. ¿Cuál es la cirugía de elección?
++ Pieloplastia desmembrada con trasposición anterior al vaso
+- Ligadura y sección del vaso polar con pexia del riñón
+- Endopielotomía con láser
+- Nefropexia simple
+= El vaso polar suele ser una arteria terminal, por lo que ligarla infarta parénquima. La pieloplastia trata además la estenosis intrínseca; la endopielotomía con vaso cruzado tiene riesgo de hemorragia.
+
+@3 4 ICCS16,EAU
+Niña de 8 años con mielomeningocele, vejiga de 90 mL de capacidad, presión de fuga de 55 cmH₂O e hidronefrosis progresiva pese a cateterismo, anticolinérgico y toxina botulínica. ¿Qué cirugía se indica?
++ Ampliación vesical con conducto cateterizable
+- Reimplante ureteral aislado
+- Vesicostomía cutánea permanente
+- Cabestrillo del cuello vesical aislado
+= Una presión de fuga mayor de 40 cmH₂O daña la vía urinaria superior. La ampliación crea un reservorio de baja presión y el conducto de Mitrofanoff facilita el vaciamiento. Aumentar solo la resistencia de salida agravaría el daño.
+
+@3 4 EAU,CAMPBELL
+Adolescente con ampliación vesical con íleon que tiene bicarbonato de 16 mEq/L y cloro de 114 mEq/L. ¿Cuál es el mecanismo?
++ Absorción intestinal de amonio y cloro urinarios
+- Pérdida de ácido por la mucosa ileal
+- Acidosis láctica por isquemia del injerto
+- Diarrea por sobrecrecimiento bacteriano
+= El segmento intestinal en contacto con orina reabsorbe amonio y cloro y secreta bicarbonato. La acidosis crónica desmineraliza el hueso y frena el crecimiento; se corrige con bicarbonato y buen vaciamiento.
+
+@3 3 HOLCOMB,EAU
+RN varón con pared abdominal laxa y arrugada, testículos intraabdominales, uréteres tortuosos y vejiga grande. ¿Cuál es la principal causa de muerte neonatal en este síndrome?
++ Hipoplasia pulmonar por oligohidramnios
+- Evisceración por ausencia de músculo
+- Vólvulo de intestino medio
+- Torsión testicular bilateral
+= En el síndrome de abdomen en ciruela pasa, el pronóstico depende del pulmón y de la displasia renal. El manejo urológico es conservador, con prevención de infecciones y orquidopexia temprana.
+
+@3 4 EAU,CAMPBELL
+Lactante de 12 meses con hipospadias escrotal y curvatura ventral de 60 grados después de desenfundar el pene. ¿Cuál es la estrategia con mejor fundamento?
++ Corrección en dos tiempos, con sección de la placa uretral
+- Placa incidida en un tiempo sin corregir la curvatura
+- Avance de meato y glanuloplastia
+- Plicatura dorsal de 60 grados y alta
+= Una curvatura mayor de 30–45 grados por placa corta exige seccionarla y sustituirla. El primer tiempo endereza y coloca colgajo o injerto; el segundo, 6 meses después, tubulariza. La plicatura excesiva acorta el pene.
+
+@3 4 EAU,HOLCOMB
+Lactante de 4 meses con megauréter primario obstructivo de 16 mm, dos pielonefritis y función diferencial que baja a 30 %. ¿Cuál es la opción más prudente a esta edad?
++ Derivación temporal o catéter doble J y reimplante después del año
+- Reimplante inmediato con remodelado extenso del uréter
+- Observación sin cambios hasta los 5 años
+- Nefroureterectomía izquierda
+= La vejiga pequeña eleva el riesgo de disfunción y falla del reimplante antes del año. Se drena el sistema con catéter, dilatación o reimplante refluyente temporal; la mayoría de los megauréteres estables se resuelve sola.
+
+@3 3 EAU,PIZZO
+Niño de 3 años con masa testicular indolora, quística con calcificaciones y alfafetoproteína normal para la edad. ¿Cuál es el abordaje recomendado?
++ Enucleación por vía inguinal con estudio transoperatorio
+- Biopsia transescrotal con aguja
+- Orquiectomía radical con linfadenectomía retroperitoneal
+- Quimioterapia con platino y vigilancia
+= En prepúberes el teratoma es benigno y permite cirugía conservadora si la alfafetoproteína es normal y el estudio transoperatorio lo confirma. La vía escrotal está contraindicada.
+
+@3 3 EAU,HOLCOMB
+Niño de 7 años con riñón en herradura y dolor en flanco. El renograma muestra obstrucción izquierda con función de 34 %. ¿Cuál es el tratamiento?
++ Pieloplastia izquierda
+- Sección rutinaria del istmo
+- Nefrectomía izquierda
+- Vigilancia con ultrasonido anual
+= La obstrucción ureteropiélica es la complicación más frecuente del riñón en herradura, por inserción alta del uréter y cruce sobre el istmo. Dividir el istmo no es necesario.
+
+@3 3 EAU,HOLCOMB
+Niña de 4 años con hipertensión arterial de difícil control. El gammagrama muestra riñón derecho pequeño con función de 6 % por nefropatía de reflujo e izquierdo normal. ¿Qué tratamiento ofrece mayor beneficio?
++ Nefrectomía derecha laparoscópica
+- Reimplante ureteral derecho
+- Angioplastia de la arteria renal derecha
+- Inyección endoscópica del meato derecho
+= Un riñón con función menor de 10 % que produce hipertensión dependiente de renina o infecciones puede resecarse. Corregir el reflujo no recupera parénquima cicatrizado.
+
+@3 4 EAU,AUAVUR
+Niña de 6 años con reflujo grado III, estreñimiento, urgencia y tres infecciones febriles pese a profilaxis. ¿Qué debe hacerse antes de decidir la cirugía antirreflujo?
++ Tratar la disfunción vesical e intestinal
+- Repetir la cistouretrografía cada mes
+- Reimplante bilateral inmediato
+- Suspender la profilaxis y observar
+= La disfunción vesical e intestinal duplica el riesgo de infección y disminuye el éxito de la inyección y del reimplante. El tratamiento del estreñimiento y la uroterapia pueden resolver el reflujo.
+
+@4 3 TWIST13,EAU
+Adolescente de 13 años con dolor testicular súbito de 4 horas, náuseas, testículo horizontal y reflejo cremastérico ausente. No hay Doppler disponible. ¿Cuál es la conducta?
++ Exploración urgente y fijación bilateral si hay torsión
+- Esperar 6 horas para realizar el ultrasonido
+- Antibiótico y analgésico por epididimitis
+- Resonancia magnética al día siguiente
+= Con sospecha clínica alta, la imagen no debe retrasar la cirugía. La deformidad en badajo de campana suele ser bilateral, por lo que se fija también el testículo contralateral.
+
+@4 4 EAU,HOLCOMB
+RN con exploración testicular normal al nacer que a las 20 horas presenta escroto izquierdo indurado y violáceo. ¿Cuál es la conducta?
++ Exploración inmediata con fijación contralateral
+- Observación, porque nunca es rescatable
+- Antibiótico por orquitis neonatal
+- Orquiectomía electiva a los 6 meses
+= La torsión neonatal es extravaginal. Si el testículo era normal al nacer, el evento es posnatal y puede rescatarse. Además se previene la torsión asincrónica del otro testículo, que dejaría anorquia.
+
+@4 2 EAU,NELSON
+Niño de 6 años con prepucio retraído desde hace 8 horas, que forma un anillo doloroso con edema del glande. ¿Cuál es la primera maniobra?
++ Compresión del edema y reducción manual con analgesia
+- Esteroide tópico durante 4 semanas y cita abierta
+- Circuncisión formal inmediata
+- Sonda vesical y observación
+= La parafimosis es una urgencia por isquemia del glande. Si la reducción manual falla, se hace incisión dorsal del anillo; la circuncisión se difiere.
+
+@4 3 EAU,SSC20
+Niña de 3 años con fiebre de 40 °C, hipotensión, hidronefrosis izquierda con detritus y obstrucción ureteropiélica conocida. ¿Qué medida controla el foco con mayor rapidez?
++ Nefrostomía percutánea
+- Pieloplastia inmediata
+- Nefrectomía de urgencia
+- Cistostomía suprapúbica
+= La pionefrosis exige drenaje urgente junto con antibióticos y reanimación. La reparación definitiva se programa al resolver la infección y reevaluar la función.
+
+@4 4 EAU,CAMPBELL
+Adolescente de 14 años con anemia de células falciformes y erección dolorosa de 6 horas. La gasometría de cuerpos cavernosos muestra pH de 7.1 y PaO₂ de 20 mmHg. ¿Cuál es el tratamiento?
++ Aspiración de cuerpos cavernosos e instilación de fenilefrina
+- Hidratación y exanguinotransfusión como únicas medidas
+- Embolización de la arteria pudenda
+- Hielo local y reevaluación en 24 horas
+= Es un priapismo isquémico. Después de 4 horas hay riesgo de fibrosis, por lo que no se espera el efecto de la hidratación o la transfusión. La embolización es para el priapismo de alto flujo.
+
+@4 3 EAU,PCC
+RN de 9 días con valvas de uretra posterior, sepsis y potasio de 8.1 mEq/L con QRS ancho. ¿Qué se administra primero?
++ Gluconato de calcio intravenoso
+- Resina de intercambio por vía rectal
+- Furosemida intravenosa
+- Bicarbonato en infusión de 6 horas
+= El calcio estabiliza la membrana miocárdica en minutos. Después se desplaza el potasio con insulina y glucosa, salbutamol y bicarbonato, y se drena la vejiga para tratar la causa.
+
+@4 4 EAU,CAMPBELL
+Paciente de 12 años con ampliación vesical que deja de cateterizarse un día y llega con dolor abdominal difuso, distensión, fiebre e hipotensión. La cistografía es negativa. ¿Cuál es la conducta?
++ Laparotomía por sospecha de perforación vesical
+- Alta con antibiótico por infección urinaria
+- Colocar sonda y observar 48 horas en piso
+- Repetir la cistografía en una semana
+= La perforación espontánea de la vejiga ampliada puede ser mortal y la cistografía falla en una parte de los casos. La sepsis con peritonitis obliga a explorar, además de drenar la vejiga.
+
+@4 3 HOLCOMB,NELSON
+RN de 8 días con sangrado persistente 10 horas después de una circuncisión, pese a compresión. El tiempo de tromboplastina está muy prolongado y el de protrombina es normal. ¿Cuál es la causa más probable?
++ Hemofilia A
+- Deficiencia de vitamina K
+- Trombocitopenia aloinmune
+- Lesión de la arteria dorsal
+= La prolongación aislada del tiempo de tromboplastina en un varón sugiere deficiencia de factor VIII o IX. La falta de vitamina K prolonga ambos tiempos. Se repone el factor antes de resuturar.
+
+@4 3 TWIST13
+Niño de 12 años con dolor escrotal de 5 horas, edema, testículo duro y alto, náusea y reflejo cremastérico ausente. ¿Cómo orienta la escala TWIST?
++ Riesgo alto: cirugía sin ultrasonido previo
+- Riesgo intermedio: ultrasonido en 12 horas
+- Riesgo bajo: alta con analgésico
+- No es aplicable antes de los 16 años
+= Edema (2), testículo duro (2), reflejo ausente (1), náusea (1) y testículo alto (1) suman 7. Con 5 puntos o más el valor predictivo es muy alto y se explora de inmediato.
+
+@5 3 AUAVUR,EAU
+Niña de 5 años con reflujo bilateral grado IV. ¿Qué situación indica corrección quirúrgica?
++ Pielonefritis recurrente pese a profilaxis con nuevas cicatrices
+- Persistencia del reflujo después de un año sin infecciones
+- Bacteriuria asintomática aislada
+- Un episodio de cistitis afebril
+= La cirugía se propone con infecciones febriles intercurrentes, cicatrices nuevas, falta de apego o reflujo alto persistente. La bacteriuria asintomática no se trata.
+
+@5 3 EAU,AUAVUR
+¿Qué factor predice mejor el éxito de la inyección endoscópica para el reflujo vesicoureteral?
++ El grado del reflujo
+- El lado afectado
+- La edad de la madre
+- El tipo de anestesia
+= Con una inyección el éxito por uréter ronda 80 % en grados I–II, 70 % en III, 60 % en IV y 50 % en V. Los sistemas dobles y la vejiga neurogénica también lo reducen.
+
+@5 2 EAU,UTI16
+¿Cuál es el estudio de elección para demostrar cicatrices renales después de pielonefritis?
++ Gammagrama con DMSA a los 4–6 meses
+- Ultrasonido renal al egreso
+- Renograma con MAG3 a la semana
+- Urografía excretora al mes
+= El DMSA se fija en la corteza y muestra defectos permanentes. Hecho en la fase aguda detecta inflamación, que puede desaparecer; por eso se espera para definir cicatriz.
+
+@5 2 EAU,UTD14
+En un renograma diurético por hidronefrosis, ¿qué resultado apoya obstrucción?
++ Tiempo medio de eliminación mayor de 20 minutos
+- Tiempo medio de eliminación de 8 minutos
+- Captación simétrica de 50 y 50 %
+- Eliminación completa antes de la furosemida
+= Un tiempo medio menor de 10 minutos descarta obstrucción, entre 10 y 20 es indeterminado y mayor de 20 la sugiere. La interpretación exige buena hidratación, sonda vesical y función renal suficiente.
+
+@5 2 EAU,HOLCOMB
+Niño con fístula uretrocutánea de 2 mm un mes después de reparar una hipospadias. ¿Cuándo debe corregirse?
++ Al menos 6 meses después, con meato permeable
+- De inmediato, antes de que epitelice
+- A las 2 semanas, con anestesia local
+- En la adolescencia, al completar el crecimiento
+= Los tejidos deben recuperar irrigación y elasticidad. Algunas fístulas pequeñas cierran solas. Antes de repararla se descarta estenosis distal, causa común de persistencia.
+
+@5 3 EAU,NELSON
+¿Qué longitud peneana estirada define micropene en un RN de término?
++ Menor de 2.5 cm
+- Menor de 4.0 cm
+- Menor de 3.5 cm
+- Menor de 1.0 cm
+= Equivale a más de 2.5 desviaciones estándar por debajo de la media para la edad. Obliga a descartar hipopituitarismo, que puede debutar con hipoglucemia, y a valorar respuesta a testosterona.
+
+@5 3 CRIPTO14,EAU
+¿Qué se debe explicar a la familia sobre el riesgo de cáncer en un testículo criptorquídico?
++ Aumenta, y es menor si se desciende antes de la pubertad
+- Desaparece por completo con la orquidopexia a cualquier edad
+- Es igual al de la población general
+- Obliga a orquiectomía en todos los casos
+= El riesgo relativo es de 2 a 8 veces y disminuye con la orquidopexia prepuberal, sin desaparecer. La posición escrotal permite la autoexploración.
+
+@5 3 EAU,HOLCOMB
+Adolescente operado de varicocele por ligadura en bloque de los vasos espermáticos (Palomo). ¿Cuál es la complicación más frecuente?
++ Hidrocele
+- Atrofia testicular
+- Lesión del nervio genitofemoral
+- Trombosis de la vena renal
+= La ligadura de los linfáticos causa hidrocele en 5–15 % o más. Preservar los linfáticos reduce esta complicación. La recurrencia es mayor cuando se preserva la arteria.
+
+@5 2 UTD14,EAU
+RN con hidronefrosis prenatal unilateral moderada. ¿Cuándo conviene realizar el primer ultrasonido posnatal?
++ Después de las primeras 48 horas de vida
+- En la primera hora de vida
+- A los 6 meses de edad
+- Solo si presenta infección urinaria
+= La deshidratación fisiológica de los primeros dos días subestima la dilatación. Se adelanta si hay sospecha de valvas, riñón único, dilatación bilateral grave u oligohidramnios.
+
+@5 2 ICCS16,EAU
+Niño de 8 años con enuresis nocturna primaria sin síntomas diurnos. Además de la uroterapia, ¿cuál es el tratamiento de primera línea?
++ Alarma nocturna o desmopresina
+- Imipramina en dosis alta
+- Cistoscopia con dilatación uretral
+- Antibiótico profiláctico
+= La alarma tiene menos recaídas y la desmopresina actúa más rápido. La imipramina queda para casos refractarios por su cardiotoxicidad.
+
+@5 4 PLUTO13,HOLCOMB
+¿Qué mostró el ensayo PLUTO sobre la derivación vesicoamniótica en la obstrucción urinaria baja fetal?
++ Posible mayor supervivencia con función renal pocas veces normal
+- Función renal normal a los dos años en la mayoría de los tratados
+- Menor supervivencia que el manejo conservador
+- Resolución de las valvas sin cirugía posnatal
+= El ensayo terminó antes de tiempo por bajo reclutamiento. La supervivencia pareció mayor con derivación, pero muy pocos niños tuvieron función renal normal a los dos años.
+
+@5 3 CAMPBELL,EAU
+Adolescente con dolor en flanco derecho. La urotomografía muestra uréter proximal dilatado con forma de J invertida que pasa por detrás de la vena cava. ¿Cuál es el origen embriológico?
++ Persistencia de la vena subcardinal derecha
+- Duplicación de la yema ureteral
+- Falta de ascenso del riñón
+- Persistencia del conducto mesonéfrico
+= El uréter retrocavo se debe a un desarrollo anormal de la vena cava y no del uréter. Si obstruye, se secciona y se anastomosa por delante de la cava.
+
+@5 3 EAU,CAMPBELL
+Niño de 7 años con segundo cálculo renal de oxalato de calcio. ¿Cuál es la alteración metabólica más frecuente en la orina de 24 horas?
++ Hipercalciuria
+- Cistinuria
+- Hiperuricosuria
+- Hipermagnesuria
+= La hipercalciuria, a menudo con hipocitraturia, es la anomalía más común. La recurrencia en niños es alta, por lo que siempre se estudia la causa metabólica además de extraer el cálculo.
+
+@5 2 HOLCOMB,NELSON
+Adolescente de 13 años sin menarca, con dolor pélvico cíclico, retención urinaria y membrana azulada abombada en el introito. ¿Cuál es el tratamiento?
++ Himenectomía con drenaje amplio
+- Punción con aguja del hematocolpos
+- Anticonceptivos orales continuos
+- Laparotomía exploradora
+= Es himen imperforado con hematocolpos. La punción simple vuelve a cerrarse y favorece infección ascendente. Debe distinguirse del tabique vaginal transverso, que no abomba azul en el introito.
+
+@5 1 NELSON,HOLCOMB
+Niña de 2 años con fusión parcial de labios menores, asintomática. ¿Cuál es la conducta?
++ Observación e higiene
+- Separación forzada en consultorio
+- Colgajos de avance
+- Estudio cromosómico
+= La adherencia de labios se debe al hipoestrogenismo y suele resolverse en la pubertad. Si hay síntomas urinarios se usa estrógeno o betametasona tópicos.
+
+@5 3 CRIPTO14,EAU
+Niño de 8 años con testículo inguinal no descendible; a los 2 años se documentó en el escroto. ¿Cuál es el diagnóstico y la conducta?
++ Testículo ascendido; orquidopexia
+- Testículo retráctil; vigilancia
+- Testículo evanescente; prótesis
+- Testículo ectópico; hormona
+= El ascenso adquirido se atribuye a falta de elongación del cordón y es más común en testículos retráctiles. Se opera al diagnosticarlo; la terapia hormonal no se recomienda.
+
+@5 3 ICCS16,CAMPBELL
+Niño de 9 años neurológicamente sano con incontinencia, estreñimiento, vejiga trabeculada, hidronefrosis bilateral y contracción del esfínter al orinar. ¿Qué síndrome describe?
++ Hinman
+- Ochoa
+- Fraser
+- Eagle-Barrett
+= Es la vejiga neurogénica no neurogénica, forma extrema de disfunción miccional. Se trata con uroterapia, biorretroalimentación, cateterismo y anticolinérgico. El síndrome de Ochoa agrega inversión de la expresión facial al reír.
+
+@5 3 EAU,CAMPBELL
+En la epispadias aislada del varón, ¿qué dato se relaciona más con la incontinencia urinaria?
++ Localización penopúbica del meato
+- Longitud del prepucio
+- Edad al diagnóstico
+- Testículo retráctil asociado
+= Entre más proximal es el meato, mayor es la afección del cuello vesical: casi todos los casos penopúbicos son incontinentes y pocos de los glandulares. Puede requerir reconstrucción del cuello.
+
+@5 3 EAU,PIZZO
+Adolescente de 15 años sano, con microlitiasis testicular bilateral hallada por ultrasonido, sin masa ni antecedentes. ¿Qué se recomienda?
++ Autoexploración sin marcadores ni biopsia de rutina
+- Biopsia bilateral inmediata
+- Orquiectomía profiláctica
+- Tomografía anual de abdomen y marcadores mensuales
+= En ausencia de factores de riesgo (tumor previo, criptorquidia, atrofia) el riesgo de cáncer es bajo. Con factores de riesgo se agrega vigilancia con ultrasonido.
+
+@6 3 HOLCOMB,CAMPBELL
+Adolescente de 16 años con amenorrea primaria, caracteres sexuales normales, vagina corta y ausencia de útero; cariotipo 46,XX. ¿Qué estudio adicional es obligatorio?
++ Ultrasonido renal
+- Densitometría ósea
+- Electroencefalograma
+- Colonoscopia
+= El síndrome de Mayer-Rokitansky-Küster-Hauser se asocia con anomalías renales en cerca de un tercio y esqueléticas en menor proporción. La primera opción para crear la neovagina son los dilatadores.
+
+@6 4 EAU,CAMPBELL
+RN de 36 horas con extrofia vesical clásica y placa de buen tamaño. ¿Qué ventaja tiene el cierre en las primeras 72 horas?
++ El anillo pélvico es maleable y puede cerrarse sin osteotomía
+- Elimina la necesidad de corregir la epispadias
+- Garantiza la continencia urinaria sin necesidad de más cirugías
+- Evita la inmovilización posoperatoria
+= La relaxina materna mantiene flexible la pelvis. Después de las 72 horas o con diástasis amplia se agregan osteotomías. Un cierre inicial exitoso es el mejor predictor de capacidad y continencia.
+
+@6 4 MITRO,EAU
+¿Cuál es la complicación más frecuente a largo plazo del conducto cateterizable de Mitrofanoff?
++ Estenosis del estoma cutáneo
+- Necrosis isquémica del apéndice
+- Adenocarcinoma apendicular
+- Litiasis en el conducto
+= La estenosis cutánea ocurre en 10–30 % y se trata con dilatación o revisión. El principio del conducto es la válvula de aleta: un túnel submucoso que se comprime al llenarse la vejiga.
+
+@6 4 EAU,CAMPBELL
+En un lactante con valvas de uretra posterior ya tratadas, ¿qué dato predice mejor la función renal a largo plazo?
++ Creatinina más baja en el primer año
+- Grado de trabeculación vesical
+- Número de valvas resecadas
+- Peso al nacer
+= Un nadir menor de 0.8 mg/dL se asocia con buen pronóstico; mayor de 1.0–1.2 mg/dL predice insuficiencia renal. La vejiga disfuncional persistente también contribuye al deterioro.
+
+@6 4 DSD06,CAMPBELL
+Adolescente de 13 años criada como niña que presenta crecimiento del clítoris, voz grave y testículos inguinales; cariotipo 46,XY y relación testosterona/dihidrotestosterona alta. ¿Cuál es el defecto?
++ Deficiencia de 5-alfa-reductasa tipo 2
+- Insensibilidad completa a andrógenos
+- Deficiencia de 21-hidroxilasa
+- Disgenesia gonadal completa
+= La falta de dihidrotestosterona impide la virilización externa fetal, pero la testosterona puberal viriliza. En la insensibilidad completa hay mamas y falta de vello sin virilización.
+
+@6 4 DSD06,CAMPBELL
+Lactante con genitales ambiguos, asimetría gonadal y cariotipo 45,X/46,XY. ¿Qué gónada debe resecarse de forma temprana y por qué?
++ La cintilla gonadal, por riesgo de gonadoblastoma
+- El testículo escrotal, por riesgo de torsión
+- Ambas gónadas siempre, por infertilidad
+- Ninguna antes de los 18 años
+= En la disgenesia gonadal mixta el riesgo de gonadoblastoma y disgerminoma es de 15–35 %, sobre todo en gónadas intraabdominales con material del cromosoma Y. Un testículo escrotal puede conservarse con vigilancia.
+
+@6 4 DSD06,HERNIAAAP
+Niña de 4 años con hernia inguinal bilateral; en el saco se encuentran gónadas con aspecto testicular y no hay útero. Respecto a la gonadectomía en la insensibilidad completa a andrógenos, ¿qué es correcto?
++ Puede diferirse hasta después de la pubertad
+- Debe hacerse de urgencia en la misma cirugía
+- Está contraindicada durante toda la vida
+- Es necesaria antes de los 2 años por malignidad
+= Antes de la pubertad el riesgo de tumor es menor de 2 % y conservar las gónadas permite el desarrollo mamario por aromatización. Después se decide con la paciente entre resección y vigilancia.
+
+@6 4 DSD06,HOLCOMB
+Niño de 2 años con criptorquidia bilateral. En la laparoscopia se encuentran útero y trompas entre ambos testículos. ¿Cuál es el defecto molecular?
++ Gen de la hormona antimülleriana o su receptor
+- Receptor de andrógenos
+- Gen SRY ausente
+- Gen de la 11-beta-hidroxilasa suprarrenal
+= Es el síndrome de persistencia de conductos müllerianos. Los conductos deferentes corren pegados al útero, por lo que se desciende el testículo con cuidado de no lesionarlos al separar los remanentes.
+
+@6 4 EAU,AUAVUR
+Se planea reimplante extravesical bilateral simultáneo. ¿Qué complicación específica debe advertirse?
++ Retención urinaria transitoria
+- Fístula vesicovaginal
+- Incontinencia permanente
+- Necrosis de la vejiga
+= La disección posterolateral bilateral puede lesionar el plexo pélvico y causar retención temporal en hasta 10–15 %. Se reduce con disección limitada que preserve los nervios o con abordaje intravesical.
+
+@6 3 EAU,CAMPBELL
+¿Cuál es una desventaja del reimplante transtrigonal de Cohen?
++ Dificulta el cateterismo retrógrado posterior del uréter
+- Tiene éxito menor de 60 % en reflujo primario
+- Requiere siempre remodelar el uréter
+- No puede hacerse de forma bilateral
+= El éxito supera 95 %, pero el meato queda en el lado opuesto, lo que complica la ureteroscopia futura. La técnica de Politano-Leadbetter conserva una posición más fisiológica.
+
+@6 4 EAU,CAMPBELL
+Niña de 3 años con doble sistema derecho, uréter ectópico del polo superior con función de 18 % del riñón y polo inferior sin reflujo. ¿Qué alternativa conserva parénquima con cirugía distal limitada?
++ Ureteroureterostomía ipsilateral
+- Nefroureterectomía total derecha
+- Reimplante del polo inferior aislado
+- Embolización del polo superior
+= Se drena el uréter superior hacia el inferior con una incisión pequeña. La heminefrectomía es opción si el polo no funciona, con riesgo de perder el polo remanente en 3–5 %.
+
+@6 4 ICCS16,EAU
+Niño con vejiga neurogénica hiperactiva que no tolera anticolinérgicos. ¿Qué característica tiene la toxina botulínica en el detrusor?
++ Su efecto dura 6–9 meses y debe repetirse
+- Aumenta de forma permanente la capacidad
+- Corrige la baja resistencia del esfínter
+- Elimina la necesidad de cateterismo
+= Reduce la presión y la hiperactividad de manera reversible; no funciona en una vejiga fibrótica poco distensible. El paciente debe continuar con cateterismo intermitente.
+
+@6 4 HOLCOMB,CAMPBELL
+Niño de 5 años con masa adherida al polo superior del testículo izquierdo y hemimelia. El estudio transoperatorio reporta tejido esplénico. ¿Cuál es la conducta?
++ Separar el tejido esplénico y conservar el testículo
+- Orquiectomía radical por sarcoma
+- Esplenectomía total y orquidopexia en el mismo acto
+- Linfadenectomía retroperitoneal
+= La fusión esplenogonadal casi siempre es izquierda; la forma continua se asocia con defectos de extremidades. El estudio transoperatorio evita una orquiectomía innecesaria.
+
+@6 4 CAMPBELL,HOLCOMB
+Adolescente delgada de 14 años con hematuria macroscópica intermitente y dolor en flanco izquierdo. El Doppler muestra compresión de la vena renal izquierda entre la aorta y la mesentérica superior. ¿Cuál es el manejo inicial?
++ Conservador con ganancia de peso
+- Trasposición de la vena renal
+- Nefrectomía izquierda
+- Prótesis endovascular inmediata
+= En el síndrome de cascanueces la mayoría de los adolescentes mejora con el crecimiento y el aumento de grasa retroperitoneal. La cirugía se reserva para anemia, dolor incapacitante o deterioro renal.
+
+@6 4 DSD06,CAMPBELL
+¿Qué hallazgo define el trastorno ovotesticular del desarrollo sexual?
++ Folículos ováricos y túbulos seminíferos en el mismo individuo
+- Cariotipo 46,XX con hiperplasia suprarrenal
+- Testículos bilaterales con útero rudimentario
+- Cintilla gonadal en un lado y testículo en el otro
+= El diagnóstico es histológico. El cariotipo más común es 46,XX y la gónada más frecuente es el ovotestis. La última opción corresponde a disgenesia gonadal mixta.
+
+@6 4 EAU,CAMPBELL
+Adolescente con valvas tratadas al nacer, poliuria de 4 L al día, residuo alto e hidronefrosis progresiva con creatinina en ascenso. ¿Qué explica el deterioro tardío?
++ Vejiga de valvas con sobredistensión por poliuria
+- Estenosis recurrente del meato
+- Nefropatía por inmunoglobulina A sobreagregada
+- Hidrocele comunicante a tensión
+= La poliuria por daño tubular y la mala distensibilidad sobrecargan la vejiga. El cateterismo intermitente y el drenaje nocturno protegen el riñón y el futuro injerto.
+
+@6 4 CAMPBELL,EAU
+Niña con ampliación vesical con segmento gástrico que presenta disuria, hematuria y alcalosis metabólica hipoclorémica. ¿Cuál es el tratamiento inicial?
++ Inhibidor de la bomba de protones
+- Bicarbonato de sodio oral
+- Antibiótico de amplio espectro
+- Resección inmediata de la vejiga
+= El segmento gástrico secreta ácido a la orina y causa el síndrome de hematuria-disuria y pérdida de cloro. El bicarbonato empeoraría la alcalosis.
+
+@6 4 CAMPBELL,EAU
+Niña de 9 años con cálculos bilaterales recurrentes y cristales hexagonales en orina. Además de hidratación abundante, ¿qué medida previene la recurrencia?
++ Alcalinizar la orina con citrato de potasio
+- Acidificar la orina con vitamina C
+- Restringir el calcio y los lácteos de la dieta
+- Alopurinol en dosis plena
+= La cistina se disuelve mejor con pH de 7.0–7.5. Si no basta, se agrega tiopronina. Estos cálculos son duros y responden mal a la litotricia extracorpórea.

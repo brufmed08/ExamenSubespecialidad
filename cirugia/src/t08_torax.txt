@@ -1,0 +1,391 @@
+@1 1 AIRWAYFB,HOLCOMB
+¿En qué sitio se aloja con mayor frecuencia un cuerpo extraño aspirado?
++ Bronquio principal derecho
+- Bronquio principal izquierdo
+- Laringe
+- Tráquea
+= El bronquio derecho es más ancho y vertical. Los cacahuates y semillas son los más comunes entre 1 y 3 años. Los laríngeos y traqueales son menos frecuentes, pero más letales.
+
+@1 2 HOLCOMB,ATLS
+¿Dónde debe insertarse un tubo pleural en un niño con neumotórax traumático?
++ Cuarto o quinto espacio, entre las líneas axilares anterior y media
+- Segundo espacio, en la línea paraesternal del lado afectado
+- Octavo espacio, en la línea axilar posterior
+- Séptimo espacio, en la línea medioclavicular
+= Es el triángulo de seguridad. Se entra por el borde superior de la costilla inferior para evitar el paquete intercostal. Una inserción baja puede lesionar diafragma, hígado o bazo.
+
+@1 2 NUSS98,HOLCOMB
+¿Qué valor del índice de Haller apoya la corrección quirúrgica del pectus excavatum?
++ Mayor de 3.25
+- Mayor de 1.5
+- Menor de 2.5
+- Igual a 2.0
+= Es el cociente entre el diámetro transverso y la distancia entre esternón y columna; lo normal es cercano a 2.5. Se suman la compresión cardiaca, la alteración funcional, la progresión y el impacto psicológico.
+
+@1 2 CPAM17,HOLCOMB
+¿Qué característica distingue al secuestro pulmonar de la malformación congénita de la vía aérea pulmonar?
++ Irrigación por una arteria sistémica
+- Comunicación amplia con el árbol bronquial
+- Localización siempre en el lóbulo superior
+- Asociación con fibrosis quística
+= El secuestro no se comunica con la vía aérea normal y recibe una arteria sistémica, casi siempre de la aorta torácica o abdominal. Identificarla antes de operar previene una hemorragia grave.
+
+@1 1 HOLCOMB,NELSON
+Lactante de 2 meses con estridor inspiratorio que aumenta en supino y al llorar, con buen peso y sin cianosis. ¿Cuál es la causa más probable?
++ Laringomalacia
+- Estenosis subglótica
+- Parálisis cordal bilateral
+- Anillo vascular
+= Es la causa más común de estridor en el lactante y suele resolverse entre los 12 y 18 meses. La supraglotoplastia se reserva para apnea, cianosis, falla de crecimiento o cor pulmonale.
+
+@1 2 EMPAPSA,HOLCOMB
+Escolar de 6 años con neumonía y derrame pleural. ¿Qué estudio define mejor si hay tabiques y guía el drenaje?
++ Ultrasonido torácico
+- Radiografía en decúbito lateral
+- Resonancia magnética de tórax
+- Gammagrama de perfusión
+= El ultrasonido muestra loculaciones y el volumen sin radiación, y permite elegir el sitio de punción. La tomografía se reserva para sospecha de absceso, necrosis o planeación quirúrgica.
+
+@1 2 HOLCOMB,ZIEGLER
+¿Qué describe mejor a la hernia de Morgagni?
++ Defecto anterior retroesternal, más frecuente a la derecha
+- Defecto posterolateral con hipoplasia pulmonar grave
+- Hernia a través del hiato esofágico
+- Elevación del diafragma por parálisis del nervio frénico
+= Suele descubrirse de forma incidental y contiene epiplón o colon transverso. Se asocia con trisomía 21 y cardiopatía. Se repara, por lo general por laparoscopia, por el riesgo de incarceración.
+
+@2 2 HOLCOMB,CPAM17
+Lactante de 5 semanas con dificultad respiratoria progresiva. La radiografía muestra hiperlucidez del lóbulo superior izquierdo con desviación del mediastino a la derecha y trama pulmonar visible. ¿Cuál es el diagnóstico?
++ Enfisema lobar congénito
+- Neumotórax a tensión
+- Hernia diafragmática
+- Quiste broncogénico infectado
+= La trama visible dentro de la zona radiolúcida lo distingue del neumotórax. Colocar un tubo pleural por error lo agrava. Si hay síntomas importantes se realiza lobectomía.
+
+@2 3 EMPFIB,EMPUK
+Escolar con empiema en fase fibrinopurulenta. Según los ensayos aleatorizados en niños, ¿cómo se compara el tubo pleural con fibrinolítico frente a la toracoscopia primaria?
++ Estancia similar, con menor costo del fibrinolítico
+- Mortalidad mayor con fibrinolítico
+- Estancia de la mitad con toracoscopia
+- Fracaso de más de 60 % con tubo y fibrinolítico
+= Ambos ensayos encontraron resultados semejantes, con falla cercana a 16 % del fibrinolítico. Por ello suele iniciarse con tubo y activador tisular del plasminógeno o urocinasa, y la toracoscopia se reserva para el fracaso.
+
+@2 2 AIRWAYFB,HOLCOMB
+Niña de 2 años que tuvo un episodio presenciado de atragantamiento con cacahuate. Tiene sibilancias derechas y radiografía normal. ¿Qué procede?
++ Broncoscopia rígida
+- Broncodilatador y cita en 1 semana
+- Radiografía seriada por 5 días
+- Antibiótico por neumonía atípica
+= La historia presenciada y los datos unilaterales bastan. La radiografía es normal en una tercera parte, porque la mayoría de los objetos es radiolúcida. El retraso favorece neumonía y bronquiectasia.
+
+@2 2 HOLCOMB,PCC
+Lactante operado de cirugía cardiaca con líquido pleural lechoso. ¿Qué resultado confirma quilotórax?
++ Triglicéridos de 180 mg/dL con 90 % de linfocitos
+- Glucosa de 30 mg/dL con neutrófilos
+- Hematocrito pleural de 30 % con plaquetas altas
+- Amilasa tres veces mayor que la sérica
+= Los triglicéridos mayores de 110 mg/dL y más de 1,000 células/µL con predominio de linfocitos son diagnósticos si el paciente recibe grasa. En ayuno el líquido puede ser claro y se buscan quilomicrones.
+
+@2 3 PTX12,HOLCOMB
+Adolescente de 16 años, alto y delgado, con segundo neumotórax espontáneo derecho. ¿Qué tratamiento reduce más la recurrencia?
++ Resección toracoscópica de bulas con pleurodesis
+- Aspiración simple y alta
+- Oxígeno al 100 % por 48 horas
+- Tubo pleural con succión continua por 10 días
+= Tras el primer episodio la recurrencia es cercana a 30–50 % y aumenta con el segundo. La bulectomía con pleurodesis mecánica la reduce a menos de 5–10 %. También se indica por fuga persistente o episodio bilateral.
+
+@2 2 HOLCOMB,NUSS98
+Adolescente de 13 años con pectus carinatum flexible y asintomático. ¿Cuál es el tratamiento de primera línea?
++ Ortesis de compresión dinámica
+- Resección de cartílagos costales
+- Barra retroesternal de Nuss
+- Implante de silicón
+= La compresión externa durante el crecimiento corrige la mayoría de los casos con buen apego. La cirugía se reserva para tórax rígido, asimetría grave o fracaso de la ortesis.
+
+@2 3 CPAM17
+Lactante de 5 meses, asintomático, con malformación congénita de la vía aérea pulmonar de 4 cm en el lóbulo inferior. ¿Qué argumento apoya la resección electiva?
++ Evitar infección y descartar blastoma pleuropulmonar
+- Prevenir insuficiencia respiratoria inminente
+- Curar la hipertensión pulmonar asociada
+- Mejorar de inmediato la función pulmonar total
+= La evidencia en asintomáticos es limitada y la observación es una alternativa. Quienes operan prefieren hacerlo entre los 3 y 12 meses, porque la infección previa aumenta complicaciones y no es posible distinguir por imagen un blastoma tipo I.
+
+@3 4 HOLCOMB,ZIEGLER
+Lactante de 3 meses con estridor bifásico y crisis de cianosis. El esofagograma muestra impresión anterior del esófago y la tomografía, arteria pulmonar izquierda que nace de la derecha, con anillos traqueales completos. ¿Cuál es la cirugía indicada?
++ Reimplante de la arteria y traqueoplastia deslizada
+- División aislada del ligamento arterioso y aortopexia
+- Aortopexia con traqueostomía
+- Sección del arco aórtico menor
+= Es un cabestrillo de la arteria pulmonar. Es el único anillo vascular que pasa entre tráquea y esófago. Corregir solo el vaso sin tratar los anillos completos deja la obstrucción.
+
+@3 3 HOLCOMB,ZIEGLER
+Lactante de 5 meses con estridor y disfagia a papillas. El esofagograma muestra impresión bilateral y posterior, y la angiotomografía, doble arco aórtico con dominancia derecha. ¿Cuál es el tratamiento?
++ División del arco menor y del ligamento arterioso
+- División del arco dominante con injerto
+- Reimplante de la subclavia derecha a la carótida
+- Observación hasta los 2 años
+= Es el anillo vascular completo sintomático más común. Se divide el arco no dominante, por lo general el izquierdo, mediante toracotomía o toracoscopia izquierda. La traqueomalacia puede persistir meses.
+
+@3 4 CVR02,CPAM17
+Feto de 23 semanas con malformación pulmonar microquística, relación de volumen (CVR) de 2.1 y ascitis incipiente. ¿Cuál es la primera intervención?
++ Betametasona materna
+- Derivación toracoamniótica
+- Nacimiento inmediato
+- Resección fetal abierta de inicio
+= Un CVR mayor de 1.6 predice hidropesía. Las lesiones microquísticas responden con frecuencia al esteroide. La derivación es útil solo si hay un quiste dominante; la resección fetal queda para quienes no responden antes de las 32 semanas.
+
+@3 4 DICER,PIZZO
+Niña de 18 meses con neumotórax espontáneo y lesión pulmonar multiquística. Un hermano tuvo nefroma quístico. ¿Qué debe sospecharse?
++ Blastoma pleuropulmonar con variante en DICER1
+- Fibrosis quística con variante en CFTR
+- Linfangioleiomiomatosis con variante en TSC2
+- Deficiencia de alfa-1-antitripsina
+= El blastoma tipo I es quístico y puede progresar a formas sólidas. Se asocia con nefroma quístico, bocio multinodular y tumor de Sertoli-Leydig. Se reseca por completo y se estudia a la familia.
+
+@3 3 HOLCOMB,PCC
+Lactante con quilotórax posquirúrgico que drena 45 mL/kg/día tras 3 semanas de nutrición parenteral y octreótido. ¿Cuál es el siguiente paso?
++ Ligadura o embolización del conducto torácico
+- Fórmula habitual por sonda
+- Aumentar los triglicéridos de cadena larga
+- Toracocentesis diarias
+= El drenaje alto o persistente más de 2–4 semanas causa desnutrición e inmunodeficiencia por pérdida de linfocitos e inmunoglobulinas. La embolización guiada por linfografía es alternativa creciente.
+
+@3 3 HOLCOMB,PCC
+Lactante de 2 meses que no se logra extubar 3 semanas después de una cirugía cardiaca. El ultrasonido muestra movimiento paradójico del hemidiafragma izquierdo. ¿Qué tratamiento facilita la extubación?
++ Plicatura del diafragma
+- Traqueostomía definitiva
+- Estimulación del nervio vago
+- Funduplicatura
+= La parálisis frénica se tolera mal en el lactante por el mediastino móvil y los músculos intercostales débiles. La plicatura está indicada si no hay recuperación en 2–3 semanas con dependencia del ventilador.
+
+@3 4 HOLCOMB,ZIEGLER
+Niño de 2 años, antes prematuro con intubación prolongada y hoy con traqueostomía. La laringoscopia muestra estenosis subglótica con 80 % de obstrucción. ¿Qué grado de Cotton-Myer es y qué tratamiento permite decanular?
++ Grado III; reconstrucción laringotraqueal con cartílago
+- Grado I; observación
+- Grado II; esteroide inhalado y dilatación semanal
+- Grado IV; laringectomía
+= El grado I es hasta 50 %, el II de 51 a 70 %, el III de 71 a 99 % y el IV sin luz. El injerto de cartílago costal o la resección cricotraqueal tienen éxito alto. Las formas leves responden a dilatación con balón.
+
+@3 3 HOLCOMB,EAESPGHAN
+Niño de 4 años con fiebre, dolor torácico y enfisema subcutáneo 6 horas después de dilatar una estenosis esofágica. El esofagograma muestra fuga pequeña contenida en el mediastino; está estable. ¿Cuál es el manejo inicial?
++ Ayuno y antibióticos de amplio espectro
+- Esofagectomía de urgencia
+- Alimentación oral y analgésico
+- Repetir la dilatación con balón mayor
+= Las perforaciones instrumentales contenidas sin sepsis responden al tratamiento conservador en la mayoría de los niños. La sepsis o la fuga libre a pleura exigen drenaje y reparación; una prótesis cubierta es otra opción.
+
+@3 3 EMPAPSA,NELSON
+Niña de 5 años con neumonía necrosante, neumatoceles y fístula broncopleural de bajo gasto, afebril desde hace 3 días. ¿Cuál es la conducta más adecuada?
++ Continuar antibióticos y drenaje sin resecar
+- Neumonectomía temprana
+- Lobectomía temprana para evitar secuelas
+- Pleurodesis con talco
+= La necrosis pulmonar en niños previamente sanos se recupera de manera notable en meses. La resección se reserva para sepsis no controlada, hemorragia o fístula de alto gasto persistente.
+
+@4 3 AIRWAYFB,ATLS
+Niño de 3 años con obstrucción completa por un cuerpo extraño traqueal, inconsciente, con fracaso de las maniobras y de la extracción con pinza. ¿Qué maniobra puede salvarlo?
++ Intubar y empujar el objeto hacia un bronquio
+- Esperar al broncoscopio rígido
+- Traqueostomía por debajo del cricoides
+- Ventilar con presión alta con mascarilla
+= Al desplazar el objeto a un bronquio principal se libera el otro pulmón y se gana tiempo. La vía aérea quirúrgica no ayuda si el obstáculo está por debajo de la incisión.
+
+@4 4 HOLCOMB,PCC
+Adolescente con traqueostomía de 3 semanas que presenta un sangrado rojo breve de 20 mL por la cánula. Una hora después sangra de manera masiva. ¿Cuál es la maniobra inmediata?
++ Sobreinflar el globo y comprimir la arteria contra el esternón
+- Retirar la cánula y cubrir el estoma
+- Aspirar y cambiar a una cánula sin globo de mayor calibre
+- Nebulizar adrenalina y observar
+= El sangrado centinela entre la primera y la sexta semana anuncia una fístula traqueoinnominada. Si el globo no basta, se intuba por arriba y se comprime con el dedo por el estoma hasta la esternotomía.
+
+@4 3 HOLCOMB,PCC
+Lactante con traqueostomía de 3 días que se decanula de forma accidental y se desatura. Se conservan los puntos de tracción. ¿Cuál es la conducta?
++ Tirar de los puntos y recolocar la cánula bajo visión
+- Empujar la cánula a ciegas con fuerza
+- Cerrar el estoma y dar oxígeno nasal
+- Esperar a otorrinolaringología con mascarilla simple
+= Antes de 5–7 días el trayecto no está formado y una cánula a ciegas crea una falsa vía. Si no se logra, se ventila con mascarilla ocluyendo el estoma o se intuba por la boca, salvo obstrucción laríngea conocida.
+
+@4 4 HOLCOMB,PCC
+Niño con derrame pleural de 10 días; al drenar 900 mL en pocos minutos presenta tos, hipoxemia y estertores del mismo lado. ¿Cuál es la causa?
++ Edema pulmonar por reexpansión
+- Laceración del pulmón
+- Neumotórax contralateral
+- Embolia grasa
+= El riesgo aumenta con colapso mayor de 3 días y evacuación rápida. Se previene con drenaje gradual (no más de 10–20 mL/kg de inicio) y se trata con oxígeno y presión positiva.
+
+@5 2 CPAM17,HOLCOMB
+¿Qué describe al tipo 1 de la malformación congénita de la vía aérea pulmonar en la clasificación de Stocker?
++ Quistes grandes, mayores de 2 cm
+- Quistes múltiples menores de 2 cm
+- Masa sólida microquística
+- Quistes periféricos de pared delgada
+= Es el más frecuente (60–70 %) y de mejor pronóstico. El tipo 3 es microquístico o sólido y el 4, periférico, se superpone con el blastoma pleuropulmonar tipo I.
+
+@5 3 HOLCOMB,CPAM17
+¿Qué distingue al secuestro extralobar del intralobar?
++ Tiene pleura propia y drena a una vena sistémica
+- Se localiza dentro de un lóbulo normal
+- Se manifiesta con neumonía en el adulto
+- Drena siempre a la vena pulmonar
+= El extralobar se detecta en etapa prenatal o neonatal, es más común en varones a la izquierda y se asocia con hernia diafragmática. El intralobar comparte pleura, drena a venas pulmonares y se infecta.
+
+@5 3 HOLCOMB,ZIEGLER
+Adolescente con tos y masa quística subcarinal homogénea de 4 cm, sin calcificación. ¿Cuál es el diagnóstico y la conducta?
++ Quiste broncogénico; resección completa
+- Teratoma maduro; vigilancia
+- Linfoma; biopsia por mediastinoscopia
+- Meningocele anterior; derivación
+= Se origina en el intestino anterior y su pared tiene epitelio respiratorio y cartílago. Se reseca por el riesgo de infección, compresión y, rara vez, malignidad; aspirarlo no lo cura.
+
+@5 2 NELSON,EMPAPSA
+Lactante con neumonía por Staphylococcus aureus; al mejorar, la radiografía muestra una cavidad aérea de pared delgada de 5 cm. Está asintomático. ¿Cuál es la conducta?
++ Observación con radiografías
+- Tubo pleural dentro de la cavidad
+- Lobectomía programada
+- Broncoscopia con lavado
+= El neumatocele se resuelve en semanas o meses. Solo se descomprime si crece a tensión o se infecta. Debe distinguirse de una malformación quística, que no desaparece.
+
+@5 3 HOLCOMB,NELSON
+Niño de 9 años con absceso pulmonar de 5 cm, nivel hidroaéreo y fiebre que persiste tras 10 días de antibióticos adecuados. Está contiguo a la pared torácica. ¿Qué procede?
++ Drenaje percutáneo guiado por imagen
+- Lobectomía inmediata
+- Cambiar a antibiótico oral
+- Resección en cuña por toracoscopia
+= Entre 80 y 90 % cura con antibióticos por 3–4 semanas. Si no responde y es periférico, el drenaje acelera la recuperación. La resección se reserva para hemorragia, malformación de base o fracaso.
+
+@5 3 HOLCOMB,ZIEGLER
+Lactante de 4 meses con neumonías de repetición; la radiografía muestra elevación lisa y completa del hemidiafragma izquierdo con movimiento paradójico. ¿Cuál es el tratamiento?
++ Plicatura diafragmática
+- Cierre con parche del defecto posterolateral
+- Funduplicatura de Nissen
+- Marcapasos diafragmático
+= La eventración es un músculo adelgazado, pero continuo. Se opera si hay síntomas, movimiento paradójico o elevación de dos espacios o más. En la hernia, en cambio, existe un defecto.
+
+@5 3 NUSS98,HOLCOMB
+Adolescente de 15 años, 3 semanas después de un procedimiento de Nuss, con dolor súbito y recurrencia del hundimiento. La radiografía muestra la barra rotada. ¿Qué procede?
++ Reoperar para recolocar y fijar la barra
+- Analgésico y alta con restricción
+- Retirar la barra y no volver a operar
+- Infiltración de los nervios intercostales
+= El desplazamiento ocurre en 2–5 %, casi siempre en el primer mes, y puede lesionar corazón o vasos. Los estabilizadores y las suturas pericostales lo reducen. La barra se retira a los 2–3 años.
+
+@5 2 HOLCOMB,NELSON
+Niño con ausencia de la porción esternocostal del pectoral mayor derecho y sindactilia del mismo lado. ¿Cuál es el síndrome?
++ Poland
+- Jeune
+- Marfan
+- Klippel-Feil
+= Puede incluir hipoplasia de mama, costillas y mano. El corazón en dextroposición se observa si faltan costillas izquierdas. La reconstrucción se planea según la función, la estética y el crecimiento.
+
+@5 3 HOLCOMB,ZIEGLER
+Niña de 3 años con disfagia leve. El esofagograma muestra una impresión posterior oblicua hacia arriba y a la derecha, sin síntomas respiratorios. ¿Qué anomalía es más probable?
++ Arteria subclavia derecha aberrante
+- Doble arco aórtico
+- Cabestrillo de la arteria pulmonar
+- Compresión por la arteria innominada
+= La subclavia que nace como última rama de un arco izquierdo cruza por detrás del esófago. Es la anomalía más común del arco y casi siempre asintomática; solo se opera con disfagia importante.
+
+@5 2 EMPAPSA,HOLCOMB
+¿Qué resultado del líquido pleural indica un derrame paraneumónico complicado que requiere drenaje?
++ pH de 7.05 y glucosa de 25 mg/dL
+- pH de 7.42 y glucosa de 80 mg/dL
+- Proteínas de 1.8 g/dL con DHL baja
+- Leucocitos de 300/µL con predominio linfocítico
+= Un pH menor de 7.2, glucosa menor de 40–60 mg/dL, DHL mayor de 1,000 U/L, Gram positivo o pus indican empiema en evolución. En niños, el tamaño, los tabiques y la clínica guían la decisión.
+
+@5 3 HOLCOMB,PIZZO
+Niña de 6 años con masa mediastinal anterior con grasa, calcificación y zonas quísticas, marcadores normales. ¿Cuál es el tratamiento?
++ Resección completa
+- Quimioterapia con platino de inicio
+- Radioterapia de consolidación
+- Observación por 2 años
+= El teratoma maduro mediastinal es benigno, pero crece, se infecta o erosiona estructuras. Se reseca por esternotomía, toracotomía o toracoscopia según su tamaño. Los marcadores altos sugieren tumor germinal maligno.
+
+@6 4 HOLCOMB,ZIEGLER
+En la estenosis traqueal congénita de segmento largo con anillos completos, ¿en qué consiste la traqueoplastia deslizada?
++ Seccionar, espatular los extremos y deslizarlos uno sobre otro
+- Interponer un injerto de pericardio anterior
+- Colocar una prótesis metálica permanente
+- Resecar todo el segmento con anastomosis a tensión
+= Duplica el perímetro y cuadruplica el área con tejido propio, por lo que crece con el niño. Es la técnica de elección en segmentos largos; la resección simple se usa en estenosis cortas.
+
+@6 4 HOLCOMB,NELSON
+RN con tórax estrecho y acampanado, costillas cortas horizontales, extremidades cortas e insuficiencia respiratoria. ¿Cuál es el diagnóstico y qué órgano debe vigilarse después?
++ Distrofia torácica asfixiante; riñón
+- Síndrome de Poland; corazón
+- Osteogénesis imperfecta; ojo
+- Displasia tanatofórica; hígado
+= El síndrome de Jeune es una ciliopatía con nefronoptisis y degeneración retiniana. La expansión torácica tiene indicación individual y morbilidad alta.
+
+@6 4 HOLCOMB,PURI
+Lactante con neumonía crónica basal izquierda; el esofagograma opacifica el bronquio de un lóbulo pulmonar que recibe irrigación sistémica. ¿Cuál es el diagnóstico?
++ Malformación broncopulmonar comunicante
+- Fístula traqueoesofágica en H
+- Bronquiectasia por aspiración crónica
+- Quiste neuroentérico infectado
+= El pulmón afectado se comunica con esófago o estómago. Se trata con resección del tejido afectado y cierre de la comunicación. Puede asociarse con atresia de esófago.
+
+@6 4 HOLCOMB,PCC
+Lactante con hipoplasia pulmonar derecha, dextroposición y una sombra curva paracardiaca derecha hacia el diafragma. ¿Qué anomalía vascular la explica?
++ Drenaje venoso pulmonar derecho a la cava inferior
+- Origen aórtico de la pulmonar derecha
+- Persistencia de la vena cava superior izquierda
+- Fístula arteriovenosa del lóbulo medio
+= Es el síndrome de la cimitarra. Puede acompañarse de secuestro e irrigación sistémica; si hay cortocircuito significativo o hipertensión pulmonar se redirige la vena o se embolizan las colaterales.
+
+@6 4 HOLCOMB,PURI
+RN de 34 semanas sin llanto al nacer, imposible de intubar más allá de las cuerdas, que mejora de forma parcial con ventilación con mascarilla o intubación esofágica. ¿Cuál es el diagnóstico?
++ Agenesia traqueal con fístula broncoesofágica
+- Parálisis cordal bilateral
+- Hendidura laríngea tipo I de Benjamin
+- Atresia de coanas
+= El gas llega a los pulmones por el esófago. Suele ser letal; se han descrito reconstrucciones por etapas en casos seleccionados. Se asocia con cardiopatía y anomalías del espectro VACTERL.
+
+@6 4 PCC,HOLCOMB
+Niño con circulación de Fontan que expulsa moldes bronquiales gomosos y presenta hipoxemia. ¿Qué tratamiento actúa sobre la causa en la mayoría de los pacientes?
++ Embolización linfática percutánea
+- Lavado bronquial semanal
+- Lobectomía del lóbulo afectado
+- Antibiótico inhalado crónico
+= La bronquitis plástica se debe a flujo linfático anómalo hacia el bronquio. La resonancia con linfografía dinámica identifica los conductos. La broncoscopia solo alivia el episodio.
+
+@6 4 HOLCOMB,NELSON
+Niña de 11 años con epistaxis recurrente, saturación de 88 % y nódulo pulmonar con arteria nutricia de 5 mm. ¿Cuál es el tratamiento?
++ Embolización transcatéter
+- Biopsia percutánea
+- Lobectomía abierta de inicio
+- Anticoagulación oral
+= Es una malformación arteriovenosa pulmonar, asociada con telangiectasia hemorrágica hereditaria. Se emboliza si la arteria nutricia mide 2–3 mm o más, por riesgo de embolia paradójica y absceso cerebral. La biopsia puede ser fatal.
+
+@6 4 CRYO19,NUSS98
+En el procedimiento de Nuss, ¿qué ventaja demostró la crioablación de los nervios intercostales frente a la analgesia epidural?
++ Menor estancia hospitalaria y menor uso de opioides
+- Menor tiempo quirúrgico total
+- Eliminación del dolor neuropático
+- Menor tasa de desplazamiento temprano de la barra
+= El ensayo aleatorizado mostró una estancia más corta con menos opioide. La cirugía dura más y algunos pacientes presentan disestesias; la sensibilidad suele recuperarse en meses.
+
+@6 4 HOLCOMB,NELSON
+Niño de 8 años de zona ganadera con vómica de líquido salado y membranas; la tomografía muestra un quiste de 8 cm con membranas flotantes. ¿Cuál es el tratamiento principal?
++ Cirugía con conservación de parénquima y albendazol después
+- Punción percutánea con salina hipertónica y reaspiración
+- Albendazol como único tratamiento
+- Neumonectomía
+= El quiste hidatídico pulmonar complicado se trata con quistectomía y cierre de fístulas bronquiales. A diferencia del hepático, la punción y el albendazol previo favorecen la rotura.
+
+@6 4 CVR02,HOLCOMB
+Feto de 27 semanas con lesión pulmonar dominada por un quiste único de 5 cm, desviación mediastinal e hidropesía. ¿Cuál es la intervención más apropiada?
++ Derivación toracoamniótica
+- Betametasona en tres ciclos
+- Láser de la arteria nutricia
+- Observación hasta el término
+= En las lesiones macroquísticas con hidropesía el drenaje continuo reduce el volumen y revierte la hidropesía en muchos casos. El esteroide actúa sobre todo en las microquísticas. Después de las 32 semanas se prefiere el nacimiento.
+
+@6 4 ERNICAEA,TEFMULTI05
+Niño de 8 años operado por toracotomía de atresia de esófago. ¿Qué deformidad musculoesquelética a largo plazo se ha relacionado con la toracotomía neonatal?
++ Escoliosis y escápula alada
+- Displasia de cadera
+- Genu valgo
+- Luxación esternoclavicular
+= También se describen asimetría del tórax y fusión costal. La toracotomía con preservación muscular y la toracoscopia buscan reducirlas. El seguimiento incluye exploración ortopédica.

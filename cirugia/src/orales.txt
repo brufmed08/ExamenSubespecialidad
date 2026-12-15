@@ -1,0 +1,375 @@
+// Casos para practicar el examen oral. Formato:
+//   # id | área (tNN) | minutos | CLAVES de base.py
+//   T título     C caso     P pregunta     ! respuesta indispensable     - respuesta esperada
+
+# or01 | t01 | 10 | CDHEURO,CCDH
+T Hernia diafragmática congénita: de la sala de parto al seguimiento
+C RN de 38 semanas y 2,900 g con diagnóstico prenatal de hernia diafragmática izquierda, hígado en el abdomen y relación pulmón/cabeza de 38 % de lo esperado. Nace con abdomen excavado. A los 3 minutos tiene esfuerzo respiratorio irregular, frecuencia cardiaca de 90 lpm y saturación preductal de 58 %.
+P ¿Cuáles son sus primeras acciones?
+! Intubar de inmediato y evitar la ventilación con mascarilla
+- Sonda orogástrica a succión para descomprimir el estómago
+- Presión inspiratoria pico limitada a 25 cmH₂O o menos
+- Oximetría preductal en la mano derecha, con ascenso gradual hacia 80–95 %
+- Acceso vascular y monitoreo arterial
+P A las 6 horas la saturación es de 90 % preductal y 72 % posductal, pH de 7.28 y PaCO₂ de 58 mmHg. ¿Cómo lo interpreta y cómo ventila?
+! Cortocircuito de derecha a izquierda por hipertensión pulmonar
+- Hipercapnia permisiva: PaCO₂ de 50–70 mmHg con pH mayor de 7.20
+- Ventilación suave: PEEP de 3–5 cmH₂O y frecuencia de 40–60 por minuto, sin buscar alcalosis
+- Ecocardiograma: presión pulmonar, función de ambos ventrículos y cardiopatía
+- Presión arterial y función ventricular apoyadas antes de escalar vasodilatadores pulmonares
+P ¿Cuándo lo opera?
+! No es una urgencia quirúrgica: se repara cuando hay estabilidad fisiológica
+- Presión arterial media normal para la edad gestacional
+- Saturación preductal de 85–95 % con FiO₂ menor de 0.5
+- Lactato menor de 3 mmol/L
+- Diuresis mayor de 1 mL/kg por hora
+P El índice de oxigenación se mantiene en 45 durante 4 horas con tratamiento máximo. ¿Qué ofrece?
+! Valorar ECMO con un centro que lo realice
+- Comprueba edad gestacional y peso suficientes (34 semanas y cerca de 2 kg)
+- Descarta hemorragia intracraneal importante y anomalías letales
+- Informa a la familia el pronóstico y las opciones
+P En la cirugía encuentra un defecto grande sin reborde posterior. ¿Cómo lo repara y qué vigila después?
+! Reparación sin tensión con parche o colgajo muscular
+- Busca y reseca el saco herniario si existe
+- Cierre abdominal temporal si el cierre primario produce presión alta
+- Sin tubo pleural de rutina
+- Seguimiento de recurrencia, reflujo, crecimiento, audición, neurodesarrollo y deformidad torácica
+
+# or02 | t02 | 8 | INTUSAPSA,HOLCOMB
+T Lactante con cólico, letargo y evacuación en jalea de grosella
+C Lactante de 8 meses con 20 horas de cólico intermitente, vómito que se volvió biliar y una evacuación con moco y sangre. Está letárgico, con frecuencia cardiaca de 168 lpm, presión arterial de 78/45 mmHg y llenado capilar de 4 segundos. El abdomen es blando, con una masa en el hipocondrio derecho.
+P ¿Qué hace antes de pensar en la reducción?
+! Reanimar con cristaloide isotónico en bolos y revalorar
+- Ayuno y sonda nasogástrica
+- Biometría, electrólitos, gasometría con lactato, grupo y cruce
+- Busca peritonitis y aire libre
+- Avisa a radiología y a quirófano desde el inicio
+P Ya perfunde bien. El ultrasonido muestra una imagen en diana con flujo Doppler y sin líquido libre complejo. ¿Qué tratamiento elige y qué lo contraindica?
+! Enema neumático o hidrostático guiado por fluoroscopia o ultrasonido
+! Contraindicado con peritonitis, neumoperitoneo o choque que no responde
+- Presión limitada: 80 mmHg en lactantes pequeños y 120 mmHg como máximo
+- Cirujano presente y aguja lista para descomprimir un neumoperitoneo a tensión
+- Éxito comprobado con paso de aire o contraste al íleon
+P El enema avanza hasta la válvula ileocecal, pero no pasa al íleon. Sigue estable. ¿Qué procede?
+- Repetir el enema de forma diferida, porque hubo avance y está estable
+! Cirugía si no se reduce, si se deteriora o si se perfora
+- Reducción por presión distal y suave, sin jalar el íleon
+- Resección si hay necrosis, punta patológica o no se puede reducir
+P El segundo enema lo reduce por completo. ¿Qué indica y qué explica a los padres?
+- Vía oral en las primeras horas y alta temprana si tolera y puede regresar
+- Recurrencia cercana a 10 %, sobre todo en los primeros días
+- Una recurrencia sin complicación puede volver a tratarse con enema
+! Datos de alarma por escrito e indicación de volver de inmediato si reaparecen
+P ¿Cuándo sospecha una punta patológica?
+- Edad fuera de lo habitual: menor de 3 meses o mayor de 3–5 años
+- Recurrencias múltiples o reducción fallida
+! El divertículo de Meckel es la más frecuente
+- Linfoma en el escolar con pérdida de peso; también pólipo o duplicación
+
+# or03 | t03 | 8 | EAU,PLUTO13,CAMPBELL
+T Recién nacido con oligohidramnios, vejiga palpable y creatinina alta
+C RN varón de término con oligohidramnios e hidronefrosis bilateral en el tercer trimestre. A las 30 horas tiene chorro débil y vejiga palpable. Creatinina de 1.9 mg/dL, potasio de 5.9 mEq/L y bicarbonato de 15 mEq/L.
+P ¿Cuál es su conducta inicial?
+! Drenar la vejiga con una sonda fina
+- Corregir potasio, acidosis y volumen
+- Vigilar y reponer la diuresis posobstructiva
+- Profilaxis antibiótica y búsqueda de infección
+- Creatinina seriada: en las primeras 48 horas refleja la de la madre
+P ¿Cómo confirma el diagnóstico?
+! Cistouretrografía miccional: uretra posterior dilatada con cambio brusco de calibre
+- Ultrasonido: pared vesical gruesa, uretra posterior dilatada y estado del parénquima
+- Busca reflujo, que puede ser unilateral con displasia
+- Gammagrama renal después del periodo neonatal
+P Ya está estable. ¿Qué tratamiento definitivo propone?
+! Ablación endoscópica de las valvas
+- Vesicostomía si la uretra no admite el instrumento o es muy prematuro
+- Derivación alta solo en casos excepcionales
+- Comprueba la ablación en los primeros 3 meses con cistouretrografía o cistoscopia
+P ¿Qué datos le preocupan para la función renal futura?
+! Creatinina mínima del primer año mayor de 1 mg/dL
+- Oligohidramnios o diagnóstico antes de las 24 semanas
+- Corteza hiperecoica o quistes
+- Vejiga disfuncional persistente
+P A los 5 años moja la ropa, tiene poliuria y el ultrasonido muestra dilatación nueva. ¿Qué piensa y qué hace?
+! Vejiga de valvas: primero estudio urodinámico y residuo posmiccional
+- Descarta valvas residuales o estenosis
+- Micción programada y doble; anticolinérgico si hay hiperactividad
+- Cateterismo intermitente o drenaje nocturno si no vacía
+- Control conjunto con nefrología
+
+# or04 | t04 | 10 | PDQW,WILMS15,WILMSSPILL
+T Masa abdominal descubierta durante el baño
+C Niña de 3 años, asintomática, con masa en el flanco izquierdo y presión arterial de 128/84 mmHg. La tomografía muestra una masa renal izquierda de 11 cm, riñón derecho normal, vena renal y cava permeables, y tórax sin nódulos.
+P ¿Cuál es su primera posibilidad y cómo completa el estudio?
+! Tumor de Wilms
+- Diferencial: neuroblastoma, sarcoma de células claras, tumor rabdoide y nefroma mesoblástico en el lactante pequeño
+- Exploración de aniridia, hemihipertrofia, macroglosia y anomalías genitourinarias
+- Doppler o tomografía dirigidos a trombo en la vena renal y la cava
+- Coagulación (enfermedad de von Willebrand adquirida), función renal y control de la presión arterial
+P La residente propone una biopsia percutánea. ¿Qué responde?
+! No: en un tumor unilateral resecable la biopsia lo convierte en estadio III
+- Estrategia COG: nefrectomía primaria
+- Estrategia SIOP: quimioterapia preoperatoria sin biopsia de rutina
+- Quimioterapia previa si es bilateral, riñón único, trombo por arriba de las venas hepáticas o resección con riesgo alto
+P Describa los pasos que no puede omitir en la nefrectomía.
+! Muestrear ganglios del hilio y paraaórticos aunque se vean normales
+! Evitar la ruptura del tumor
+- Incisión transperitoneal amplia
+- Palpar la vena renal y la cava antes de ligar
+- Resecar el uréter lo más distal posible
+- Anotar en la nota quirúrgica cualquier derrame y su extensión
+P Patología: 650 g, histología favorable, limitado al riñón, bordes y ganglios negativos. ¿Estadio y tratamiento?
+! Estadio I
+- Vincristina y actinomicina D por cerca de 18 semanas, sin radioterapia
+- No cumple criterios de solo cirugía: es mayor de 2 años y el tumor pesa más de 550 g
+- La pérdida de heterocigosidad en 1p y 16q obliga a intensificar
+P ¿Qué explica a la familia sobre el pronóstico y la vigilancia?
+- Supervivencia mayor de 90 %
+! Vigilancia de tórax y abdomen: la recaída más frecuente es pulmonar
+- Cuidado del riñón único: presión arterial, proteinuria y evitar nefrotóxicos
+- Consejo genético si hay síndrome, bilateralidad o antecedente familiar
+
+# or05 | t05 | 10 | ATLS,SOI23,MTP15
+T Escolar atropellado con abdomen distendido
+C Niño de 9 años y 30 kg, atropellado hace 40 minutos. Frecuencia cardiaca de 150 lpm, presión arterial de 78/40 mmHg, frecuencia respiratoria de 32 por minuto y Glasgow de 14. Tiene abdomen distendido, equimosis en el hipocondrio izquierdo y dolor en el hombro izquierdo.
+P ¿Cómo conduce los primeros 10 minutos?
+! Revisión primaria en orden: hemorragia externa, vía aérea con control cervical, ventilación y circulación
+! Reconoce choque descompensado: el mínimo para su edad es de 88 mmHg
+- Dos accesos grandes o vía intraósea
+- Un solo bolo de cristaloide y paso temprano a sangre (10–20 mL/kg)
+- FAST, radiografía de tórax y de pelvis sin retrasar la reanimación
+- Evita la hipotermia y repone calcio
+P Responde a 10 mL/kg de sangre. La tomografía muestra laceración esplénica grado IV con extravasación de contraste. Frecuencia cardiaca de 108 lpm y presión arterial de 104/62 mmHg. ¿Qué decide?
+! Tratamiento no operatorio: manda el estado hemodinámico, no el grado
+- Terapia intensiva por signos vitales anormales al ingreso
+- Hemoglobina seriada hasta que se estabilice
+- La extravasación aislada no obliga a embolizar si está estable
+- Busca lesiones asociadas: riñón, páncreas, víscera hueca y diafragma
+P ¿Cuándo cambia de conducta?
+! Inestabilidad que persiste a pesar de transfundir: laparotomía
+- Embolización si sigue sangrando con respuesta transitoria y hay equipo disponible
+- Peritonitis o neumoperitoneo
+- Activa transfusión masiva antes de que aparezca coagulopatía
+P Termina en esplenectomía. ¿Qué necesita el paciente?
+! Vacunas contra neumococo, meningococo y Haemophilus influenzae tipo b (unas 2 semanas después)
+! Toda fiebre es una urgencia: antibiótico en la primera hora
+- Penicilina profiláctica
+- Vacuna anual de influenza e identificación médica
+P Supongamos que se conservó el bazo. ¿Criterios de alta y de regreso al deporte?
+- Alta con signos vitales normales, hemoglobina estable, dolor controlado y dieta, sin importar el grado
+! Sin deporte de contacto por el grado más 2 semanas (6 semanas en este caso)
+- Sin tomografía de control si está asintomático
+- Datos de alarma: dolor intenso, palidez, síncope o ictericia
+
+# or06 | t06 | 10 | CHOL17,START14,SHNEIDER16
+T Lactante de 7 semanas con ictericia y acolia
+C Lactante de 7 semanas, de término y con buen peso, con ictericia desde la tercera semana, coluria y evacuaciones claras. Bilirrubina total de 9.8 mg/dL, directa de 6.9 mg/dL y GGT de 780 U/L. El hígado es firme, a 3 cm del borde costal.
+P ¿Qué significa este cuadro y con qué rapidez actúa?
+! Colestasis: es atresia de vías biliares hasta demostrar lo contrario, con estudio en días
+- Toda ictericia después de las 2 semanas exige bilirrubina directa
+- Tiempos de coagulación y vitamina K
+- Diferencial: Alagille, déficit de alfa-1 antitripsina, colestasis intrahepática familiar, infección, metabólicas y quiste de colédoco
+P ¿Qué estudios pide y qué espera encontrar?
+- Ultrasonido en ayuno: vesícula pequeña o ausente y signo del cordón triangular
+- Busca poliesplenia, vena porta preduodenal o ausencia de cava retrohepática
+- Biopsia hepática: proliferación ductular, tapones biliares y fibrosis portal
+! La colangiografía intraoperatoria confirma el diagnóstico
+P Se confirma la atresia. Describa la portoenterostomía de Kasai.
+! Resecar el remanente fibroso hasta el hilio, al nivel de la bifurcación de la porta
+- Hemostasia con presión, sin electrocoagular la placa
+- Asa de Roux de 40–50 cm, retrocólica
+- Anastomosis amplia alrededor de la placa con sutura fina absorbible
+P Al día 20 tiene fiebre y las evacuaciones se aclaran. ¿Qué hace?
+! Colangitis: antibiótico intravenoso de inmediato, tras hemocultivos
+- Cubre enterobacterias y enterococo
+- Ultrasonido para descartar lago biliar o dilatación de la Y de Roux
+- El corticoide en dosis altas no mejoró la supervivencia con hígado nativo
+P ¿Cómo sabe si funcionó y cuándo refiere a trasplante?
+! Bilirrubina total menor de 2 mg/dL en los primeros 3 meses: el mejor indicador
+- Referencia temprana si no drena a los 3 meses
+- Colangitis de repetición, desnutrición, ascitis o sangrado variceal
+- Fórmula con triglicéridos de cadena media y vitaminas A, D, E y K
+
+# or07 | t07 | 10 | ARM07,KRICK,PENA
+T Recién nacido varón sin orificio anal
+C RN varón de término de 14 horas de vida, sin orificio anal. El periné es plano, el surco interglúteo está mal definido y la orina sale teñida de verde.
+P ¿Qué información obtiene en las primeras 24 horas?
+! La meconuria indica fístula a la vía urinaria: necesita colostomía
+- Ecocardiograma y sonda esofágica
+- Ultrasonido renal
+- Radiografía de columna y sacro; ultrasonido medular
+- Ayuno, sonda gástrica, líquidos y antibiótico
+P Describa la derivación que hace.
+! Colostomía en el colon descendente distal o sigmoides proximal
+- Bocas separadas, para no contaminar la vía urinaria
+- Fístula mucosa con suficiente intestino distal para el descenso
+- Lavado del segmento distal
+- Complicaciones por evitar: prolapso, estenosis y boca muy distal
+P ¿Qué estudio pide antes de la reparación y qué busca?
+! Colostograma distal a presión con contraste hidrosoluble
+- Nivel de la fístula: bulbar, prostática o cuello vesical
+- Distancia del recto a la piel
+- Índice sacro
+- Resonancia si el ultrasonido sugiere médula anclada
+P La fístula es rectoprostática. ¿Cómo la repara?
+! Abordaje sagital posterior en la línea media, con sonda uretral y electroestimulador
+- Separación cuidadosa de la pared común entre recto y uretra
+- Cierre de la fístula y recto dentro del complejo muscular
+- Abordaje abdominal o laparoscópico si la fístula es al cuello vesical
+- Sonda urinaria por cerca de una semana
+P ¿Qué pronóstico funcional explica a los padres?
+- Depende del tipo de malformación, del sacro y de la médula
+! El estreñimiento es el problema más frecuente y se trata desde el cierre de la colostomía
+- Programa de manejo intestinal con enemas si hay incontinencia
+- Vigilancia renal y urológica a largo plazo
+
+# or08 | t08 | 8 | EMPAPSA,EMPFIB,EMPUK
+T Neumonía que no mejora con antibiótico
+C Niño de 4 años con 6 días de fiebre y tos. Lleva 72 horas con ceftriaxona y sigue febril. Frecuencia respiratoria de 44 por minuto, saturación de 90 % con aire ambiente, y matidez con ruido respiratorio disminuido en la base derecha. La radiografía muestra opacidad en la mitad inferior del hemitórax derecho.
+P ¿Cómo lo estudia y qué trata de inmediato?
+! Ultrasonido de tórax: cantidad, tabiques y sitio de punción
+- Oxígeno, líquidos y analgesia
+- Hemocultivo; líquido pleural para Gram, cultivo y biología molecular
+- Cobertura de neumococo, Streptococcus pyogenes y Staphylococcus aureus
+- La tomografía no es de rutina
+P El ultrasonido muestra 4 cm de líquido con tabiques. ¿Qué opciones tiene?
+! Tubo pleural con fibrinolítico o toracoscopia: resultados semejantes
+- Suele iniciarse con tubo de pequeño calibre y fibrinolítico
+- Evita las punciones repetidas
+- Explica a la familia la posibilidad de falla, cercana a 16 %
+P Al cuarto día persisten la fiebre y la colección. ¿Qué sigue?
+- Comprueba la posición y el funcionamiento del tubo
+- Revisa cultivos y cobertura antibiótica
+- Tomografía con contraste: necrosis, absceso u obstrucción bronquial
+! Toracoscopia para desbridar
+P La tomografía muestra neumonía necrosante y hay fuga aérea persistente. ¿Qué hace y qué evita?
+! Tratamiento conservador: antibiótico prolongado y drenaje
+! Evita resecar el pulmón necrótico: aumenta el riesgo de fístula broncopleural
+- La mayoría se recupera sin cirugía
+- Cirugía solo con sepsis no controlada, hemorragia o colapso por fuga masiva
+P ¿Cómo planea el alta y el seguimiento?
+- Antibiótico oral hasta completar 2–4 semanas según la evolución
+- Radiografía de control a las 4–6 semanas, hasta que se normalice
+- Esquema de vacunación contra neumococo e influenza
+- Estudio de inmunodeficiencia o fibrosis quística si recurre o si el germen es poco común
+
+# or09 | t09 | 8 | IAH13,WALLDEF,SILO08
+T Deterioro después del cierre de una gastrosquisis
+C RN de 36 semanas y 2,400 g, 3 horas después del cierre primario de una gastrosquisis. No ha orinado, el lactato es de 5.8 mmol/L, la presión inspiratoria pico subió de 18 a 30 cmH₂O, la presión arterial media es de 28 mmHg y las piernas están violáceas.
+P ¿Cuál es el diagnóstico y cómo lo demuestra?
+! Síndrome compartimental abdominal: más de 10 mmHg con disfunción orgánica nueva
+- Presión vesical con 1 mL/kg de solución salina, en decúbito supino y al final de la espiración
+- Presión de perfusión abdominal = presión arterial media menos presión intraabdominal
+- No retrasa el tratamiento si el cuadro es evidente
+P La presión vesical es de 22 mmHg. ¿Qué hace?
+! Reabrir y colocar un silo de inmediato
+- Sedación, relajación y sonda gástrica mientras se prepara
+- Apoyo ventilatorio y vasopresor; evita la sobrecarga de líquidos
+- El diurético y el bicarbonato no resuelven la causa
+P Al descomprimir, el intestino violáceo recupera el color. ¿Cómo continúa?
+- Reducción gradual por gravedad y presión suave, por lo general en menos de 7 días
+! Vigila presión intraabdominal, ventilación, diuresis y perfusión en cada reducción
+- Segunda revisión a las 24–48 horas si duda de la viabilidad
+- Cierre fascial o sin suturas cuando todo el intestino esté reducido
+P ¿Cómo lo alimenta y cómo protege el hígado?
+- Nutrición parenteral temprana por catéter central
+- Leche humana en volúmenes pequeños cuando ceda el íleo
+! Previene la infección del catéter
+- Emulsión lipídica mixta o con aceite de pescado y límite de lípidos de soya
+P Tres semanas después no tolera la vía oral. ¿Qué busca?
+! Atresia o estenosis intestinal, presente en cerca de 10 %
+- Contraste de tubo digestivo
+- Dismotilidad propia de la gastrosquisis
+- Enterocolitis necrosante y oclusión por bridas
+
+# or10 | t10 | 8 | TAPS,CVS10,HOLCOMB
+T Colecistectomía en una niña con drepanocitosis
+C Niña de 12 años con drepanocitosis homocigota y cólico biliar de repetición. Hemoglobina de 7.4 g/dL, bilirrubina directa de 2.6 mg/dL y colédoco de 8 mm con litiasis vesicular en el ultrasonido.
+P ¿Qué resuelve antes de operar?
+! Transfusión preoperatoria para llevar la hemoglobina a cerca de 10 g/dL
+! Estudio de la vía biliar: probable coledocolitiasis
+- Colangiorresonancia o ultrasonido endoscópico; colangiografía endoscópica si hay lito
+- Hidratación, calor, oxígeno y analgesia para prevenir el síndrome torácico agudo
+- Plan conjunto con hematología y anestesia
+P ¿Cómo establece el neumoperitoneo con seguridad?
+- Técnica abierta o acceso bajo visión
+- Presión de 10–12 mmHg, la mínima que permita trabajar
+- Vigila CO₂ espirado, presión arterial y temperatura
+! Ante colapso súbito: desinflar, oxígeno al 100 % y buscar embolia de CO₂ o lesión vascular
+P Defina la visión crítica de seguridad.
+! Triángulo hepatocístico libre de grasa y tejido fibroso
+! Tercio inferior de la vesícula separado del lecho hepático
+! Solo dos estructuras entran a la vesícula
+- La documenta con fotografía o video antes de cortar
+P La inflamación impide identificar las estructuras. ¿Qué opciones tiene?
+! No corta nada sin identificarlo
+- Pide ayuda a un cirujano con experiencia
+- Colangiografía intraoperatoria
+- Colecistectomía subtotal, colecistostomía o conversión
+P Al segundo día tiene fiebre, dolor y bilirrubina de 5 mg/dL. ¿Qué piensa y qué hace?
+! Fuga o lesión de la vía biliar
+- Ultrasonido o tomografía y drenaje de la colección
+- Colangiografía endoscópica con esfinterotomía o prótesis en la fuga del muñón cístico
+- Lesión mayor: controla la sepsis y refiere a un centro hepatobiliar
+- Informa a la familia con honestidad
+
+# or11 | t11 | 8 | SISTRUNK,LANGMAN,MOORE
+T Masas y fístulas del cuello: de la embriología a la técnica
+C Niña de 6 años con una masa de 2 cm en la línea media del cuello, a la altura del hioides. Se eleva al deglutir y al sacar la lengua. Hace 2 meses se infectó y cedió con antibiótico.
+P ¿Cuál es el diagnóstico y cómo lo explica la embriología?
+! Quiste del conducto tirogloso
+- La tiroides desciende desde el foramen ciego de la lengua
+- El conducto pasa en íntima relación con el hioides y debe desaparecer entre las semanas 8 y 10
+- El lóbulo piramidal es su remanente distal
+P ¿Qué estudio pide antes de operar?
+! Ultrasonido que confirme una tiroides normal en su sitio
+- Evita extirpar una tiroides ectópica que sea el único tejido tiroideo
+- TSH si no se identifica la glándula
+- Diferencial: quiste dermoide, ganglio y tiroides ectópica
+P ¿Qué operación hace y por qué?
+! Sistrunk: quiste, parte central del hioides y trayecto hasta la base de la lengua
+- La resección simple recurre en cerca de la mitad de los casos
+- Sin infección activa en el momento de la cirugía
+- Cuida la membrana tirohioidea y la vía aérea
+P Otro paciente tiene un orificio que drena moco en el borde anterior del esternocleidomastoideo, en el tercio inferior. ¿Qué es y qué trayecto sigue?
+! Fístula del segundo arco branquial
+- Pasa entre las carótidas interna y externa
+- Cruza por arriba de los nervios hipogloso y glosofaríngeo
+- Termina en la fosa amigdalina
+- Si es bilateral, busca síndrome branquio-oto-renal
+P Un tercero tiene abscesos de repetición en el lóbulo tiroideo izquierdo. ¿Qué sospecha?
+! Fístula del seno piriforme (tercera o cuarta bolsa)
+- Esofagograma o laringoscopia directa fuera del cuadro agudo
+- Cauterización endoscópica o resección del trayecto
+- Recuerda: la primera hendidura se relaciona con el nervio facial
+
+# or12 | t12 | 8 | CONSENT16,LGSREG,NOM004,SCJN1049,CHECKLIST,APPY
+T Decisiones difíciles: consentimiento, error y evidencia
+C Niña de 7 años con trauma esplénico y choque hemorrágico; hemoglobina de 4.9 g/dL. Los padres rechazan la transfusión por motivos religiosos. La paciente está obnubilada.
+P ¿Qué hace?
+! Transfunde: hay riesgo inminente de muerte y prevalece el interés superior de la niña
+- Explica a los padres con respeto y sin confrontación
+- Deja constancia en el expediente, con el acuerdo de al menos dos médicos
+- Avisa a la dirección, a trabajo social y a la autoridad competente
+- Conoce el criterio de la Suprema Corte (amparo en revisión 1049/2017)
+P Si la cirugía fuera programada, ¿qué debe contener la carta de consentimiento informado?
+! Acto autorizado, con riesgos y beneficios esperados
+- Nombre de la institución, título del documento, lugar y fecha
+- Autorización para atender contingencias y urgencias derivadas del acto
+- Nombre y firma del padre, madre o tutor, del médico que informa y de dos testigos
+- Asentimiento de la menor, en términos que comprenda
+P Al día siguiente se descubre una gasa retenida. ¿Cómo lo maneja?
+! Informa a la familia pronto, con honestidad y un plan
+- Resuelve el daño: retiro de la gasa
+- Registro en el expediente y reporte como evento adverso
+- Análisis de causas sin buscar culpables
+- Apoyo al equipo involucrado
+P ¿Qué habría ayudado a evitarlo?
+! Lista de verificación de la OMS con cuenta de gasas antes de salir de quirófano
+- Los tres momentos: antes de la anestesia, antes de la incisión y antes de salir
+- Radiografía si la cuenta no coincide
+P Le piden tratar la apendicitis no complicada solo con antibiótico porque «es igual». ¿Qué dice la evidencia?
+! El ensayo de 2025 no demostró la no inferioridad del antibiótico
+- Fracaso al año cercano a 34 % contra 7 % con apendicectomía
+- Dos de cada tres evitaron la cirugía: sirve para decidir junto con la familia
+- El margen de no inferioridad se fija antes del estudio

@@ -1,0 +1,393 @@
+@1 1 ERNICAHD,HOLCOMB
+¿Qué antecedente neonatal sugiere más la enfermedad de Hirschsprung?
++ Retraso en la expulsión de meconio por más de 48 horas
+- Expulsión de meconio antes de nacer
+- Evacuaciones verdes en el tercer día
+- Vómito en posos de café en las primeras horas
+= Más de 90 % de los RN de término evacúa en las primeras 24–48 horas. El retraso, la distensión y la salida explosiva de gas con el tacto rectal orientan al diagnóstico.
+
+@1 1 ERNICAHD,HOLCOMB
+¿Cuál es el estudio de referencia para confirmar la enfermedad de Hirschsprung?
++ Biopsia rectal
+- Colon por enema
+- Manometría anorrectal
+- Radiografía simple de abdomen
+= La ausencia de células ganglionares con troncos nerviosos hipertróficos confirma el diagnóstico. En el RN basta la biopsia por succión, tomada a 1–3 cm por arriba de la línea dentada.
+
+@1 1 ERNICAHD,HOLCOMB
+¿Cuál es la extensión más frecuente de la aganglionosis en la enfermedad de Hirschsprung?
++ Rectosigmoidea
+- Colónica total
+- Segmento largo hasta el ángulo hepático
+- Ultracorta de canal anal
+= El segmento rectosigmoideo representa 75–80 % de los casos. La forma colónica total ocurre en 5–10 %. La aganglionosis siempre inicia en el recto y se extiende en sentido proximal.
+
+@1 2 ARM07,HOLCOMB
+¿Cuál es la malformación anorrectal más frecuente en la niña?
++ Fístula rectovestibular
+- Cloaca persistente
+- Fístula rectovaginal verdadera
+- Atresia rectal
+= El orificio se encuentra detrás del himen, dentro del vestíbulo. La fístula rectovaginal verdadera es excepcional; muchas veces se usa ese término por error para una cloaca o una fístula vestibular.
+
+@1 2 ARM07,HOLCOMB
+RN varón de 6 horas con ano imperforado y periné sin fístula visible. ¿Cuánto tiempo conviene esperar antes de decidir entre anoplastia y colostomía?
++ De 16 a 24 horas
+- Menos de 1 hora
+- De 48 a 72 horas
+- Una semana
+= El meconio tarda en ser impulsado hasta el periné o la orina porque el recto está rodeado por músculo contraído. En ese lapso se buscan cardiopatía, atresia de esófago y anomalías renales y espinales.
+
+@1 1 CONST14,NELSON
+Niña de 4 años con estreñimiento funcional y fecaloma. ¿Cuál es el tratamiento de primera línea para la desimpactación y el mantenimiento?
++ Polietilenglicol oral
+- Aceite mineral en enema diario
+- Lactulosa en dosis única
+- Biopsia rectal y antibiótico
+= Se usa 1–1.5 g/kg/día por 3–6 días para desimpactar y después una dosis menor de mantenimiento por al menos 2 meses. No se requieren estudios si no hay datos de alarma.
+
+@1 1 HOLCOMB,NELSON
+Lactante de 14 meses con dolor al evacuar y gotas de sangre roja; se observa una fisura anal en la línea media posterior. ¿Cuál es el tratamiento inicial?
++ Ablandar las heces y baños de asiento
+- Esfinterotomía lateral interna
+- Colostomía de protección
+- Metronidazol intravenoso
+= La mayoría cicatriza al corregir el estreñimiento. Las fisuras laterales, múltiples o indoloras obligan a pensar en Crohn, inmunodeficiencia, infección o abuso.
+
+@2 2 ERNICAHD,HOLCOMB
+Lactante de 2 meses con distensión y estreñimiento desde el nacimiento. Se muestra el colon por enema. ¿Qué hallazgo se observa?
+!cir transicion
++ Zona de transición rectosigmoidea
+- Microcolon con defectos de llenado
+- Colon en sacacorchos
+- Imagen en manzana mordida
+= El recto es más angosto que el sigmoides (índice rectosigmoideo menor de 1). En el RN la zona de transición puede faltar, por lo que un enema normal no descarta la enfermedad.
+
+@2 3 DELATORRE,ERNICAHD
+En el descenso transanal descrito por De la Torre y Ortega, ¿a qué nivel debe iniciar la disección para proteger la continencia?
++ De 0.5 a 1 cm por arriba de la línea dentada
+- Sobre la unión anocutánea
+- A 1 cm por debajo de la línea dentada
+- A 5 cm por arriba de la línea dentada
+= Conservar la línea dentada y la mucosa sensorial del canal es indispensable. Una disección muy baja causa incontinencia; una muy alta deja aganglionosis residual con obstrucción.
+
+@2 3 ARM07,PENA
+¿Por qué se prefiere la colostomía descendente con bocas separadas en el RN con malformación anorrectal alta?
++ Evita el paso de heces al recto distal y a la vía urinaria
+- Permite hacer el descenso sin estudios de imagen
+- Impide por completo el prolapso del estoma
+- Elimina la necesidad de cerrar el estoma
+= La derivación completa descomprime, evita infección urinaria por la fístula y permite el estudio a presión. La boca distal debe dejar longitud suficiente para el descenso.
+
+@2 3 ARM07,PENA
+Varón de 2 meses con colostomía por malformación anorrectal. ¿Cuál es el estudio más importante antes de la anorrectoplastia sagital posterior?
++ Colostograma distal a presión
+- Tomografía de pelvis sin contraste
+- Manometría anorrectal
+- Gammagrama renal
+= El contraste hidrosoluble a presión vence el tono del elevador y muestra la altura del recto y el sitio exacto de la fístula. Operar sin él es la causa principal de lesión uretral y de búsqueda fallida del recto.
+
+@2 2 ARM07,PENA
+RN varón con ano imperforado y una gota de meconio en el rafe medio del escroto. ¿Cuál es el tratamiento?
++ Anoplastia perineal en el periodo neonatal
+- Colostomía y descenso a los 6 meses
+- Descenso asistido por laparoscopia
+- Dilataciones del orificio del rafe
+= La fístula perineal indica una malformación baja con buen pronóstico. Se repara sin colostomía y con sonda uretral, porque la uretra queda muy cerca de la pared rectal anterior.
+
+@2 2 HOLCOMB,NELSON
+Niño de 3 años con prolapso rectal intermitente que se reduce solo y estreñimiento. ¿Cuál es el tratamiento inicial?
++ Corregir el estreñimiento y el esfuerzo al evacuar
+- Rectopexia laparoscópica con malla al promontorio
+- Cerclaje anal permanente
+- Resección perineal del recto redundante
+= La mayoría de los casos menores de 4 años se resuelve con tratamiento médico. Se considera fibrosis quística o parasitosis si no hay causa clara. Si persiste, la escleroterapia suele bastar.
+
+@2 2 HOLCOMB,MATTEI
+Lactante de 4 meses, sano, con absceso perianal de 1 cm que drena solo y recurre una vez. ¿Cuál es la conducta más aceptada?
++ Tratamiento local y observación
+- Fistulotomía con colgajo de avance
+- Colonoscopia para descartar Crohn
+- Colostomía temporal
+= En varones menores de 1 año el absceso y la fístula perianales suelen ser autolimitados. Se drena si hay fluctuación con dolor o fiebre, y la fistulotomía simple se reserva para los que persisten.
+
+@3 3 ARM07,PENA
+RN con un orificio perineal único, masa hipogástrica quística e hidronefrosis bilateral. ¿Qué debe incluir la cirugía inicial?
++ Colostomía y drenaje del hidrocolpos
+- Anorrectoplastia sagital posterior en un tiempo
+- Vaginoplastia con intestino
+- Reimplante ureteral bilateral
+= El orificio único define la cloaca. La vagina distendida comprime los uréteres y puede infectarse o perforarse. Drenarla suele resolver la hidronefrosis; la reconstrucción se planea meses después.
+
+@3 4 HDOBST,ERNICAHD
+Niño de 3 años operado de descenso transanal a los 2 meses, con distensión y enterocolitis repetida. No hay estenosis y la biopsia por arriba de la anastomosis muestra nervios hipertróficos con escasas células ganglionares. ¿Cuál es la explicación y el tratamiento?
++ Descenso en zona de transición; nuevo descenso
+- Dismotilidad del intestino sano; procinético
+- Estreñimiento funcional; terapia conductual
+- Acalasia del esfínter; dilatación diaria
+= El algoritmo descarta primero obstrucción mecánica y aganglionosis o zona de transición residual. Los nervios mayores de 40 µm con pocas células ganglionares confirman un descenso inadecuado, que solo corrige la reoperación.
+
+@3 4 HIRSCHBOOK,ERNICAHD
+RN con obstrucción; en la laparotomía no hay zona de transición clara y las biopsias seriadas muestran ausencia de ganglios desde el recto hasta 15 cm del íleon terminal. ¿Cuál es el manejo inicial?
++ Ileostomía en intestino con ganglios y descenso diferido
+- Colectomía total con anastomosis ileoanal inmediata
+- Colostomía transversa de protección
+- Apendicostomía para irrigaciones
+= En la aganglionosis colónica total se deriva en intestino sano confirmado por patología y se nutre al paciente. El descenso definitivo se planea cuando las heces se espesan. El apéndice sin ganglios no basta para el diagnóstico.
+
+@3 4 LAARP,ARM07
+Varón con malformación anorrectal cuyo colostograma a presión muestra fístula al cuello vesical, 3 cm por arriba de la línea pubococcígea. ¿Cuál es el mejor abordaje?
++ Descenso asistido por laparoscopia con cierre de la fístula
+- Abordaje sagital posterior exclusivo con movilización
+- Anoplastia perineal
+- Colostomía definitiva
+= El recto no es accesible por la vía sagital posterior aislada. La laparoscopia permite ligar la fístula al ras de la vejiga y pasar el recto por el centro del complejo muscular.
+
+@3 3 ARM07,PIZZO
+Niña de 18 meses con estenosis anal, estreñimiento, hemisacro en cimitarra y masa presacra. ¿Cuál es el diagnóstico?
++ Tríada de Currarino
+- Síndrome de regresión caudal
+- Asociación VACTERL
+- Síndrome de Townes-Brocks
+= Se debe a variantes en MNX1. La masa suele ser meningocele anterior o teratoma; se realiza resonancia antes de cualquier cirugía rectal, porque lesionar un meningocele causa meningitis.
+
+@3 3 PENA,ARM07
+Niño de 7 años operado de fístula al cuello vesical, con sacro corto (índice sacro de 0.3), incontinencia fecal y colon no dilatado. ¿Cuál es el tratamiento inicial más eficaz?
++ Programa de manejo intestinal con enemas
+- Laxante estimulante en dosis creciente
+- Repetir la anorrectoplastia
+- Esfínter anal artificial
+= Con sacro hipoplásico y malformación alta la continencia voluntaria es improbable. Un enema diario ajustado con radiografías mantiene limpio a más de 90 %; después puede hacerse anterógrado.
+
+@3 4 LAARP,PENA
+Niño de 5 años operado por laparoscopia de una fístula rectouretral bulbar, con goteo posmiccional, infecciones urinarias y una estructura quística detrás de la uretra. ¿Cuál es la causa?
++ Remanente de la fístula original
+- Absceso pélvico crónico
+- Duplicación vesical
+- Quiste del utrículo prostático normal
+= En las fístulas bulbares la disección laparoscópica no alcanza el extremo distal y deja un remanente mal llamado divertículo uretral. Puede tener litiasis o neoplasia y se reseca por vía sagital posterior.
+
+@3 4 HOLCOMB,PENA
+RN con onfalocele, dos hemivejigas separadas por una placa intestinal, ano imperforado y defecto espinal. ¿Qué principio es clave en la cirugía inicial?
++ Tubularizar la placa cecal y conservar todo el intestino
+- Resecar el intestino posterior e ileostomía terminal
+- Cerrar la vejiga y dejar la placa cecal unida a ella
+- Colocar el íleon en el periné en el primer tiempo
+= En la extrofia de cloaca se separa el tubo digestivo de las hemivejigas, se tubulariza la placa y se crea una colostomía terminal. El colon conservado absorbe agua y sirve para reconstrucciones. El intestino corto es frecuente.
+
+@3 3 HDOBST,HAEC17
+Niño de 2 años con síntomas obstructivos tras un descenso por Hirschsprung. El enema no muestra obstrucción y la biopsia tiene ganglios normales. ¿Qué tratamiento se recomienda como siguiente paso?
++ Toxina botulínica en el esfínter interno
+- Nuevo descenso transanal del colon
+- Colectomía subtotal
+- Colostomía definitiva
+= Si se descartan causas mecánicas e histológicas, la falta de relajación del esfínter interno es la explicación más común. La toxina mejora a la mayoría y puede repetirse; evita una miectomía con riesgo de incontinencia.
+
+@4 3 HAEC17,HOLCOMB
+Lactante de 5 meses operado por enfermedad de Hirschsprung con fiebre, distensión, diarrea explosiva, letargo y llenado capilar prolongado. ¿Cuál es el manejo inicial?
++ Reanimación, antibióticos intravenosos e irrigaciones rectales
+- Loperamida y solución oral de rehidratación
+- Enema baritado para valorar la anastomosis
+- Reintervención inmediata sin estabilizar ni descomprimir
+= Es una enterocolitis asociada a Hirschsprung grave. Se usa metronidazol con cobertura de amplio espectro e irrigaciones con 10–20 mL/kg de salina. El antidiarreico y el enema con contraste están contraindicados.
+
+@4 3 ERNICAHD,HOLCOMB
+RN de 4 días con distensión, sepsis y neumoperitoneo; en la cirugía hay perforación del ciego con colon distal angosto. ¿Qué conducta es la adecuada?
++ Estoma en intestino con ganglios, confirmado por biopsia
+- Cierre primario del ciego sin tomar biopsias ni derivar
+- Descenso transanal en el mismo acto
+- Apendicectomía y drenaje
+= La perforación cecal o apendicular neonatal obliga a pensar en Hirschsprung, en especial de segmento largo. Se toman biopsias y se deriva por arriba de la zona aganglionar; el descenso se difiere.
+
+@4 3 HOLCOMB,MATTEI
+Adolescente con parálisis cerebral y estreñimiento crónico, con distensión súbita y asa gigante en «grano de café». No hay peritonitis. ¿Cuál es el tratamiento inicial?
++ Destorsión endoscópica y sigmoidectomía programada
+- Enema evacuante y alta
+- Colectomía total de urgencia con ileostomía
+- Sonda rectal permanente
+= La destorsión resuelve el vólvulo de sigmoides en la mayoría, pero recurre en más de la mitad sin resección. La peritonitis, el sangrado o la mucosa isquémica obligan a operar de inmediato.
+
+@4 3 ARM07,HOLCOMB
+RN varón de 72 horas con ano imperforado no diagnosticado, distensión masiva, pared abdominal eritematosa y aire libre. ¿Cuál es la conducta?
++ Reanimación y laparotomía con colostomía
+- Anoplastia perineal en la cuna
+- Colostograma distal a presión
+- Invertograma y esperar otras 12 horas
+= El diagnóstico tardío puede culminar en perforación cecal. La prioridad es controlar la sepsis y derivar. La inspección del periné en la primera exploración evita este desenlace.
+
+@5 3 ERNICAHD,HIRSCHBOOK
+¿Qué gen se relaciona con mayor frecuencia con la enfermedad de Hirschsprung familiar y de segmento largo?
++ RET
+- CFTR
+- APC
+- SMAD4
+= Las variantes en RET explican cerca de la mitad de los casos familiares y 15–35 % de los esporádicos. Algunas variantes del exón 10 coexisten con neoplasia endocrina múltiple tipo 2A.
+
+@5 3 ERNICAHD,HIRSCHBOOK
+En la biopsia rectal por succión, ¿qué resultado de inmunohistoquímica apoya la enfermedad de Hirschsprung?
++ Ausencia de calretinina en la mucosa
+- Expresión intensa de calretinina
+- Ausencia de actina en la muscular
+- Expresión de sinaptofisina en el epitelio
+= La calretinina se expresa en fibras nerviosas intrínsecas cuando hay células ganglionares. Su ausencia, junto con mayor actividad de acetilcolinesterasa, confirma la aganglionosis, incluso en muestras pequeñas.
+
+@5 3 HIRSCHBOOK,HOLCOMB
+¿Qué describe la operación de Duhamel para la enfermedad de Hirschsprung?
++ Descenso retrorrectal con anastomosis laterolateral al recto aganglionar
+- Resección del recto con anastomosis oblicua por fuera del ano
+- Disección submucosa con descenso dentro del manguito muscular
+- Miectomía posterior aislada del esfínter interno
+= El Duhamel conserva el recto anterior y crea un reservorio; un espolón residual causa impactación. La segunda opción describe la operación de Swenson y la tercera, la de Soave.
+
+@5 2 ARM07,HOLCOMB
+RN con ano imperforado y sin fístula visible a las 24 horas. Se muestra la radiografía lateral con el paciente en prono. ¿Cuál es la conducta?
+!cir invertograma
++ Colostomía
+- Anoplastia perineal inmediata
+- Dilataciones anales
+- Esperar 72 horas más
+= El gas rectal queda a más de 1 cm de la marca de la piel, lo que indica una malformación alta. Si la distancia fuera menor de 1 cm, podría considerarse la reparación primaria sin colostomía.
+
+@5 3 ARM07,PENA
+¿Con qué condición se asocia de manera característica la malformación anorrectal sin fístula?
++ Síndrome de Down
+- Síndrome de Turner
+- Síndrome de Marfan
+- Neurofibromatosis tipo 1
+= Cerca de 95 % de los pacientes con trisomía 21 y malformación anorrectal tiene la variante sin fístula. El recto suele estar a la altura de la uretra bulbar y el pronóstico funcional es bueno.
+
+@5 2 ARM07,VACTERL
+¿Qué estudio detecta médula anclada en un RN con malformación anorrectal sin requerir anestesia?
++ Ultrasonido de columna lumbosacra
+- Electromiografía de piernas
+- Radiografía lateral de cráneo
+- Tomografía con mielografía
+= La ventana acústica existe hasta los 3 meses. La médula anclada aparece en alrededor de 25 % y es más frecuente en malformaciones altas y con anomalías sacras; después se usa resonancia.
+
+@5 2 ARM07,PENA
+¿Cuándo se inician las dilataciones anales después de una anorrectoplastia sagital posterior?
++ A las 2 semanas de la cirugía
+- El primer día posoperatorio
+- A los 3 meses de la cirugía
+- Solo si aparece estenosis
+= Se incrementa de manera gradual hasta el calibre para la edad y después se cierra la colostomía. Omitirlas favorece la estenosis, aunque algunos centros cuestionan su uso rutinario.
+
+@5 2 CONST14,NELSON
+Escolar de 7 años con manchado de heces líquidas, masa palpable en fosa iliaca izquierda y evacuaciones gigantes cada semana. ¿Cuál es el mecanismo del manchado?
++ Rebosamiento alrededor de un fecaloma
+- Diarrea secretora crónica
+- Lesión del esfínter externo
+- Malabsorción de carbohidratos en colon
+= La encopresis retentiva es consecuencia del estreñimiento. Tratarla con antidiarreicos la agrava. Se desimpacta, se da mantenimiento con polietilenglicol y se entrena el hábito.
+
+@5 3 HOLCOMB,MATTEI
+Lactante varón de 10 meses con fístula perianal persistente después de 6 meses de manejo conservador. ¿Qué se recomienda?
++ Fistulotomía simple con inspección de la cripta
+- Anti-TNF de inicio
+- Sedal cortante por 3 meses
+- Colgajo endorrectal de avance con colostomía
+= En lactantes la fístula es subcutánea y sigue un trayecto radiado recto hasta una cripta. La fistulotomía o criptotomía cura a la mayoría sin afectar la continencia.
+
+@5 2 ARM07,HOLCOMB
+RN varón con ano imperforado que expulsa meconio en la orina. ¿Qué indica este dato y qué procede?
++ Fístula rectourinaria; colostomía
+- Fístula perineal; anoplastia
+- Atresia rectal; dilatación
+- Uraco permeable; resección
+= La fístula a uretra bulbar o prostática es la variante más frecuente en el varón. Se deriva y se estudia antes de la reparación definitiva, con profilaxis urinaria si hay reflujo.
+
+@5 3 HAEC17
+¿Qué factor aumenta el riesgo de enterocolitis asociada a la enfermedad de Hirschsprung?
++ Trisomía 21 y segmento largo
+- Lactancia materna exclusiva
+- Descenso transanal temprano
+- Sexo femenino
+= También la favorecen el retraso diagnóstico, la obstrucción de la anastomosis y un episodio previo. Puede aparecer antes o después del descenso, y sigue siendo la principal causa de muerte.
+
+@6 4 KRICK
+¿Qué criterio usa la clasificación de Krickenbeck para agrupar las malformaciones anorrectales?
++ El tipo y sitio de la fístula
+- La distancia del recto a la piel en milímetros
+- La altura respecto a la línea pubococcígea
+- El número de anomalías asociadas
+= Sustituyó a la división en altas, intermedias y bajas. Agrupa fístula perineal, rectouretral, rectovesical, vestibular, cloaca, sin fístula y estenosis anal, además de variantes raras, y estandariza la valoración funcional.
+
+@6 4 PENA,ARM07
+En una cloaca, ¿qué longitud del canal común anticipa una reconstrucción compleja con abordaje abdominal?
++ Mayor de 3 cm
+- Menor de 1 cm
+- De 1 a 2 cm
+- La longitud no influye
+= Con canal de hasta 3 cm puede hacerse la movilización urogenital total por vía sagital posterior. Los canales largos requieren separar vagina y vía urinaria y, a veces, sustituir la vagina. También importa la longitud de la uretra.
+
+@6 4 HOLCOMB,PENA
+RN niña con un surco húmedo y rojo, sin epitelio, que va de la horquilla vaginal al borde anal; el ano tiene calibre y posición normales. ¿Cuál es la conducta?
++ Observación, porque es un surco perineal congénito
+- Colostomía y anorrectoplastia sagital posterior
+- Biopsia y notificación por sospecha de abuso
+- Antibiótico intravenoso por úlcera infectada
+= El surco perineal es un defecto de fusión que suele epitelizar en los primeros dos años. Se confunde con fisura, dermatitis o abuso. Solo se reseca si persiste con síntomas.
+
+@6 3 MACE,PENA
+Niño de 9 años que se mantiene limpio con enemas rectales diarios, pero desea autonomía. ¿Qué procedimiento se ofrece?
++ Apendicostomía para enemas anterógrados
+- Colostomía sigmoidea definitiva
+- Estimulación del nervio tibial
+- Nueva anorrectoplastia sagital posterior
+= El conducto de Malone permite administrar el enema por el ciego sentado en el baño. Solo debe ofrecerse después de demostrar que los enemas rectales lo mantienen limpio. La complicación más común es la estenosis del estoma.
+
+@6 4 HIRSCHBOOK,HDOBST
+Niño de 2 años con síntomas tipo Hirschsprung; la biopsia de espesor total muestra ganglios escasos, pequeños y separados en el plexo mientérico de un segmento largo. ¿Cuál es el diagnóstico?
++ Hipoganglionosis aislada
+- Displasia neuronal intestinal tipo B
+- Miopatía visceral
+- Acalasia del esfínter interno
+= Es rara y exige biopsias de espesor total. En la displasia neuronal tipo B hay ganglios gigantes submucosos. El tratamiento es resecar el segmento afectado con descenso de intestino normal.
+
+@6 4 HDOBST,PENA
+Niña de 5 años con incontinencia tras un descenso transanal. La exploración muestra ausencia de la línea dentada y esfínter íntegro. ¿Cuál es la causa y el tratamiento?
++ Pérdida del canal anal sensitivo; manejo intestinal
+- Aganglionosis residual; nuevo descenso
+- Estenosis de la anastomosis; dilatación
+- Hipermotilidad; resección adicional de colon
+= El daño de la línea dentada es irreversible porque se pierde la discriminación sensitiva. Se ofrece un programa de enemas o dieta con loperamida si hay hipermotilidad. La prevención está en el nivel de la disección.
+
+@6 4 PENA,ARM07
+RN con ano de aspecto normal en quien el termómetro se detiene a 2 cm y no hay evacuación. ¿Cuál es el diagnóstico y qué debe buscarse?
++ Atresia rectal; masa presacra
+- Hirschsprung; trisomía 21
+- Tapón de meconio; diabetes materna
+- Estenosis anal; enfermedad de Crohn
+= Representa 1 % de las malformaciones anorrectales. El canal anal y el esfínter son normales, por lo que la continencia es excelente tras una reparación que conserve el canal. Se descarta masa presacra por imagen.
+
+@6 4 PENA,HOLCOMB
+RN con malformación anorrectal; la radiografía muestra una gran bolsa con nivel que ocupa el hemiabdomen izquierdo, y en la cirugía el colon corto termina en un saco sin haustras con fístula a la vejiga. ¿Cuál es el diagnóstico?
++ Colon en bolsa congénito
+- Megacolon aganglionar
+- Duplicación tubular del colon
+- Seudoquiste meconial
+= Es una variante regional frecuente en el norte de la India. Se trata con división de la fístula, resección o tubularización de la bolsa y descenso. Confundirla con un colon dilatado lleva a un estoma que prolapsa.
+
+@6 4 HIRSCHBOOK,ERNICAHD
+RN con enfermedad de Hirschsprung que hipoventila al dormir y requiere ventilación mecánica nocturna. ¿Qué gen debe analizarse?
++ PHOX2B
+- MNX1
+- JAG1
+- SMAD3
+= El síndrome de Haddad combina hipoventilación central congénita y aganglionosis. También aumenta el riesgo de neuroblastoma, por lo que requiere vigilancia.
+
+@6 4 HIRSCHBOOK,ERNICAHD
+Lactante con Hirschsprung, sordera neurosensorial, mechón blanco e iris azul pálido. ¿Cuál es el síndrome?
++ Waardenburg-Shah
+- Mowat-Wilson
+- Goldberg-Shprintzen
+- Bardet-Biedl
+= Es el tipo 4 de Waardenburg, por variantes en EDNRB, EDN3 o SOX10, que afectan melanocitos y neuronas entéricas, ambos derivados de la cresta neural.
+
+@6 4 ARM07,PENA
+Lactante niña con ano normal y salida de heces por el vestíbulo durante episodios de diarrea. ¿Cuál es el diagnóstico más probable?
++ Fístula rectovestibular en H
+- Cloaca con canal corto
+- Ano anterior normal
+- Vulvovaginitis inespecífica
+= El recto y el ano son normales, con un trayecto adicional al vestíbulo; suele descubrirse tras un absceso labial. Se repara por abordaje perineal o transanal. Debe distinguirse de fístula adquirida por VIH.
