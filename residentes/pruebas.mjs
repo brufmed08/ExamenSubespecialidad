@@ -161,5 +161,11 @@ for (const id of Object.keys(BANK).filter(k => BANK[k].simulacro)) {
   ok(s2b.ok && s2b.intento.forma === 'B' && s2b.preguntas.filter(q => !p1.has(q.n)).length >= 75, id + ': 2.º intento con forma B (' + s2b.preguntas.filter(q => !p1.has(q.n)).length + ' distintos)');
 }
 
+// página: una fusión anterior duplicó el inicio del residente y quitó el botón «Boleta» del panel
+const pag = fs.readFileSync(new URL('./page.html', import.meta.url), 'utf8');
+const ids = [...pag.slice(0, pag.indexOf('<script>')).matchAll(/\sid="([^"]+)"/g)].map(m => m[1]), rep = ids.filter((x, i) => ids.indexOf(x) !== i);
+ok(!rep.length, 'página sin secciones duplicadas' + (rep.length ? ': ' + rep.join(', ') : ''));
+ok(pag.includes('data-abol="\'+r.id'), 'panel: botón «Boleta» por residente');
+
 console.log(fallas ? fallas + ' FALLAS' : 'TODO OK');
 process.exit(fallas ? 1 : 0);

@@ -175,10 +175,8 @@ textarea.t{min-height:90px;padding:10px 12px;resize:vertical;font:inherit}
 
 <!-- ============ INICIO RESIDENTE ============ -->
 <section class="view" id="v-home"><div class="wrap">
-  <section class="blk"><h2 class="h2" id="hi"></h2><div class="grid2" id="exams"></div></section>
-  <section class="blk"><div class="row" style="justify-content:space-between;margin-bottom:12px"><h2 class="h2" style="margin:0">Mis resultados</h2><button class="btn sm" data-bol>Ver mi boleta de calificaciones</button></div><div class="card" id="hist"></div></section>
   <section class="blk"><h2 class="h2" id="hi"></h2><div id="exams"></div></section>
-  <section class="blk"><h2 class="h2">Mis resultados</h2><div class="card" id="hist"></div></section>
+  <section class="blk"><div class="row" style="justify-content:space-between;margin-bottom:12px"><h2 class="h2" style="margin:0">Mis resultados</h2><button class="btn sm" data-bol>Ver mi boleta de calificaciones</button></div><div class="card" id="hist"></div></section>
 </div></section>
 
 <!-- ============ EXAMEN ============ -->
@@ -711,7 +709,7 @@ function home(){
     $('#exams').innerHTML=cats.map(function(c){return '<h3 class="cat">'+esc(c)+'</h3><div class="grid2">'+d.examenes.filter(function(e){return e.catNombre===c}).map(function(e){var s=e.estado,b;
       if(s.enCurso)b='<button class="btn primary" data-start="'+e.id+'">Continuar examen</button><span class="muted">'+s.enCurso.respondidas+' de '+e.reactivos+' respondidas</span>';
       else if(s.puedeIniciar)b='<button class="btn primary" data-start="'+e.id+'">'+(s.intentos?'Presentar de nuevo':'Iniciar examen')+'</button>';
-      else b='<span class="pill warn">Disponible a partir del '+fd(s.disponibleDesde)+'</span>';
+      else b='<span class="pill warn" style="white-space:normal">Disponible a partir del '+fd(s.disponibleDesde)+'</span>';
       return '<div class="card"><div class="kick">'+e.reactivos+' reactivos · '+esc(e.version||'Mixto')+' · mínimo '+e.minimo+'</div><h3 style="font-size:21px;margin-bottom:6px">'+esc(e.nombre)+'</h3><p class="muted" style="margin:0 0 14px;font-size:14.5px">'+esc(e.descripcion)+'</p>'+
         (e.nota?'<p class="nota">'+esc(e.nota)+'</p>':'')+
         (s.ultima?'<p style="margin:0 0 12px;font-size:14px">Última calificación: <b>'+s.ultima.calificacion+'/100</b> ('+fd(s.ultima.emitido)+')</p>':'')+
@@ -802,7 +800,7 @@ function boleta(B,admin){
   h+='<div class="sum"><div><b>'+(B.promedio==null?'—':B.promedio)+'</b><span>Promedio general (mejores calificaciones)</span></div><div><b>'+B.presentados+' / '+B.total+'</b><span>Exámenes presentados</span></div><div><b>'+B.aprobados+' / '+B.presentados+'</b><span>Exámenes aprobados</span></div></div>';
   h+='<p class="muted" style="font-size:12.5px;margin:0">La calificación final de cada examen es la más alta obtenida entre todos sus intentos (★). La boleta se actualiza automáticamente con cada examen nuevo.</p>';
   h+='<div class="firmas"><div>Coordinador de residentes</div><div>Jefe de Neonatología</div></div></article>';
-  $('#bol').innerHTML=h;$('#bol-back').onclick=function(){admin?admin():home()};
+  $('#bol').innerHTML=h;$('#bol-back').onclick=function(){admin?admin_():home()};
   $('#top-t').textContent='Boleta de calificaciones';show('boleta');
 }
 
@@ -869,7 +867,7 @@ function admin(){
         '<td>'+(r.activo?'<span class="pill ok">Activo</span>':'<span class="pill bad">Suspendido</span>')+'</td>'+
         '<td>'+(r.intentos.length?r.intentos.map(function(a){return '<button class="btn sm" style="margin:0 6px 6px 0" data-arep="'+a.id+'" title="'+esc(a.examen)+' · '+fd(a.emitido,1)+(a.revision?' · revisión autorizada':'')+'">'+esc(a.corto||'')+' #'+a.num+': <b>'+a.calificacion+'</b>'+(a.revision?' 👁':'')+'</button>'}).join(''):'<span class="muted">—</span>')+'</td>'+
         '<td>'+(!RO&&enEspera(r)>1?'<button class="btn sm" style="margin-bottom:8px" data-atodos="'+r.id+'">Activar todos ('+enEspera(r)+')</button>':'')+nx+'</td>'+
-        '<td>'+(RO?'<span class="muted">Consulta</span>':'<div class="row" style="gap:6px"><button class="btn sm" data-acode="'+r.id+'">Nuevo código</button><button class="btn sm" data-aedit="'+r.id+'">Grado / hospital</button>'+
+        '<td>'+(RO?'<span class="muted">Consulta</span>':'<div class="row" style="gap:6px"><button class="btn sm primary" data-abol="'+r.id+'">Boleta</button><button class="btn sm" data-acode="'+r.id+'">Nuevo código</button><button class="btn sm" data-aedit="'+r.id+'">Grado / hospital</button>'+
         '<button class="btn sm" data-alvl="'+r.id+'">Nivel</button>'+
         '<button class="btn sm" data-atog="'+r.id+'" data-on="'+(r.activo?0:1)+'">'+(r.activo?'Suspender':'Reactivar')+'</button>'+
         (d.puedeBorrar?'<button class="btn sm danger" data-adel="'+r.id+'">Borrar</button>':'')+'</div>')+'</td></tr>'}).join('')+'</tbody></table>':'<p class="muted" style="margin:0">Aún no hay residentes con acceso. Agregue el primero arriba.</p>';
